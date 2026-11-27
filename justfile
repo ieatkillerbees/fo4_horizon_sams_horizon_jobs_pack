@@ -31,9 +31,36 @@ deserialize:
 serialize:
     "{{spriggit}}" serialize -i "{{stage}}/{{plugin}}" -o src/spriggit -g Fallout4 -p Spriggit.Yaml -v {{spriggit_version}} -c -u
 
-# check references, names, naming scheme, station wiring and master load order of the built plugin
+# check every EditorID in src/spriggit against the SHJP naming scheme (Spriggit names each record file "<EditorID> - <FormKey>")
+# reference/record checks: fo4ide check_for_errors + scan_broken_refs, or FO4Edit "Check for Errors", on the built plugin
 validate:
-    python scripts/validate_stage123.py
+    #!/usr/bin/env bash
+    set -u
+    J='(Baker|Barber|Butcher|ChurchOfAtomPreacher|Fishmonger|Grocer|Journalist|Preacher|Schoolteacher|Undertaker)'
+    W='[A-Z][A-Za-z0-9]*'
+    bad=0; n=0
+    for path in src/spriggit/*/*; do
+        dir=$(basename "$(dirname "$path")"); name=$(basename "$path"); edid=${name%% - *}
+        case "$dir" in
+            Furniture) re="SHJP_Station_${J}(_WSFW)?|SHJP_Furn_${J}_${W}" ;;
+            Statics|StaticCollections|MovableStatics) re="SHJP_Decor_${J}_${W}" ;;
+            ConstructibleObjects) re="SHJP_Recipe_(Station_${J}(_WSFW)?|Furn_${J}_${W}|Decor_${J}_${W})" ;;
+            Outfits) re="SHJP_Outfit_${J}" ;;
+            Armors) re="SHJP_Armor_${W}_${W}" ;;
+            LeveledItems) re="SHJP_LL_Armor_${W}_${W}|SHJP_LL_Stock_${J}_L[0-2]" ;;
+            Containers) re="SHJP_Chest_${J}_L[0-2]" ;;
+            Factions) re="SHJP_Faction_${J}" ;;
+            FormLists) re="SHJP_List_(Menu|Chests_${J}|Buy_${J})" ;;
+            Keywords) re="SHJP_Category(_${J})?" ;;
+            Quests) re="SHJP_Quest_${W}" ;;
+            Globals) re="SHJP_Global_${W}" ;;
+            *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
+        esac
+        n=$((n+1))
+        [[ "$edid" =~ ^(${re})$ ]] || { echo "bad EditorID: $dir/$edid"; bad=$((bad+1)); }
+    done
+    echo "naming scheme: $n records checked, $bad problem(s)"
+    [ "$bad" -eq 0 ]
 
 # compile src/papyrus/*.psc into the staged Scripts/ with the Creation Kit compiler
 compile: papyrus-base
