@@ -14,18 +14,23 @@ game := "C:/Games/Steam/steamapps/common/Fallout 4"
 papyrus_compiler := game / "Papyrus Compiler/PapyrusCompiler.exe"
 papyrus_base_zip := game / "Data/Scripts/Source/Base/Base.zip"
 papyrus_base := "lib/papyrus/base"
+archive2 := game / "Tools/Archive2/Archive2.exe"
+ba2 := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Main.ba2"
+ba2_root := "build/Data"
 
 # list recipes
 default:
     @just --list
 
 # build the plugin from src/spriggit and the scripts from src/papyrus, then validate
-build: deserialize compile validate
+build: deserialize compile meshes ba2 validate
 
-# src/spriggit (YAML) -> build plugin
+# src/spriggit (YAML) -> build plugin; Spriggit writes into its own folder (it treats a "<plugin> - Main.ba2" beside
+# its output as part of the plugin and deletes it), then the plugin is copied into the staged mod folder
 deserialize:
-    mkdir -p "{{stage}}"
-    "{{spriggit}}" deserialize -i src/spriggit -o "{{stage}}/{{plugin}}" -p Spriggit.Yaml -v {{spriggit_version}}
+    mkdir -p build/plugin "{{stage}}"
+    "{{spriggit}}" deserialize -i src/spriggit -o "build/plugin/{{plugin}}" -p Spriggit.Yaml -v {{spriggit_version}}
+    cp "build/plugin/{{plugin}}" "{{stage}}/"
 
 # build plugin -> src/spriggit (YAML); run after editing the built plugin in fo4ide
 serialize:
@@ -42,16 +47,16 @@ validate:
     for path in src/spriggit/*/*; do
         dir=$(basename "$(dirname "$path")"); name=$(basename "$path"); edid=${name%% - *}
         case "$dir" in
-            Furniture) re="SHJP_Station_${J}(_WSFW)?|SHJP_Furn_${J}_${W}" ;;
+            Furniture) re="SHJP_Station_${J}(_WSFW)?|SHJP_Furn_${J}_${W}(_WSFW)?" ;;
             Statics|StaticCollections|MovableStatics) re="SHJP_Decor_${J}_${W}" ;;
-            ConstructibleObjects) re="SHJP_Recipe_(Station_${J}(_WSFW)?|Furn_${J}_${W}|Decor_${J}_${W})" ;;
+            ConstructibleObjects) re="SHJP_Recipe_(Station_${J}(_WSFW)?|Furn_${J}_${W}(_WSFW)?|Decor_${J}_${W})" ;;
             Outfits) re="SHJP_Outfit_${J}" ;;
             Armors) re="SHJP_Armor_${W}_${W}" ;;
             LeveledItems) re="SHJP_LL_Armor_${W}_${W}|SHJP_LL_Stock_${J}_L[0-2]" ;;
             Containers) re="SHJP_Chest_${J}_L[0-2]" ;;
             Factions) re="SHJP_Faction_${J}" ;;
-            FormLists) re="SHJP_List_(Menu|Chests_${J}|Buy_${J})" ;;
-            Keywords) re="SHJP_Category(_${J})?" ;;
+            FormLists) re="SHJP_List_(Menu(_${J})?|Chests_${J}|Buy_${J})" ;;
+            Keywords) re="SHJP_Category(_${J}(_(Vendors|Stations|Decor))?)?" ;;
             Quests) re="SHJP_Quest_${W}" ;;
             Globals) re="SHJP_Global_${W}" ;;
             *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
@@ -62,23 +67,32 @@ validate:
     echo "naming scheme: $n records checked, $bad problem(s)"
     [ "$bad" -eq 0 ]
 
-# compile src/papyrus/*.psc into the staged Scripts/ with the Creation Kit compiler
+# compile src/papyrus/*.psc into build/ba2/Scripts (packed into the BA2) with the Creation Kit compiler
 compile: papyrus-base
-    mkdir -p "{{stage}}/Scripts"
-    "{{papyrus_compiler}}" src/papyrus -all -f="Institute_Papyrus_Flags.flg" -i="src/papyrus;{{papyrus_base}}" -o="{{stage}}/Scripts"
+    mkdir -p "{{ba2_root}}/Scripts"
+    "{{papyrus_compiler}}" src/papyrus -all -f="Institute_Papyrus_Flags.flg" -i="src/papyrus;{{papyrus_base}}" -o="{{ba2_root}}/Scripts"
+
+# copy src/meshes into the Data-shaped tree under build/ba2
+# (a file deleted from src/meshes stays in build/ba2 until that folder is cleared by hand)
+meshes:
+    mkdir -p "{{ba2_root}}/Meshes"
+    cp -r src/meshes/. "{{ba2_root}}/Meshes/"
+
+# pack build/ba2 (Meshes + compiled Scripts) into the staged Main BA2 with the CK's Archive2
+ba2:
+    "{{archive2}}" "$(cygpath -wa '{{ba2_root}}/Meshes'),$(cygpath -wa '{{ba2_root}}/Scripts')" -c="$(cygpath -wa "{{stage}}")\{{ba2}}" -f=General -q
 
 # extract the vanilla script sources (compile imports) into lib/papyrus/base once
 papyrus-base:
     [ -f "{{papyrus_base}}/Institute_Papyrus_Flags.flg" ] || { mkdir -p "{{papyrus_base}}" && unzip -q -o "{{papyrus_base_zip}}" -d "{{papyrus_base}}"; }
 
-# build, then copy the plugin and Scripts/ into the MO2 mod folder (manifest.json is not deployed)
+# build, then copy the plugin and the BA2 into the MO2 mod folder
 deploy: build
-    mkdir -p "{{mods}}/Scripts"
     cp "{{stage}}/{{plugin}}" "{{mods}}/"
-    cp "{{stage}}"/Scripts/*.pex "{{mods}}/Scripts/"
-    md5sum "{{stage}}/{{plugin}}" "{{mods}}/{{plugin}}"
+    cp "{{stage}}/{{ba2}}" "{{mods}}/"
+    md5sum "{{stage}}/{{plugin}}" "{{mods}}/{{plugin}}" "{{stage}}/{{ba2}}" "{{mods}}/{{ba2}}"
 
-# build, then pack the staged mod folder into dist/ (without manifest.json)
+# build, then pack the staged mod folder into dist/
 package: build
     rm -f "{{archive}}"
-    cd build && "{{sevenzip}}" a -t7z "../{{archive}}" "Sam's Horizon Jobs Pack" -xr!manifest.json
+    cd build && "{{sevenzip}}" a -t7z "../{{archive}}" "Sam's Horizon Jobs Pack"

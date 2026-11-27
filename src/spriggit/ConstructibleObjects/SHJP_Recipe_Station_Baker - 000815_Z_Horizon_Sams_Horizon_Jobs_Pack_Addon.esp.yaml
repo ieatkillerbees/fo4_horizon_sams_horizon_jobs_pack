@@ -16,24 +16,16 @@ Components:
   Count: 2
 Description:
   TargetLanguage: English
-  Value: 'Produces moderate income based on the total population.  Adds +40 Bonus Happiness.  (Limit: 1 per settlement) (Requires Leadership 10, Trading 20, Workshop: Commerce II, and a Farming Workbench in this settlement.)'
+  Value: 'Produces moderate income based on the total population.  Adds +40 Bonus Happiness.  (Limit: 1 per settlement) (Requires Leadership 20, Trading 30.)'
 Conditions:
 - MutagenObjectType: ConditionFloat
-  CompareOperator: GreaterThan
-  Flags:
-  - OR
+  ComparisonValue: 1
   Data:
     MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 000877:Z_Architect.esm
-    ParameterOneNumber: 16779383
-- MutagenObjectType: ConditionFloat
-  CompareOperator: GreaterThan
-  Data:
-    MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 00362E:Z_Architect.esm
-    ParameterOneNumber: 16791086
+    RunOnType: Reference
+    Reference: 000014:Fallout4.esm
+    Function: HasPerk
+    ParameterOneRecord: 123D60:Z_Horizon.esp
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
   Data:
@@ -41,26 +33,7 @@ Conditions:
     RunOnType: Reference
     Reference: 000014:Fallout4.esm
     Function: HasPerk
-    ParameterOneRecord: 123D5F:Z_Horizon.esp
-    ParameterOneNumber: 85081439
-- MutagenObjectType: ConditionFloat
-  ComparisonValue: 1
-  Data:
-    MutagenObjectType: FunctionConditionData
-    RunOnType: Reference
-    Reference: 000014:Fallout4.esm
-    Function: HasPerk
-    ParameterOneRecord: 123D6F:Z_Horizon.esp
-    ParameterOneNumber: 85081455
-- MutagenObjectType: ConditionFloat
-  ComparisonValue: 1
-  Data:
-    MutagenObjectType: FunctionConditionData
-    RunOnType: Reference
-    Reference: 000014:Fallout4.esm
-    Function: HasPerk
-    ParameterOneRecord: 0026F4:Z_Architect.esm
-    ParameterOneNumber: 16787188
+    ParameterOneRecord: 123D70:Z_Horizon.esp
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan
   ComparisonValue: 1
@@ -79,7 +52,7 @@ CreatedObject: 00080E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 WorkbenchKeyword: 246F85:Fallout4.esm
 Categories:
 - 001277:Z_Architect.esm
-- 00082F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+- 000B58:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 CreatedObjectCounts:
 - Count: 1
   Priority: 1
