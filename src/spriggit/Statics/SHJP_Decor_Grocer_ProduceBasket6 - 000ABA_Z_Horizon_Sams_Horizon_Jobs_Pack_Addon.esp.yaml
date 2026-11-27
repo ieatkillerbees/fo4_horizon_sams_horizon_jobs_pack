@@ -1,0 +1,14 @@
+FormKey: 000ABA:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Grocer_ProduceBasket6
+ObjectBounds:
+  First: -18, -18, 0
+  Second: 18, 18, 69
+Model:
+  File: DLC04\SetDressing\NukaMarket\BasketMarket06.nif
+  Data: 0x0400000003000000000000000100000001000000F1D74196646473003CDF246C28BB47F5646473003CDF246C36529215646473003CDF246CF87249CD6267736D6710BA09
+Name:
+  TargetLanguage: English
+  Value: Produce Basket (6)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,58 @@
+FormKey: 000820:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+MajorRecordFlagsRaw: 536879120
+VersionControl: 466735
+EditorID: SHJP_Furn_Schoolteacher_SchoolChildDesk
+Version2: 4
+Fallout4MajorRecordFlags:
+- 0x10
+- 0x2000
+- 0x20000000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: workshopobjectscript
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowAutoRepair
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowPlayerAssignment
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -34, -26, 0
+  Second: 34, 26, 0
+Name:
+  TargetLanguage: English
+  Value: Child's Chalk Desk
+Model:
+  File: SetDressing\ChalkDrawing\ChalkDrawing.nif
+  Data: 0x0400000003000000000000000100000001000000076D0246646473000079074CDE010425646473000079074CC0E8D1C5646473000079074C0F282FB86267736D65053131
+Keywords:
+- 149E96:Fallout4.esm
+- 18F692:Fallout4.esm
+- 030BB2:Fallout4.esm
+- 144A65:Fallout4.esm
+PNAM: 0x00000000
+Flags:
+- HasModel
+UsesSkill: 88
+MarkerModel: Markers\MarkerKidsSittingOnGround.nif
+MarkerParameters:
+- Enabled: True
+  Offset: 0, -42, 0
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0
+MajorFlags:
+- 0x10
+- 0x2000
+- ChildCanUse

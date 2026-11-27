@@ -1,0 +1,18 @@
+FormKey: 000B2B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Butcher_L1
+MaxCount: 0
+Flags:
+- UseAll
+Entries:
+- Data:
+    Level: 1
+    Reference: 04A13F:Fallout4.esm
+    Count: 2
+- Data:
+    Level: 1
+    Reference: 033101:Fallout4.esm
+    Count: 2
+- Data:
+    Level: 1
+    Reference: 04A14F:Fallout4.esm
+    Count: 2

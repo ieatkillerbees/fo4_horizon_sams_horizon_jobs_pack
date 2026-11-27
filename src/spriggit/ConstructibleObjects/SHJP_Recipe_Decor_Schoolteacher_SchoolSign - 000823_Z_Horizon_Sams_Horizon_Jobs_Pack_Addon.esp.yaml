@@ -1,0 +1,17 @@
+FormKey: 000823:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Schoolteacher_SchoolSign
+Components:
+- Component: 01FAC2:Fallout4.esm
+  Count: 4
+- Component: 01FABD:Fallout4.esm
+  Count: 2
+Description:
+  TargetLanguage: English
+  Value: School Sign
+CreatedObject: 17D961:Fallout4.esm
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000834:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

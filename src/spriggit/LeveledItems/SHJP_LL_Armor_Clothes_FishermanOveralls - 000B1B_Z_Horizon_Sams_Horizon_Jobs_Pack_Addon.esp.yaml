@@ -1,0 +1,27 @@
+FormKey: 000B1B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Armor_Clothes_FishermanOveralls
+MaxCount: 0
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 000B12:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 000B13:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 000B14:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 000B15:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 000B16:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 1

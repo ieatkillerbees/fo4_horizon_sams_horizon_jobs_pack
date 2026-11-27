@@ -1,0 +1,15 @@
+FormKey: 000AFF:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Grocer_EnamelBucket
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: Enamel Bucket
+CreatedObject: 000AFE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000838:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

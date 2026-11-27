@@ -1,0 +1,14 @@
+FormKey: 00090A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Schoolteacher_DeskFanWorn
+ObjectBounds:
+  First: -14, -9, 0
+  Second: 14, 9, 32
+Model:
+  File: SetDressing\Building\DeskFanOfficeOff01.nif
+  Data: 0x0400000004000000000000000200000001000000DE3941F3646473000BD8000207554790646473000BD8000219BC9270646473000BD80002CDE992D8646473001CDB88C56A7D435D6267736DC23D6406
+Name:
+  TargetLanguage: English
+  Value: Desk Fan (Worn)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

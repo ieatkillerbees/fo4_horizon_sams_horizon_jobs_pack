@@ -1,0 +1,14 @@
+FormKey: 00095E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_CryptPlaque4
+ObjectBounds:
+  First: -30, -2, -39
+  Second: 30, 2, 39
+Model:
+  File: SetDressing\Railroad\CryptStonePlaques04.nif
+  Data: 0x040000000300000000000000010000000100000088118E8364647300D2EE0A8A517D88E064647300D2EE0A8A4F945D0064647300D2EE0A8AA56654FC6267736DC23D6406
+Name:
+  TargetLanguage: English
+  Value: Crypt Plaque (4)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

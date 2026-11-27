@@ -1,0 +1,15 @@
+FormKey: 0009A6:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_FlowerVaseDirty1c
+ObjectBounds:
+  First: -14, -18, 0
+  Second: 13, 15, 49
+Model:
+  File: SetDressing\PlayerHouseClutterClean\Vases\VaseVintageDirtyFlowers01c.nif
+  Data: 0x04000000060000000000000002000000030000000203D736646473000A810AF48C76F25A646473000A810AF493733D6B646473008A103AF04A1F3B08646473008A103AF054F6EEE8646473008A103AF0C58604B5646473000A810AF46A00A3916267736DD28D2CDEB60CBD646267736DD550C98A9D206B026267736DCEF9529C
+  MaterialSwap: 0AC8D0:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Flower Vase, Dirty (1c)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

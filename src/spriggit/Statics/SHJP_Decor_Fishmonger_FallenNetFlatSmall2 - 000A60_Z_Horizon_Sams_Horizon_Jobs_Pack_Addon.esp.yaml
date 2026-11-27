@@ -1,0 +1,14 @@
+FormKey: 000A60:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Fishmonger_FallenNetFlatSmall2
+ObjectBounds:
+  First: -82, -67, 0
+  Second: 82, 67, 18
+Model:
+  File: DLC03\SetDressing\FishNets\FishNetFallenFlatSM02.nif
+  Data: 0x040000000200000000000000010000000100000043A2FA92646473009CFFA7995D4B2F72646473009CFFA799673C602E6267736D24E6E82D
+Name:
+  TargetLanguage: English
+  Value: Fallen Net, Flat Small (2)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

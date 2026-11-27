@@ -1,0 +1,15 @@
+FormKey: 000AEF:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Grocer_GroceryShelfOneSidedBroken2
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 4
+Description:
+  TargetLanguage: English
+  Value: Grocery Shelf, One-Sided (Broken 2)
+CreatedObject: 000AEE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000838:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

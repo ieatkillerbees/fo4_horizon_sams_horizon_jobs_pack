@@ -1,0 +1,91 @@
+FormKey: 000824:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+MajorRecordFlagsRaw: 8192
+VersionControl: 79108
+EditorID: SHJP_Furn_Barber_BarberChair
+Version2: 7
+Fallout4MajorRecordFlags:
+- 0x2000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: workshopobjectscript
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowAutoRepair
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowPlayerAssignment
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -18, -22, 0
+  Second: 16, 17, 69
+Name:
+  TargetLanguage: English
+  Value: Barber Chair
+Model:
+  File: SetDressing\FederalistFurniture\FederalistChairOffice01.nif
+  Data: 0x0400000003000000000000000100000001000000D00CFF53646473000BD800020960F930646473000BD8000217892CD0646473000BD80002FD0C35D96267736DC23D6406
+Keywords:
+- 0306FD:Fallout4.esm
+- 18F692:Fallout4.esm
+- 0BA2F6:Fallout4.esm
+- 0A56D8:Fallout4.esm
+- 030BB2:Fallout4.esm
+- 144A65:Fallout4.esm
+PNAM: 0x00000000
+Flags:
+- IgnoredBySandbox
+- PlayAnimWhenFull
+- HasModel
+UsesSkill: 88
+MarkerModel: Markers\BarberMarker.nif
+MarkerParameters:
+- Enabled: True
+  Keyword: 0306FE:Fallout4.esm
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- Enabled: True
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- Offset: 46.0493, 3.336, 57.3104
+  RotationZ: 270.0001
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0
+MajorFlags:
+- 0x2000

@@ -1,0 +1,15 @@
+FormKey: 000AFD:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Grocer_ShoppingBasket
+Components:
+- Component: 01FAB7:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: Shopping Basket
+CreatedObject: 000AFC:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000838:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

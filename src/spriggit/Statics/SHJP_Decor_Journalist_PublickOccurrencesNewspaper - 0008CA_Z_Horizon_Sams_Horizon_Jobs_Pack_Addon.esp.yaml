@@ -1,0 +1,15 @@
+FormKey: 0008CA:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Journalist_PublickOccurrencesNewspaper
+ObjectBounds:
+  First: -8, -12, -1
+  Second: 9, 10, 2
+PreviewTransform: 21505E:Fallout4.esm
+Model:
+  File: Interface\Newspaper\NewspaperPublickOccurences.nif
+  Data: 0x04000000030000000000000001000000000000006C7CC1FA64647300A4C5B958B510C79964647300A4C5B9589548328264647300A4C5B958
+Name:
+  TargetLanguage: English
+  Value: Publick Occurrences Newspaper
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,15 @@
+FormKey: 0008D7:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Preacher_OrganPipeMedium
+Components:
+- Component: 01FAAD:Fallout4.esm
+  Count: 3
+Description:
+  TargetLanguage: English
+  Value: Organ Pipe (Medium)
+CreatedObject: 0008D6:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000833:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

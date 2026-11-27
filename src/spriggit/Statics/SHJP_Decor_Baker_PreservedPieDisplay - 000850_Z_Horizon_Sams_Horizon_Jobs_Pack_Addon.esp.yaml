@@ -1,0 +1,14 @@
+FormKey: 000850:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Baker_PreservedPieDisplay
+ObjectBounds:
+  First: -6, -6, 0
+  Second: 6, 6, 4
+Model:
+  File: Props\FoodandFoodware\PreservedPie01.nif
+  Data: 0x04000000030000000000000001000000010000004321AC6A64647300483B8F299A4DAA0964647300483B8F2984A47FE964647300483B8F290E00D06D6267736DC9C146DF
+Name:
+  TargetLanguage: English
+  Value: Preserved Pie (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

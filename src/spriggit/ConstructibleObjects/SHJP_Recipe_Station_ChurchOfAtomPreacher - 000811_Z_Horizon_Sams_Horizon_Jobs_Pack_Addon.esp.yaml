@@ -1,0 +1,32 @@
+FormKey: 000811:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Station_ChurchOfAtomPreacher
+PickUpSound: 0196B6:Fallout4.esm
+PutDownSound: 0196BD:Fallout4.esm
+Components:
+- Component: 01FA9C:Fallout4.esm
+  Count: 4
+- Component: 01FABD:Fallout4.esm
+  Count: 24
+- Component: 01FAC2:Fallout4.esm
+  Count: 26
+- Component: 002D07:Z_Architect.esm
+  Count: 4
+- Component: 003239:Z_Architect.esm
+  Count: 14
+- Component: 002D04:Z_Architect.esm
+  Count: 40
+- Component: 0033F1:Z_Architect.esm
+  Count: 10
+- Component: 1223C7:Fallout4.esm
+  Count: 10
+Description:
+  TargetLanguage: English
+  Value: Adds +1 Entertainer when assigned.  Contributes +5% towards a Recreational Community.
+CreatedObject: 00080A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 0037FF:Z_Architect.esm
+- 000831:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 51

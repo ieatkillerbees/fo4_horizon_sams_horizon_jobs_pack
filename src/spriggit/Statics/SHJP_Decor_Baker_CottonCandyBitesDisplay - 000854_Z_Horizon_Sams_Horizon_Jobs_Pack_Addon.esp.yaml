@@ -1,0 +1,14 @@
+FormKey: 000854:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Baker_CottonCandyBitesDisplay
+ObjectBounds:
+  First: -4, -6, 0
+  Second: 4, 6, 8
+Model:
+  File: DLC04\SetDressing\FoodandSouvenirs\DLC04_Food_CottonCandy.nif
+  Data: 0x040000000300000000000000010000000100000023DCA75B64647300B64C8CDCFAB0A13864647300B64C8CDC429B963364647300FEE275E4978BED396267736D6CE89F6A
+Name:
+  TargetLanguage: English
+  Value: Cotton Candy Bites (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

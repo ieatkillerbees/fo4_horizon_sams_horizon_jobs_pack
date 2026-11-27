@@ -1,0 +1,14 @@
+FormKey: 000872:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_ChurchOfAtomPreacher_ChildrenofAtomBannerLarge5
+ObjectBounds:
+  First: -75, -13, -286
+  Second: 70, 6, 25
+Model:
+  File: DLC03\SetDressing\ChildrenOfAtom\DLC03COABanner05.nif
+  Data: 0x0400000003000000000000000100000001000000152AC603646473004F04320ACC46C060646473004F04320AD2AF1580646473004F04320A5A7EEDA26267736D037E7B90
+Name:
+  TargetLanguage: English
+  Value: Children of Atom Banner (Large 5)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,14 @@
+FormKey: 000902:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Schoolteacher_DeskBlotter
+ObjectBounds:
+  First: -31, -19, 0
+  Second: 31, 19, 0
+Model:
+  File: SetDressing\ClutterGeneric\DeskBlotterA.nif
+  Data: 0x04000000030000000000000001000000010000006F1B695564647300755865F4B6776F3664647300755865F4A89EBAD664647300755865F40B29D53B6267736DCD412A40
+Name:
+  TargetLanguage: English
+  Value: Desk Blotter
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

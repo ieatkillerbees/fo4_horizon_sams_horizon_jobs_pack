@@ -1,0 +1,15 @@
+FormKey: 00092F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Schoolteacher_KidsLunchbox18
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: Kids' Lunchbox (18)
+CreatedObject: 00092E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000834:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

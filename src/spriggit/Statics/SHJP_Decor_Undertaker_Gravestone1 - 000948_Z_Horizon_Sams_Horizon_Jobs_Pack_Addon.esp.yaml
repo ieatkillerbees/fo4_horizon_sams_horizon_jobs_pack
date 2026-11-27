@@ -1,0 +1,14 @@
+FormKey: 000948:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_Gravestone1
+ObjectBounds:
+  First: -31, -4, -8
+  Second: 31, 4, 134
+Model:
+  File: SetDressing\GraveStones\GraveStone01.nif
+  Data: 0x03000000060000000000000002000000E6F91B7D646473002CAD1DD13F951D1E646473002CAD1DD1BF475D7F646473002CAD1DD1662B5B1C646473002CAD1DD178C28EFC646473002CAD1DD1217CC8FE646473002CAD1DD1
+Name:
+  TargetLanguage: English
+  Value: Gravestone (1)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

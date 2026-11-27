@@ -1,0 +1,14 @@
+FormKey: 0008D6:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Preacher_OrganPipeMedium
+ObjectBounds:
+  First: -4, -4, -124
+  Second: 4, 4, 124
+Model:
+  File: SetDressing\Railroad\OldNorthOrganPipe02.nif
+  Data: 0x04000000040000000000000002000000010000009AC1080A646473006ECE459D43AD0E69646473006ECE459DF5DB8420646473006ECE459D0F2C2A00646473001CDB88C59A2E70506267736D987A79A6
+Name:
+  TargetLanguage: English
+  Value: Organ Pipe (Medium)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

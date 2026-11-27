@@ -1,0 +1,19 @@
+FormKey: 00083D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Baker_SlocumJoesSignCorner
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 8
+- Component: 01FAB7:Fallout4.esm
+  Count: 4
+- Component: 01FA9C:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: Slocum Joe's Sign (Corner)
+CreatedObject: 00083C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 00082F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

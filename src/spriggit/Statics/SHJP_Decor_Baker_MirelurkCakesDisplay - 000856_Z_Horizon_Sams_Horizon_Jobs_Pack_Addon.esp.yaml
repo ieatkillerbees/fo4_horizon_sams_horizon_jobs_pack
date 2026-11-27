@@ -1,0 +1,14 @@
+FormKey: 000856:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Baker_MirelurkCakesDisplay
+ObjectBounds:
+  First: -7, -5, 0
+  Second: 7, 12, 6
+Model:
+  File: SetDressing\FoodAndFoodWare\MirelurkCake.nif
+  Data: 0x04000000030000000000000001000000010000001492CB9864647300B64C8CDCCDFECDFB64647300B64C8CDCD317181B64647300B64C8CDCC9409EDE6267736D11388219
+Name:
+  TargetLanguage: English
+  Value: Mirelurk Cakes (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

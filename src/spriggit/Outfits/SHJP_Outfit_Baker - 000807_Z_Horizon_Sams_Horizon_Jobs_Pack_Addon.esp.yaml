@@ -1,0 +1,8 @@
+FormKey: 000807:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 6233788
+EditorID: SHJP_Outfit_Baker
+FormVersion: 128
+Version2: 1
+Items:
+- 00248F:Z_Architect.esm
+- 001C09:Z_Architect.esm

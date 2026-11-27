@@ -1,0 +1,18 @@
+FormKey: 000B46:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Baker_L1
+MaxCount: 0
+Flags:
+- UseAll
+Entries:
+- Data:
+    Level: 1
+    Reference: 1A6396:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 1245E8:Z_Horizon.esp
+    Count: 2
+- Data:
+    Level: 1
+    Reference: 1245E6:Z_Horizon.esp
+    Count: 2

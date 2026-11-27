@@ -1,0 +1,33 @@
+FormKey: 000B18:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Armor_Head_WoolFishermansCap
+ObjectBounds:
+  First: -7, -8, 0
+  Second: 7, 8, 11
+PreviewTransform: 248D6A:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: "|SH| [Settler Only] Wool Fisherman's Cap"
+WorldModel:
+  Male:
+    Model:
+      File: DLC03\Clothes\Fisherman02\HatGO.nif
+      Data: 0x040000000300000000000000010000000100000087AC30F464647300AC0539465EC0369764647300AC0539464029E37764647300AC053946D36E19176267736D6D41C939
+BipedBodyTemplate:
+  FirstPersonFlags:
+  - HairTop
+Race: 013746:Fallout4.esm
+Keywords:
+- 12EEE8:Fallout4.esm
+- 07820B:Fallout4.esm
+- 1CF299:Fallout4.esm
+- 002470:Z_Architect.esm
+Description:
+  TargetLanguage: English
+  Value: ''
+Armatures:
+- AddonIndex: 0
+  ArmorAddon: 03CFF7:DLCCoast.esm
+Weight: 1
+Unused: 0x000000
+ObjectTemplates:
+- Default: True

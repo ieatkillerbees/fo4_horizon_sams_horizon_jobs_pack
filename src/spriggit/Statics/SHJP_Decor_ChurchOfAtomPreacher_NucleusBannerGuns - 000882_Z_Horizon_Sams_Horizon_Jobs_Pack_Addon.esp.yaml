@@ -1,0 +1,14 @@
+FormKey: 000882:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_ChurchOfAtomPreacher_NucleusBannerGuns
+ObjectBounds:
+  First: -129, -14, -13
+  Second: 123, 10, 97
+Model:
+  File: DLC03\SetDressing\ChildrenOfAtom\DLC03COABannerGun01.nif
+  Data: 0x04000000030000000000000001000000010000007BFE4200646473004F04320AA2924463646473004F04320ABC7B9183646473004F04320A761FE34C6267736D037E7B90
+Name:
+  TargetLanguage: English
+  Value: Nucleus Banner (Guns)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

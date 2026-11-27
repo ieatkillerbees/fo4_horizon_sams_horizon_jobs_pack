@@ -1,0 +1,15 @@
+FormKey: 000B1A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Armor_Head_NewsboyCap
+MaxCount: 0
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 001B0E:Z_Architect.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 00245F:Z_Architect.esm
+    Count: 1

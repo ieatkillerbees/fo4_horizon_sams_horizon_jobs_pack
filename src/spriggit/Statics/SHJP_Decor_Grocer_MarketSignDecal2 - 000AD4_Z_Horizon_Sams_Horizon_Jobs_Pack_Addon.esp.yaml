@@ -1,0 +1,14 @@
+FormKey: 000AD4:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Grocer_MarketSignDecal2
+ObjectBounds:
+  First: -59, 0, -22
+  Second: 62, 0, 22
+Model:
+  File: DLC04\SetDressing\Signage\DLC04MarketDecal02.nif
+  Data: 0x04000000030000000000000001000000010000007E5D9E256464730092787E11A73198466464730092787E114F9C5F1764647300B34CB21318C9D89A6267736D42520EF1
+Name:
+  TargetLanguage: English
+  Value: Market Sign Decal (2)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

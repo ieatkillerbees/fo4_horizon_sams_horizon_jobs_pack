@@ -1,0 +1,35 @@
+FormKey: 000816:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Station_Undertaker
+PickUpSound: 0196B6:Fallout4.esm
+PutDownSound: 0196BD:Fallout4.esm
+Components:
+- Component: 01FA97:Fallout4.esm
+  Count: 2
+- Component: 00000F:Fallout4.esm
+  Count: 150
+- Component: 01FAB9:Fallout4.esm
+  Count: 5
+- Component: 01FABD:Fallout4.esm
+  Count: 12
+- Component: 1223C7:Fallout4.esm
+  Count: 20
+Description:
+  TargetLanguage: English
+  Value: "It's a dirty job, but someone's gotta do it.  Adds +1 Sanitation and +20 Bonus Happiness.  (Limit: 1 per settlement)"
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  ComparisonValue: 1
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 00080F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 100665359
+CreatedObject: 00080F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 002F10:Z_Architect.esm
+- 000835:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 50

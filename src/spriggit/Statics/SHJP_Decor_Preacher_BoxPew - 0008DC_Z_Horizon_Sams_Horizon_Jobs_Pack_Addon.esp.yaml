@@ -1,0 +1,14 @@
+FormKey: 0008DC:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Preacher_BoxPew
+ObjectBounds:
+  First: -81, -80, 0
+  Second: 81, 80, 90
+Model:
+  File: Interiors\Building\Colon\Unique\BldColonOldNorthPrayerCubby01.nif
+  Data: 0x04000000030000000000000001000000010000000FBEF571646473007A7C3A5AD6D2F312646473007A7C3A5AC83B26F2646473007A7C3A5AC337257B6267736DC96AE6A6
+Name:
+  TargetLanguage: English
+  Value: Box Pew
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

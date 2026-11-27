@@ -1,0 +1,19 @@
+FormKey: 000ADD:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Grocer_SuperDuperMartSignStorefront
+Components:
+- Component: 01FABD:Fallout4.esm
+  Count: 14
+- Component: 01FAB7:Fallout4.esm
+  Count: 6
+- Component: 01FA9C:Fallout4.esm
+  Count: 2
+Description:
+  TargetLanguage: English
+  Value: Super-Duper Mart Sign (Storefront)
+CreatedObject: 000ADC:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000838:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

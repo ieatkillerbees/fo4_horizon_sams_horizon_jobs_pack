@@ -1,0 +1,14 @@
+FormKey: 000B34:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Fishmonger_L1
+MaxCount: 0
+Flags:
+- UseAll
+Entries:
+- Data:
+    Level: 1
+    Reference: 0330FF:Fallout4.esm
+    Count: 2
+- Data:
+    Level: 1
+    Reference: 033100:Fallout4.esm
+    Count: 2

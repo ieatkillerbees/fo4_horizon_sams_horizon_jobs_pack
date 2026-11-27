@@ -1,0 +1,17 @@
+FormKey: 000A05:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Fishmonger_FishRackTall4Loaded1
+Components:
+- Component: 01FAC2:Fallout4.esm
+  Count: 6
+- Component: 1223C7:Fallout4.esm
+  Count: 1
+Description:
+  TargetLanguage: English
+  Value: Fish Rack (Tall 4), Loaded (1)
+CreatedObject: 000A04:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000837:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

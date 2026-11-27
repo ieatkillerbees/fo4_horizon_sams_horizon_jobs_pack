@@ -1,0 +1,14 @@
+FormKey: 0009DC:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Butcher_BundledHides
+ObjectBounds:
+  First: -16, -12, -6
+  Second: 16, 11, 6
+Model:
+  File: DLC03\SetDressing\Tannery\DLC03TanneryHidesBundle01.nif
+  Data: 0x04000000030000000000000001000000010000001EC6D19164647300DF32C078C7AAD7F264647300DF32C078D943021264647300DF32C078E20C467A6267736D23BD673C
+Name:
+  TargetLanguage: English
+  Value: Bundled Hides
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

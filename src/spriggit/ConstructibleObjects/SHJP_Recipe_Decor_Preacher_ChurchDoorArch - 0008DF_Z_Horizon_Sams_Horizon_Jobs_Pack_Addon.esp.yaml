@@ -1,0 +1,15 @@
+FormKey: 0008DF:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Recipe_Decor_Preacher_ChurchDoorArch
+Components:
+- Component: 05A0C4:Fallout4.esm
+  Count: 6
+Description:
+  TargetLanguage: English
+  Value: Church Door Arch
+CreatedObject: 0008DE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+WorkbenchKeyword: 246F85:Fallout4.esm
+Categories:
+- 000833:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+CreatedObjectCounts:
+- Count: 1
+  Priority: 1

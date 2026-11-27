@@ -1,0 +1,14 @@
+FormKey: 000900:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Schoolteacher_DeskGlobe
+ObjectBounds:
+  First: -11, -13, 0
+  Second: 11, 11, 31
+Model:
+  File: SetDressing\PlayerHouse\PlayerHouse_Globe_01.nif
+  Data: 0x04000000040000000000000002000000010000007FE0E1BB64647300A23AE420A68CE7D864647300A23AE420B865323864647300A23AE4200F2C2A00646473001CDB88C5DBFF3B726267736DC0226B3E
+Name:
+  TargetLanguage: English
+  Value: Desk Globe
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

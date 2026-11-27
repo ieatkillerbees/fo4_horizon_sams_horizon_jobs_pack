@@ -1,0 +1,14 @@
+FormKey: 0008F6:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Schoolteacher_ChalkMarkStrikethrough5
+ObjectBounds:
+  First: -24, 0, -4
+  Second: 24, 0, 4
+Model:
+  File: SetDressing\Railroad\RRChalkboardStrikethrough05.nif
+  Data: 0x0400000003000000000000000100000001000000F3F3EC1A64647300BE643C4CBF79ECA764647300BE643C4C6637D74C64647300D2EE0A8AA4A62FDC6267736D245A36B1
+Name:
+  TargetLanguage: English
+  Value: Chalk Mark (Strikethrough 5)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

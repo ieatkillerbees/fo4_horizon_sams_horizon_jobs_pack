@@ -1,0 +1,14 @@
+FormKey: 0008CC:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Journalist_PublickOccurrencesNewspaperFolded
+ObjectBounds:
+  First: -8, -6, 0
+  Second: 8, 6, 1
+Model:
+  File: Props\NewspaperPublickOccurencesLowPoly.nif
+  Data: 0x04000000030000000000000001000000000000000CDDEC6F64647300B7D70CE1D5B1EA0C64647300B7D70CE1CB583FEC64647300B7D70CE1
+Name:
+  TargetLanguage: English
+  Value: Publick Occurrences Newspaper (Folded)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

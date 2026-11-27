@@ -1,0 +1,14 @@
+FormKey: 0009D2:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Butcher_DeathclawCutDisplay
+ObjectBounds:
+  First: -44, -31, 0
+  Second: 43, 39, 31
+Model:
+  File: Props\CreatureParts\DeathclawMeat.nif
+  Data: 0x0400000003000000000000000100000000000000E459FEAA64647300EB3638653D35F8C964647300EB36386523DC2D2964647300EB363865
+Name:
+  TargetLanguage: English
+  Value: Deathclaw Cut (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

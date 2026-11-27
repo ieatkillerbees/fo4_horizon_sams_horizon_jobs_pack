@@ -1,0 +1,18 @@
+FormKey: 00089E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_ChurchOfAtomPreacher_BottleLantern3
+ObjectBounds:
+  First: -4, -5, 0
+  Second: 5, 5, 31
+PreviewTransform: 05452E:DLCCoast.esm
+Model:
+  File: DLC03\SetDressing\ChildrenOfAtom\DLC03WorkshopLanternBottle03.nif
+  Data: 0x040000000600000001000000040000000100000066D684CE646473000BD80002BF79ECA764647300BE643C4CB3C4355964647300AF818229F38E12C4646473001CDB88C5783F512E646473000BD80002B8EC307B646473001CDB88C53C020000921447E76267736DC23D6406
+Properties:
+- ActorValue: 00033F:Fallout4.esm
+  Value: 1
+Name:
+  TargetLanguage: English
+  Value: Bottle Lantern 3
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

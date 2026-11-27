@@ -1,0 +1,15 @@
+FormKey: 00087A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_ChurchOfAtomPreacher_ChildrenofAtomBanner4
+ObjectBounds:
+  First: -34, -7, -151
+  Second: 34, 0, 14
+PreviewTransform: 054542:DLCCoast.esm
+Model:
+  File: DLC03\SetDressing\ChildrenOfAtom\DLC03WorkshopCOABanner04.nif
+  Data: 0x0400000003000000000000000100000001000000152AC603646473004F04320ACC46C060646473004F04320AD2AF1580646473004F04320A5A7EEDA26267736D037E7B90
+Name:
+  TargetLanguage: English
+  Value: Children of Atom Banner (4)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,18 @@
+FormKey: 000A78:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Fishmonger_BuoysonHookLarge1
+ObjectBounds:
+  First: -25, -12, -143
+  Second: 9, 19, 2
+PreviewTransform: 05453D:DLCCoast.esm
+Model:
+  File: DLC03\SetDressing\BoatingBuoy\BuoyHangHooklLG01.nif
+  Data: 0x04000000030000000000000001000000010000008E773E1864647300CCC079C2571B387B64647300CCC079C249F2ED9B64647300CCC079C2C644D2E36267736DC99A5774
+Properties:
+- ActorValue: 000339:Fallout4.esm
+  Value: 1
+Name:
+  TargetLanguage: English
+  Value: Buoys on Hook (Large 1)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

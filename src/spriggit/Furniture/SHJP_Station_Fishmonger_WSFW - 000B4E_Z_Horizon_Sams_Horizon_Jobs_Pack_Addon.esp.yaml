@@ -1,0 +1,99 @@
+FormKey: 000B4E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Station_Fishmonger_WSFW
+VirtualMachineAdapter:
+  Scripts:
+  - Name: Script_Z_BuildObjectUpgrade
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AssignedActorLinkKeyword
+    - MutagenObjectType: ScriptObjectProperty
+      Name: BM
+      Object: 00081D:Z_Architect.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CustomAutoOutfit
+      Object: 000B1E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceActivatedBy
+      Data: 2
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: ResourceAV
+      Objects:
+      - Name: ''
+        Object: 002F1C:Z_Architect.esm
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: ResourceRating
+      Data:
+      - 1
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceType
+      Data: 1000
+    - MutagenObjectType: ScriptObjectProperty
+      Name: RM
+      Object: 003336:Z_Architect.esm
+    - MutagenObjectType: ScriptStringProperty
+      Name: sCustomVendorID
+      Data: SHJP_Fishmonger
+    - MutagenObjectType: ScriptIntProperty
+      Name: SettlerTypesAllowed
+    - MutagenObjectType: ScriptIntProperty
+      Name: vendorLevel
+      Data: 2
+    - MutagenObjectType: ScriptIntProperty
+      Name: VendorType
+      Data: -1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WM
+      Object: 00268C:Z_Architect.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -19, 17, 54
+  Second: 23, 54, 99
+PreviewTransform: 0F9027:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Fish Market
+Model:
+  File: DLC03\SetDressing\FishWeightScale\FishWeightScale02_4Anim.nif
+  Data: 0x0400000004000000000000000200000001000000D07B24C864647300BE10D28A091722AB64647300BE10D28A17FEF74B64647300BE10D28A0F2C2A00646473001CDB88C54D0921936267736D7F5422F5
+Keywords:
+- 020592:Fallout4.esm
+- 04B75E:DLCCoast.esm
+- 05C2A3:Fallout4.esm
+- 06E9C7:Fallout4.esm
+- 0844A8:Fallout4.esm
+- 12F848:Fallout4.esm
+- 18F691:Fallout4.esm
+- 1CD02B:Fallout4.esm
+- 0029A3:Z_Architect.esm
+Properties:
+- ActorValue: 12722C:Fallout4.esm
+  Value: 40
+- ActorValue: 129A8C:Fallout4.esm
+  Value: 1
+- ActorValue: 249E5D:Fallout4.esm
+  Value: 1
+- ActorValue: 00033E:Fallout4.esm
+  Value: 128
+- ActorValue: 10C847:Fallout4.esm
+  Value: 3
+PNAM: 0xCC4C3300
+Flags:
+- HasModel
+UsesSkill: 88
+MarkerModel: DLC03\Markers\FishWeightScale.nif
+MarkerParameters:
+- Enabled: True
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0

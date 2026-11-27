@@ -1,0 +1,95 @@
+FormKey: 00080F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+MajorRecordFlagsRaw: 8192
+EditorID: SHJP_Station_Undertaker
+Fallout4MajorRecordFlags:
+- 0x2000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: Script_Z_BuildObjectUpgrade
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AssignedActorLinkKeyword
+    - MutagenObjectType: ScriptObjectProperty
+      Name: BM
+      Object: 00081D:Z_Architect.esm
+    - MutagenObjectType: ScriptStructListProperty
+      Name: BuildObject
+      Structs:
+      - Members:
+        - MutagenObjectType: ScriptObjectProperty
+          Name: BuildObj
+          Object: 0050D6:Z_Architect.esm
+        - MutagenObjectType: ScriptFloatProperty
+          Name: Height
+          Data: 0.2
+        - MutagenObjectType: ScriptFloatProperty
+          Name: Rotation
+          Data: 90
+        - MutagenObjectType: ScriptIntProperty
+          Name: Type
+          Data: 35
+        - MutagenObjectType: ScriptFloatProperty
+          Name: Forward
+          Data: 12
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CustomAutoOutfit
+      Object: 000808:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceActivatedBy
+      Data: 1
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: ResourceAV
+      Objects:
+      - Name: ''
+        Object: 003090:Z_Architect.esm
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: ResourceRating
+      Data:
+      - 1
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceType
+      Data: 1000
+    - MutagenObjectType: ScriptBoolProperty
+      Name: ResourceUpdateTotals
+      Data: True
+    - MutagenObjectType: ScriptObjectProperty
+      Name: RM
+      Object: 003336:Z_Architect.esm
+    - MutagenObjectType: ScriptIntProperty
+      Name: SettlerTypesAllowed
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WM
+      Object: 00268C:Z_Architect.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -154, -87, -27
+  Second: 152, 60, 88
+PreviewTransform: 1A03DD:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Undertaker
+Model:
+  File: Z_Horizon\Workshop\WorkshopJobSanitation01.nif
+  Data: 0x040000000F000000000000000500000005000000003D5B8464647300DAC2327CD9515DE764647300DAC2327CBD9EC32164647300DAC2327C64F2C54264647300DAC2327CB0E4DF1464647300DAC2327C6988D97764647300DAC2327CD6602A0164647300DAC2327C0F0C2C6264647300DAC2327C02B470C664647300DAC2327CDBD876A564647300DAC2327CC531A34564647300DAC2327C11E5F98264647300DAC2327C77610C9764647300DAC2327C7A1B10A264647300DAC2327CC7B8880764647300DAC2327C91FE5FB16267736DFAFCA62E96965A016267736DFAFCA62EB2AA61036267736DFAFCA62EFB61461C6267736DFAFCA62E59595A436267736DFAFCA62E
+Keywords:
+- 1CD02B:Fallout4.esm
+Properties:
+- ActorValue: 12722C:Fallout4.esm
+  Value: 20
+- ActorValue: 129A8C:Fallout4.esm
+  Value: 1
+PNAM: 0x00000000
+Flags:
+- IgnoredBySandbox
+- HasModel
+Items: []
+UsesSkill: 83
+MarkerParameters:
+- Enabled: True
+  Unknown: 0x000000
+WBDTDataTypeState:
+- Break0
+MajorFlags:
+- 0x2000

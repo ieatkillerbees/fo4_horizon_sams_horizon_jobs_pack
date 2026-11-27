@@ -1,0 +1,14 @@
+FormKey: 000A4C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Fishmonger_NetFloat
+ObjectBounds:
+  First: -4, -4, -4
+  Second: 4, 4, 4
+Model:
+  File: DLC03\SetDressing\FishNets\NetBuoy01.nif
+  Data: 0x040000000300000000000000010000000100000089C821A664647300CCC079C250A427C564647300CCC079C24E4DF22564647300CCC079C2DA79994D6267736DC99A5774
+Name:
+  TargetLanguage: English
+  Value: Net Float
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

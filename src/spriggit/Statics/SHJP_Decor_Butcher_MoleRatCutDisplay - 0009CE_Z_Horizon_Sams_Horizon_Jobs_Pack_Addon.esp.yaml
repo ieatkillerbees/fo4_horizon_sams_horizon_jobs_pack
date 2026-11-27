@@ -1,0 +1,14 @@
+FormKey: 0009CE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Butcher_MoleRatCutDisplay
+ObjectBounds:
+  First: -19, -11, -2
+  Second: 18, 11, 6
+Model:
+  File: SetDressing\MoleratMeat\MoleratMeat.nif
+  Data: 0x040000000300000000000000010000000100000092E8DF65646473007258AA524B84D906646473007258AA52556D0CE6646473007258AA5289CA23816267736DC23D6406
+Name:
+  TargetLanguage: English
+  Value: Mole Rat Cut (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

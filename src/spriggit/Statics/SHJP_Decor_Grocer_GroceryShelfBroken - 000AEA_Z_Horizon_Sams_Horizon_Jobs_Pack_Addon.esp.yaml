@@ -1,0 +1,14 @@
+FormKey: 000AEA:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Grocer_GroceryShelfBroken
+ObjectBounds:
+  First: -66, -128, 0
+  Second: 66, 128, 160
+Model:
+  File: SetDressing\Shelving\Shelf_Broken.nif
+  Data: 0x030000000400000000000000020000003260BC5B6464730074CD8431EB0CBA386464730074CD8431F5E56FD86464730074CD8431F908D512646473001CDB88C5
+Name:
+  TargetLanguage: English
+  Value: Grocery Shelf (Broken)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

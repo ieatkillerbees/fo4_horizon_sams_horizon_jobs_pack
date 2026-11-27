@@ -1,0 +1,13 @@
+FormKey: 000862:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Barber_BarbersScissors
+ObjectBounds:
+  First: -2, -6, 0
+  Second: 3, 9, 0
+PreviewTransform: 06AAC0:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Barber's Scissors
+Model:
+  File: Props\ScissorsBarber01.nif
+  Data: 0x040000000300000000000000010000000000000026F92AF864647300B7D70CE1FF952C9B64647300B7D70CE1E17CF97B64647300B7D70CE1
+OnLocalMap: True

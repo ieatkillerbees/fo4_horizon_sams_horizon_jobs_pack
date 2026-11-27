@@ -1,0 +1,14 @@
+FormKey: 0009E0:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Butcher_CuttingBoard
+ObjectBounds:
+  First: -25, -7, 0
+  Second: 13, 7, 3
+Model:
+  File: Props\Cuttingboard.nif
+  Data: 0x0400000003000000000000000100000001000000F9F6B36664647300B7D70CE1209AB50564647300B7D70CE13E7360E564647300B7D70CE1E298FC1D6267736DAEEF2E19
+Name:
+  TargetLanguage: English
+  Value: Cutting Board
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

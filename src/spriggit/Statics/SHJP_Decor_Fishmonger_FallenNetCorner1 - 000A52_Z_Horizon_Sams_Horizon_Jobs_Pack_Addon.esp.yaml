@@ -1,0 +1,14 @@
+FormKey: 000A52:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Fishmonger_FallenNetCorner1
+ObjectBounds:
+  First: -128, -196, -17
+  Second: 201, 254, 58
+Model:
+  File: DLC03\SetDressing\FishNets\FishNetFallenCor01.nif
+  Data: 0x040000000300000000000000020000000200000043A2FA92646473009CFFA799B689E474646473009CFFA7995D4B2F72646473009CFFA799E8C80A5E6267736D24E6E82D673C602E6267736D24E6E82D
+Name:
+  TargetLanguage: English
+  Value: Fallen Net, Corner (1)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

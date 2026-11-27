@@ -1,0 +1,14 @@
+FormKey: 000954:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_OpenGraveCompact
+ObjectBounds:
+  First: -93, -197, -27
+  Second: 93, 196, 11
+Model:
+  File: Landscape\Grave_FreshOpen_ShortSkirt.nif
+  Data: 0x0400000003000000000000000100000001000000F6DDE9B164647300F44F6BF22FB1EFD264647300F44F6BF231583A3264647300F44F6BF2965CA88C6267736DACD27DDC
+Name:
+  TargetLanguage: English
+  Value: Open Grave (Compact)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

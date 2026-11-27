@@ -1,0 +1,136 @@
+FormKey: 000B52:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Station_Baker_WSFW
+VirtualMachineAdapter:
+  Scripts:
+  - Name: Script_Z_BuildObjectUpgrade
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AssignedActorLinkKeyword
+    - MutagenObjectType: ScriptObjectProperty
+      Name: BM
+      Object: 00081D:Z_Architect.esm
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bMarkersGetOwnership
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CustomAutoOutfit
+      Object: 000807:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FurnitureBase
+      Object: 23AD9F:Fallout4.esm
+    - MutagenObjectType: ScriptStringListProperty
+      Name: FurnitureMarkerNodes
+      Data:
+      - RobotNode
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceActivatedBy
+      Data: 2
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: ResourceAV
+      Objects:
+      - Name: ''
+        Object: 002F1C:Z_Architect.esm
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: ResourceRating
+      Data:
+      - 1
+    - MutagenObjectType: ScriptIntProperty
+      Name: ResourceType
+      Data: 1000
+    - MutagenObjectType: ScriptObjectProperty
+      Name: RM
+      Object: 003336:Z_Architect.esm
+    - MutagenObjectType: ScriptStringProperty
+      Name: sCustomVendorID
+      Data: SHJP_Baker
+    - MutagenObjectType: ScriptIntProperty
+      Name: SettlerTypesAllowed
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SpecialFurnitureBase
+      Object: 249F17:Fallout4.esm
+    - MutagenObjectType: ScriptStringProperty
+      Name: SpecialFurnitureBaseNode
+      Data: RobotNode
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SpecialFurniturePlacementKeyword
+      Object: 02CB73:Fallout4.esm
+    - MutagenObjectType: ScriptIntProperty
+      Name: vendorLevel
+      Data: 2
+    - MutagenObjectType: ScriptIntProperty
+      Name: VendorType
+      Data: -1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WM
+      Object: 00268C:Z_Architect.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -109, -88, 0
+  Second: 102, 90, 248
+PreviewTransform: 0F9027:Fallout4.esm
+Name:
+  TargetLanguage: English
+  Value: Baker
+Model:
+  File: Z_Horizon\Vendors\WorkshopVendorModularBar02.nif
+  Data: 0x040000000C000000000000000400000004000000A996953064647300CF9BAE5E70FA935364647300CF9BAE5EFA38341E64647300CF9BAE5E2354327D64647300CF9BAE5E9EFC573164647300CF9BAE5E4790515264647300CF9BAE5EC742113364647300CF9BAE5E1E2E175064647300CF9BAE5E00C7C2B064647300CF9BAE5E597984B264647300CF9BAE5E3DBDE79D64647300CF9BAE5E6E1346B364647300CF9BAE5E064ECBE86267736DDA1F6BE7BC1FC2716267736DDA1F6BE7771B3A7F6267736DDA1F6BE72A2FC5066267736DDA1F6BE7
+Keywords:
+- 020592:Fallout4.esm
+- 05BC4E:Fallout4.esm
+- 05C2A3:Fallout4.esm
+- 06E9C7:Fallout4.esm
+- 0844A8:Fallout4.esm
+- 12F848:Fallout4.esm
+- 18F691:Fallout4.esm
+- 1CD02B:Fallout4.esm
+- 0029A3:Z_Architect.esm
+Properties:
+- ActorValue: 12722C:Fallout4.esm
+  Value: 40
+- ActorValue: 129A8C:Fallout4.esm
+  Value: 1
+- ActorValue: 249E5D:Fallout4.esm
+  Value: 1
+- ActorValue: 10C847:Fallout4.esm
+  Value: 3
+PNAM: 0x00000000
+Flags:
+- HasModel
+UsesSkill: 70
+MarkerEntryPoints:
+- Type:
+  - Sit
+  Points:
+  - Front
+  - Right
+  - Left
+- Type:
+  - Sit
+  Points:
+  - Front
+  - Right
+  - Left
+- Type:
+  - Sit
+  Points:
+  - Front
+  - Right
+  - Left
+MarkerModel: Markers\MarkerBarShopKeep.nif
+MarkerParameters:
+- Enabled: True
+  Offset: 0, 60, 0
+  RotationZ: 180.00006
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0

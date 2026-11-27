@@ -1,0 +1,14 @@
+FormKey: 000932:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Schoolteacher_KidsLunchbox20
+ObjectBounds:
+  First: -7, -3, 0
+  Second: 7, 3, 13
+Model:
+  File: DLC04\SetDressing\LunchBoxKids\DLC04LunchBoxKids02.nif
+  Data: 0x0400000003000000000000000100000001000000E5D4712864647300F16A33473CB8774B64647300F16A33472251A2AB64647300F16A3347486AADE56267736DEC1AEFE9
+Name:
+  TargetLanguage: English
+  Value: Kids' Lunchbox (20)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,39 @@
+FormKey: 00082E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 8940
+EditorID: SHJP_Quest_MenuInstaller
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SettlementMenuManager:MenuInstaller
+    Properties:
+    - MutagenObjectType: ScriptStringProperty
+      Name: Author
+      Data: Sam
+    - MutagenObjectType: ScriptStructListProperty
+      Name: Menus
+      Structs:
+      - Members:
+        - MutagenObjectType: ScriptObjectProperty
+          Name: TargetMenu
+          Object: 001081:Z_Architect.esm
+        - MutagenObjectType: ScriptObjectProperty
+          Name: ModMenu
+          Object: 000801:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptStringProperty
+      Name: ModName
+      Data: Sam's Horizon Jobs Pack
+    - MutagenObjectType: ScriptStringProperty
+      Name: PluginName
+      Data: Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  Script:
+    Name: ''
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  - RunOnce
+  Unused: 118
+UnusedConditions: []
+Aliases: []

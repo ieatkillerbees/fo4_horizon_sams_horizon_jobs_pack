@@ -1,0 +1,14 @@
+FormKey: 000994:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_FlowerVaseClean2d
+ObjectBounds:
+  First: -7, -5, 0
+  Second: 5, 9, 31
+Model:
+  File: SetDressing\PlayerHouseClutterClean\Vases\VaseVintageCleanFlowers02d.nif
+  Data: 0x0400000006000000000000000200000002000000551AF439646473000A810AF48C76F25A646473000A810AF481E9D017646473008A103AF05885D674646473008A103AF0466C0394646473008A103AF0929F27BA646473000A810AF4C421888A6267736DD28D2CDE6AD66F3B6267736DCEF9529C
+Name:
+  TargetLanguage: English
+  Value: Flower Vase, Clean (2d)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

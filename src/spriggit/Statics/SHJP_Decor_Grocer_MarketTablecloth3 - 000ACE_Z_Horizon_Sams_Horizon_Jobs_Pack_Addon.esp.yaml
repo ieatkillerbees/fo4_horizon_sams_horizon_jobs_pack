@@ -1,0 +1,14 @@
+FormKey: 000ACE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Grocer_MarketTablecloth3
+ObjectBounds:
+  First: -31, -30, 1
+  Second: -31, 60, 56
+Model:
+  File: DLC04\SetDressing\NukaMarket\NukaMarketTableCloth03.nif
+  Data: 0x04000000030000000000000001000000010000002DE09288646473003CDF246CF48C94EB646473003CDF246CEA65410B646473003CDF246CDE1D78056267736D6710BA09
+Name:
+  TargetLanguage: English
+  Value: Market Tablecloth (3)
+MaxAngle: 90
+LeafAmplitude: 2
+LeafFrequency: 2

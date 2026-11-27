@@ -1,0 +1,86 @@
+FormKey: 000817:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+MajorRecordFlagsRaw: 8192
+VersionControl: 79108
+EditorID: SHJP_Furn_Preacher_ChurchPew
+Version2: 2
+Fallout4MajorRecordFlags:
+- 0x2000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: workshopobjectscript
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowAutoRepair
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowPlayerAssignment
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -123, -20, 0
+  Second: 124, 23, 67
+Name:
+  TargetLanguage: English
+  Value: Church Pew
+Model:
+  File: SetDressing\Church\ChurchPew01.nif
+  Data: 0x0400000005000000000000000300000001000000AFC1F306646473004AC1B43376ADF565646473004AC1B433135E3D94646473004AC1B4339BF1649F646473004AC1B4330F2C2A00646473001CDB88C5681932396267736DD8CB5EBD
+Keywords:
+- 140F74:Fallout4.esm
+- 18F692:Fallout4.esm
+- 030BB2:Fallout4.esm
+- 144A65:Fallout4.esm
+PNAM: 0x00000000
+Flags:
+- HasModel
+UsesSkill: 70
+MarkerEntryPoints:
+- Type:
+  - Sit
+  Points:
+  - Front
+  - Right
+  - Left
+MarkerParameters:
+- Enabled: True
+  Offset: 32, 0, 0
+  EntryTypes:
+  - Front
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- Enabled: True
+  Offset: -32, 0, 0
+  EntryTypes:
+  - Front
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- Enabled: True
+  Offset: -85, 0, 0
+  EntryTypes:
+  - Front
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+- Enabled: True
+  Offset: 85, 0, 0
+  EntryTypes:
+  - Front
+  - Right
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0
+MajorFlags:
+- 0x2000

@@ -1,0 +1,57 @@
+FormKey: 00081E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+MajorRecordFlagsRaw: 536879120
+VersionControl: 466735
+EditorID: SHJP_Furn_Schoolteacher_SchoolDesk
+Version2: 10
+Fallout4MajorRecordFlags:
+- 0x10
+- 0x2000
+- 0x20000000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: workshopobjectscript
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowAutoRepair
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bAllowPlayerAssignment
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+ObjectBounds:
+  First: -26, -35, 0
+  Second: 26, 35, 61
+Name:
+  TargetLanguage: English
+  Value: School Desk
+Model:
+  File: Furniture\School\SchoolDesk01.nif
+  Data: 0x04000000030000000000000001000000010000006097289D64647300E8FA4AFAB9FB2EFE64647300E8FA4AFAA712FB1E64647300E8FA4AFA4195F2EF6267736D5BEC9606
+Keywords:
+- 142461:Fallout4.esm
+- 144A65:Fallout4.esm
+- 18F692:Fallout4.esm
+- 030BB2:Fallout4.esm
+PNAM: 0x00000000
+Flags:
+- HasModel
+UsesSkill: 83
+MarkerParameters:
+- Enabled: True
+  RotationZ: 180.00006
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
+WBDTDataTypeState:
+- Break0
+MajorFlags:
+- 0x10
+- 0x2000
+- ChildCanUse

@@ -1,0 +1,14 @@
+FormKey: 000982:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Undertaker_GravediggersShovel
+ObjectBounds:
+  First: -10, -3, -18
+  Second: 10, 1, 95
+Model:
+  File: SetDressing\Shovel01.nif
+  Data: 0x04000000030000000000000001000000010000009F58E059646473000BD800024634E63A646473000BD8000258DD33DA646473000BD80002AD3F1BD66267736DC23D6406
+Name:
+  TargetLanguage: English
+  Value: Gravedigger's Shovel
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1

@@ -1,0 +1,14 @@
+FormKey: 000B29:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Butcher_L0
+MaxCount: 0
+Flags:
+- UseAll
+Entries:
+- Data:
+    Level: 1
+    Reference: 004E9D:Z_Architect.esm
+    Count: 6
+- Data:
+    Level: 1
+    Reference: 003958:Z_Architect.esm
+    Count: 1

@@ -1,0 +1,14 @@
+FormKey: 000B0A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Decor_Grocer_GourdDisplay
+ObjectBounds:
+  First: -8, -8, -5
+  Second: 7, 8, 7
+Model:
+  File: Landscape\Plants\Ingredients\Pumpkin.nif
+  Data: 0x040000000200000000000000010000000000000073A66AE7646473008A103AF06D4FBF07646473008A103AF0
+Name:
+  TargetLanguage: English
+  Value: Gourd (Display)
+MaxAngle: 90
+LeafAmplitude: 1
+LeafFrequency: 1
