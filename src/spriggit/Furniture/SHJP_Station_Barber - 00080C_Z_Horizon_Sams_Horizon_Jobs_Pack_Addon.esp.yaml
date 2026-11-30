@@ -49,16 +49,22 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: WorkshopParent
       Object: 02058E:Fallout4.esm
+  - Name: FaceGenBarberChairScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AnimFaceArchetypePlayer
+      Object: 0D755E:Fallout4.esm
+    - MutagenObjectType: ScriptBoolProperty
+      Name: HasBarber
 ObjectBounds:
-  First: -66, -87, 0
-  Second: 66, 18, 93
+  First: -50, -50, 0
+  Second: 68, 50, 71
 PreviewTransform: 1A03DD:Fallout4.esm
 Name:
   TargetLanguage: English
   Value: Barber
 Model:
-  File: Z_Horizon\Workshop\WorkshopTrainingSinger01.nif
-  Data: 0x040000000F000000000000000500000005000000003D5B8464647300DAC2327CD9515DE764647300DAC2327CBD9EC32164647300DAC2327C64F2C54264647300DAC2327CB0E4DF1464647300DAC2327C6988D97764647300DAC2327CD6602A0164647300DAC2327C0F0C2C6264647300DAC2327C02B470C664647300DAC2327CDBD876A564647300DAC2327CC531A34564647300DAC2327C11E5F98264647300DAC2327C77610C9764647300DAC2327C7A1B10A264647300DAC2327CC7B8880764647300DAC2327C91FE5FB16267736DFAFCA62E96965A016267736DFAFCA62EB2AA61036267736DFAFCA62EFB61461C6267736DFAFCA62E59595A436267736DFAFCA62E
+  File: SHJP\Stations\SHJP_Station_Barber.nif
 Keywords:
 - 020592:Fallout4.esm
 - 06E9C7:Fallout4.esm
@@ -75,19 +81,24 @@ PNAM: 0x00000000
 Flags:
 - HasModel
 UsesSkill: 88
-MarkerModel: Markers\MarkerGuardPost.nif
+MarkerModel: Markers\BarberMarker.nif
 MarkerParameters:
 - Enabled: True
-  RotationZ: 180.00006
+  Keyword: 0306FE:Fallout4.esm
   EntryTypes:
   - Front
   - Behind
   - Right
   - Left
   - Other
-  - 0x20
-  - 0x40
-  - 0x80
+  Unknown: 0xFFFFFF
+- Enabled: True
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
   Unknown: 0xFFFFFF
 NavmeshGeometry:
   Parent:
