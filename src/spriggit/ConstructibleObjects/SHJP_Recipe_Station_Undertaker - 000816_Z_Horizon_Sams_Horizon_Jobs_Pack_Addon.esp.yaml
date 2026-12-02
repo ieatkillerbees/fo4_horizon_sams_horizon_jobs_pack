@@ -15,7 +15,7 @@ Components:
   Count: 20
 Description:
   TargetLanguage: English
-  Value: "It's a dirty job, but someone's gotta do it.  Adds +1 Sanitation and +20 Bonus Happiness.  (Limit: 1 per settlement)"
+  Value: "It's a dirty job, but someone's gotta do it.  Adds +1 Sanitation when assigned and +20 Bonus Happiness.  (Limit: 1 per settlement)"
 Conditions:
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan

@@ -27,6 +27,7 @@ Conditions:
     Reference: 000014:Fallout4.esm
     Function: HasPerk
     ParameterOneRecord: 123D60:Z_Horizon.esp
+    ParameterOneNumber: 85081440
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
   Data:
@@ -43,6 +44,7 @@ Conditions:
     MutagenObjectType: FunctionConditionData
     Function: GetWorkshopObjectCount
     ParameterOneRecord: 000B7B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 100666235
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
   Data:

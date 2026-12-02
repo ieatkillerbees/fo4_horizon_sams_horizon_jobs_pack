@@ -45,5 +45,5 @@ Parts:
 - Static: 0039ED:DLCCoast.esm
   Placements:
   - Position: 1.3043213, -41.78296, 1.0377197
-    Rotation: 0, -0, -3.1415923
+    Rotation: 0, 0, -3.1415923
     Scale: 1

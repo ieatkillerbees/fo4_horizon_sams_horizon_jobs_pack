@@ -27,8 +27,9 @@ Horizon 1.9.4d. Four of the jobs are food vendors that buy and sell only their o
 | Grocer | Trader/vendor | Grocery Stand vendor mat (cash register, shopping basket) | Prewar shirt and slacks, newsboy cap |
 
 All outfits are settler-only. The Entertainer jobs use Horizon's Entertainer cap, production
-and rank progression; the Undertaker uses Sanitation. The Undertaker is limited to one per
-settlement.
+and rank progression; the Undertaker provides Sanitation when assigned. The Undertaker is
+limited to one per settlement. Scrap existing Undertaker stations before updating, then rebuild
+and assign them afterward.
 
 ### Vendor mats
 

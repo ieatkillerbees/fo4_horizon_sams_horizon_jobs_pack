@@ -36,7 +36,7 @@ VirtualMachineAdapter:
       Object: 000808:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     - MutagenObjectType: ScriptIntProperty
       Name: ResourceActivatedBy
-      Data: 1
+      Data: 2
     - MutagenObjectType: ScriptObjectListProperty
       Name: ResourceAV
       Objects:
@@ -73,6 +73,7 @@ Name:
 Model:
   File: SHJP\Stations\SHJP_Station_Undertaker.nif
 Keywords:
+- 020592:Fallout4.esm
 - 1CD02B:Fallout4.esm
 Properties:
 - ActorValue: 12722C:Fallout4.esm

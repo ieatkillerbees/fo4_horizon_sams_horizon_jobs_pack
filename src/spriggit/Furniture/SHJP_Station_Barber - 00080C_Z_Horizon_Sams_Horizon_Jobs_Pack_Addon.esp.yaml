@@ -5,6 +5,13 @@ Fallout4MajorRecordFlags:
 - 0x2000
 VirtualMachineAdapter:
   Scripts:
+  - Name: FaceGenBarberChairScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AnimFaceArchetypePlayer
+      Object: 0D755E:Fallout4.esm
+    - MutagenObjectType: ScriptBoolProperty
+      Name: HasBarber
   - Name: Script_Z_BuildObjectUpgrade
     Properties:
     - MutagenObjectType: ScriptObjectProperty
@@ -49,13 +56,6 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: WorkshopParent
       Object: 02058E:Fallout4.esm
-  - Name: FaceGenBarberChairScript
-    Properties:
-    - MutagenObjectType: ScriptObjectProperty
-      Name: AnimFaceArchetypePlayer
-      Object: 0D755E:Fallout4.esm
-    - MutagenObjectType: ScriptBoolProperty
-      Name: HasBarber
 ObjectBounds:
   First: -50, -50, 0
   Second: 68, 50, 71

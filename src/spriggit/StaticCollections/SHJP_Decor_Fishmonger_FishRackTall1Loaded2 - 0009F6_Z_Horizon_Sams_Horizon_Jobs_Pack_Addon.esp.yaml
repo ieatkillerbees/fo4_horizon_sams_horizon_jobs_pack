@@ -13,7 +13,7 @@ Filter: DLC03\SetDressing\FishRacks\
 Parts:
 - Static: 00190A:DLCCoast.esm
   Placements:
-  - Rotation: -0, -0, -3.1415899
+  - Rotation: 0, 0, -3.1415899
     Scale: 1
 - Static: 0024E4:DLCCoast.esm
   Placements:
