@@ -14,23 +14,6 @@ VirtualMachineAdapter:
       Object: 00081D:Z_Architect.esm
     - MutagenObjectType: ScriptStructListProperty
       Name: BuildObject
-      Structs:
-      - Members:
-        - MutagenObjectType: ScriptObjectProperty
-          Name: BuildObj
-          Object: 0050D6:Z_Architect.esm
-        - MutagenObjectType: ScriptFloatProperty
-          Name: Height
-          Data: 0.2
-        - MutagenObjectType: ScriptFloatProperty
-          Name: Rotation
-          Data: 90
-        - MutagenObjectType: ScriptIntProperty
-          Name: Type
-          Data: 35
-        - MutagenObjectType: ScriptFloatProperty
-          Name: Forward
-          Data: 12
     - MutagenObjectType: ScriptObjectProperty
       Name: CustomAutoOutfit
       Object: 000808:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
@@ -74,6 +57,9 @@ Model:
   File: SHJP\Stations\SHJP_Station_Undertaker.nif
 Keywords:
 - 020592:Fallout4.esm
+- 06E9C7:Fallout4.esm
+- 18F691:Fallout4.esm
+- 0366B7:Fallout4.esm
 - 1CD02B:Fallout4.esm
 Properties:
 - ActorValue: 12722C:Fallout4.esm
@@ -82,13 +68,24 @@ Properties:
   Value: 1
 PNAM: 0x00000000
 Flags:
-- IgnoredBySandbox
 - HasModel
 Items: []
 UsesSkill: 83
+MarkerModel: Markers\MarkerPushBroom.nif
 MarkerParameters:
 - Enabled: True
-  Unknown: 0x000000
+  Offset: 0, 2, 0.2
+  RotationZ: 90
+  EntryTypes:
+  - Front
+  - Behind
+  - Right
+  - Left
+  - Other
+  - 0x20
+  - 0x40
+  - 0x80
+  Unknown: 0xFFFFFF
 WBDTDataTypeState:
 - Break0
 MajorFlags:

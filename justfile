@@ -56,7 +56,8 @@ validate:
             Containers) re="SHJP_Chest_${J}_L[0-2]" ;;
             Factions) re="SHJP_Faction_${J}" ;;
             FormLists) re="SHJP_List_(Menu(_${J})?|Chests_${J}|Buy_${J})" ;;
-            Keywords) re="SHJP_Category(_${J}(_(Vendors|Stations|Decor))?)?" ;;
+            Keywords) re="SHJP_Category(_${J}(_(Vendors|Stations|Decor))?)?|SHJP_KW_${W}" ;;
+            Packages) re="SHJP_Package_${W}" ;;
             Quests) re="SHJP_Quest_${W}" ;;
             Globals) re="SHJP_Global_${W}" ;;
             *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
