@@ -52,7 +52,7 @@ validate:
             ConstructibleObjects) re="SHJP_Recipe_(Station_${J}(_WSFW)?|Furn_${J}_${W}(_WSFW)?|Decor_${J}_${W})" ;;
             Outfits) re="SHJP_Outfit_${J}" ;;
             Armors) re="SHJP_Armor_${W}_${W}" ;;
-            LeveledItems) re="SHJP_LL_Armor_${W}_${W}|SHJP_LL_Stock_${J}_L[0-2]" ;;
+            LeveledItems) re="SHJP_LL_Armor_${W}_${W}|SHJP_LL_Stock_${J}(_L[0-2]|_${W}(_L[0-2])?)" ;;
             Containers) re="SHJP_Chest_${J}_L[0-2]" ;;
             Factions) re="SHJP_Faction_${J}" ;;
             FormLists) re="SHJP_List_(Menu(_${J})?|Chests_${J}|Buy_${J})" ;;

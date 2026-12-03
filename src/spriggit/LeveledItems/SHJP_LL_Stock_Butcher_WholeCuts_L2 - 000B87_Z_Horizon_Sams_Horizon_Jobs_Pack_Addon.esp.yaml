@@ -1,0 +1,63 @@
+FormKey: 000B87:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Butcher_WholeCuts_L2
+MaxCount: 0
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 074D0E:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 074D10:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 01C714:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 01C710:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04D2E7:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04BA11:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 056A4A:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 056A49:DLCCoast.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04AA17:DLCNukaWorld.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04B419:DLCNukaWorld.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04AA1E:DLCNukaWorld.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04AA23:DLCNukaWorld.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 0138C3:DLCNukaWorld.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 0138C5:DLCNukaWorld.esm
+    Count: 1
