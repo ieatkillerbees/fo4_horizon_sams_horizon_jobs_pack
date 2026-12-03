@@ -1,0 +1,19 @@
+FormKey: 000B8B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Grocer_SpecialtyEggs_L2
+MaxCount: 0
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 23E9D4:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 046939:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 04693B:Fallout4.esm
+    Count: 1
