@@ -6,13 +6,5 @@ Flags:
 Entries:
 - Data:
     Level: 1
-    Reference: 002A08:Z_Architect.esm
-    Count: 4
-- Data:
-    Level: 1
-    Reference: 002A09:Z_Architect.esm
-    Count: 4
-- Data:
-    Level: 1
-    Reference: 002A0A:Z_Architect.esm
-    Count: 4
+    Reference: 000B88:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 12

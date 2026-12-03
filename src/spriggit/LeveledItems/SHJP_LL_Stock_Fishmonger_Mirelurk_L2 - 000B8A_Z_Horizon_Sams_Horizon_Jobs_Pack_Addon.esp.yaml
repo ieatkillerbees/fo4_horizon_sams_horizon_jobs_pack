@@ -1,0 +1,15 @@
+FormKey: 000B8A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_LL_Stock_Fishmonger_Mirelurk_L2
+MaxCount: 0
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 20D3DE:Fallout4.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 032C2E:DLCCoast.esm
+    Count: 1

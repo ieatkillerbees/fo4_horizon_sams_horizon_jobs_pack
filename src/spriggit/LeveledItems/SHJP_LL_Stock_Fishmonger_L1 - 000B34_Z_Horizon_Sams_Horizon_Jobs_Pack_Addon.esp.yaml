@@ -6,9 +6,5 @@ Flags:
 Entries:
 - Data:
     Level: 1
-    Reference: 0330FF:Fallout4.esm
-    Count: 2
-- Data:
-    Level: 1
-    Reference: 033100:Fallout4.esm
-    Count: 2
+    Reference: 000B89:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    Count: 4
