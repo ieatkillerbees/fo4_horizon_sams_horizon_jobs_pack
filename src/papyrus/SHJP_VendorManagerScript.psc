@@ -2,8 +2,8 @@ ScriptName SHJP_VendorManagerScript extends Quest
 { Sam's Horizon Jobs Pack Vendor Management
   QUST SHJP_VendorManager
 
-  Introduces a soft dependency on Workshop Framework via CallFunction. If WSFW is available, register
-  the vendors via RegisterCustomVendor. Without WSFW, they're regular degular.
+  Detects if Workshop Framework is available. If so, register the vendors via RegisterCustomVendor. 
+  Without WSFW, they're regular degular.
 
   SPDX-FileCopyrightText: 2026 Samantha Quinones <ieatkillerbees@gmail.com>
   SPDX-License-Identifier: MIT
@@ -13,6 +13,7 @@ ScriptName SHJP_VendorManagerScript extends Quest
 GlobalVariable Property SHJP_WSFWInstalled Auto Const Mandatory
 FormList[] Property VendorChestLists Auto Const Mandatory
 Faction[] Property VendorFactions Auto Const Mandatory
+Keyword Property VendorFoodKeyword Auto Const Mandatory
 
 ; consts
 String Property sWSFWPlugin = "WorkshopFramework.esm" AutoReadOnly
@@ -61,8 +62,10 @@ Function RegisterVendors()
 		Debug.Trace(Self + " SHJP vendors: WorkshopParentScript not found, skipping registration", 1)
 		Return
 	EndIf
+	Debug.Trace(Self + " SHJP vendors: WorkshopParentScript resolved = " + kWSFWParent)
 
 	String[] ids = GetVendorIDs()
+	Debug.Trace(Self + " SHJP vendors: IDs=" + ids.Length + ", chest lists=" + VendorChestLists.Length + ", factions=" + VendorFactions.Length)
 	If VendorChestLists.Length != ids.Length || VendorFactions.Length != ids.Length
 		Debug.Trace(Self + " SHJP vendors: property arrays do not match vendor ID count, skipping", 2)
 		Return
@@ -72,13 +75,17 @@ Function RegisterVendors()
 	While i < ids.Length
 		; WSFW: RegisterCustomVendor(String aCustomVendorID, FormList aVendorContainerList,
 		;                            Keyword aVendorKeyword, Faction aCustomVendorFaction)
-		; Keyword is only added to the assigned actor (not a buy filter), so None.
+		; Leave the faction blank so WSFW supplies WorkshopVendorFactionMisc, which has
+		; the framework's workshop-vendor dialogue handling.
 		Var[] kArgs = new Var[4]
 		kArgs[0] = ids[i]
 		kArgs[1] = VendorChestLists[i]
-		kArgs[2] = None
-		kArgs[3] = VendorFactions[i]
+		kArgs[2] = VendorFoodKeyword
+		Faction kVendorFaction = None
+		kArgs[3] = kVendorFaction
+		Debug.Trace(Self + " SHJP vendors: registering index=" + i + " id=" + ids[i] + " chestList=" + VendorChestLists[i] + " keyword=" + VendorFoodKeyword + " faction=WSFW default")
 		kWSFWParent.CallFunction("RegisterCustomVendor", kArgs)
+		Debug.Trace(Self + " SHJP vendors: registration call returned for id=" + ids[i])
 		i += 1
 	EndWhile
 EndFunction

@@ -24,7 +24,7 @@ VirtualMachineAdapter:
       Name: ResourceAV
       Objects:
       - Name: ''
-        Object: 003090:Z_Architect.esm
+        Object: 002F1B:Z_Architect.esm
     - MutagenObjectType: ScriptFloatListProperty
       Name: ResourceRating
       Data:
@@ -32,9 +32,6 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptIntProperty
       Name: ResourceType
       Data: 1000
-    - MutagenObjectType: ScriptBoolProperty
-      Name: ResourceUpdateTotals
-      Data: True
     - MutagenObjectType: ScriptObjectProperty
       Name: RM
       Object: 003336:Z_Architect.esm
@@ -52,25 +49,27 @@ ObjectBounds:
 PreviewTransform: 1A03DD:Fallout4.esm
 Name:
   TargetLanguage: English
-  Value: Undertaker
+  Value: 'SHJP Job: Craftsman (Undertaker)'
 Model:
   File: SHJP\Stations\SHJP_Station_Undertaker.nif
 Keywords:
 - 020592:Fallout4.esm
 - 06E9C7:Fallout4.esm
 - 18F691:Fallout4.esm
-- 0366B7:Fallout4.esm
 - 1CD02B:Fallout4.esm
+- 12F848:Fallout4.esm
+- 183AD5:Fallout4.esm
+- 002997:Z_Architect.esm
 Properties:
 - ActorValue: 12722C:Fallout4.esm
-  Value: 20
+  Value: 3
 - ActorValue: 129A8C:Fallout4.esm
   Value: 1
 PNAM: 0x00000000
 Flags:
 - HasModel
 Items: []
-UsesSkill: 83
+UsesSkill: 88
 MarkerModel: Markers\MarkerPushBroom.nif
 MarkerParameters:
 - Enabled: True

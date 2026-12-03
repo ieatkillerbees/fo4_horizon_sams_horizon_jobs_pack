@@ -6,17 +6,21 @@ Flags:
 Entries:
 - Data:
     Level: 1
+    Reference: 1245E6:Z_Horizon.esp
+    Count: 1
+- Data:
+    Level: 1
     Reference: 0330B4:Fallout4.esm
     Count: 3
 - Data:
     Level: 1
-    Reference: 0E3778:Fallout4.esm
+    Reference: 002B93:Z_Architect.esm
     Count: 1
 - Data:
     Level: 1
-    Reference: 0366BE:Fallout4.esm
-    Count: 3
+    Reference: 121C70:Z_Horizon.esp
+    Count: 1
 - Data:
     Level: 1
-    Reference: 1D33D2:Fallout4.esm
+    Reference: 003799:Z_Architect.esm
     Count: 1

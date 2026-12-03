@@ -62,7 +62,7 @@ ObjectBounds:
 PreviewTransform: 1A03DD:Fallout4.esm
 Name:
   TargetLanguage: English
-  Value: Barber
+  Value: 'SHJP Job: Entertainer (Barber)'
 Model:
   File: SHJP\Stations\SHJP_Station_Barber.nif
 Keywords:

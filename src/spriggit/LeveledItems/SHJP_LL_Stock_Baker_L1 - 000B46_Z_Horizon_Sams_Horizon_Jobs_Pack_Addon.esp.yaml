@@ -6,13 +6,13 @@ Flags:
 Entries:
 - Data:
     Level: 1
-    Reference: 1A6396:Fallout4.esm
+    Reference: 1245E8:Z_Horizon.esp
     Count: 1
 - Data:
     Level: 1
-    Reference: 1245E8:Z_Horizon.esp
-    Count: 2
+    Reference: 02689B:DLCNukaWorld.esm
+    Count: 1
 - Data:
     Level: 1
-    Reference: 1245E6:Z_Horizon.esp
-    Count: 2
+    Reference: 1256E4:Z_Horizon.esp
+    Count: 1

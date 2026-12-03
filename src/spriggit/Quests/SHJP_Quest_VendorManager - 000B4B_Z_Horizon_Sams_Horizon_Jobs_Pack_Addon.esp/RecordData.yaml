@@ -29,6 +29,9 @@ VirtualMachineAdapter:
         Object: 000B3A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       - Name: ''
         Object: 000B43:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: VendorFoodKeyword
+      Object: 022CE6:Fallout4.esm
   Versioning:
   - Break0
   ExtraBindDataVersion: 0

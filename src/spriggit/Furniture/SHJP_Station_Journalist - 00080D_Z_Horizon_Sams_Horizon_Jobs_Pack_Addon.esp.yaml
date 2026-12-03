@@ -52,7 +52,7 @@ ObjectBounds:
 PreviewTransform: 1A03DD:Fallout4.esm
 Name:
   TargetLanguage: English
-  Value: Journalist
+  Value: 'SHJP Job: Entertainer (Journalist)'
 Model:
   File: SHJP\Stations\SHJP_Station_Journalist.nif
 Keywords:

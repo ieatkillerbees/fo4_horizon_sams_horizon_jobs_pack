@@ -15,7 +15,7 @@ Components:
   Count: 20
 Description:
   TargetLanguage: English
-  Value: "It's a dirty job, but someone's gotta do it.  Adds +1 Sanitation when assigned and +20 Bonus Happiness.  (Limit: 1 per settlement)"
+  Value: "For you are dust, and to dust you shall return. Adds +1 Craftsman when assigned. Contributes +5% towards an Industrial Community (15% max).  (Limit: 1 per settlement)"
 Conditions:
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan
@@ -28,7 +28,7 @@ Conditions:
 CreatedObject: 00080F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 WorkbenchKeyword: 246F85:Fallout4.esm
 Categories:
-- 002F10:Z_Architect.esm
+- 0037FD:Z_Architect.esm
 - 000B73:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 CreatedObjectCounts:
 - Count: 1
