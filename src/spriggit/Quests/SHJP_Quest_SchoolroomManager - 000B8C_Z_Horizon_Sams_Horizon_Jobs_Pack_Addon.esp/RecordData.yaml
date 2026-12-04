@@ -1,0 +1,87 @@
+FormKey: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Quest_SchoolroomManager
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SHJP_SchoolroomManagerScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolteacherStationBase
+      Object: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: SchoolroomDeskBases
+      Objects:
+      - Name: ''
+        Object: 00081E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomDeskKeyword
+      Object: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomStudentAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomStationKeyword
+      Object: 000B8F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomTravelAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomFallbackAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomTeacherAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 3
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  Script:
+    Name: ''
+Data:
+  Flags:
+  - StartGameEnabled
+  - StartsEnabled
+  Priority: 45
+  Unused: 118
+UnusedConditions: []
+Aliases:
+- MutagenObjectType: QuestReferenceAlias
+  Name: StudentPackage
+  Flags:
+  - Optional
+  - CanApplyDataToNonAliasedRefs
+  PackageData:
+  - 000B8E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 1
+  Name: StudentTravel
+  Flags:
+  - Optional
+  - CanApplyDataToNonAliasedRefs
+  PackageData:
+  - 000B92:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 2
+  Name: StudentFallback
+  Flags:
+  - Optional
+  - CanApplyDataToNonAliasedRefs
+  PackageData:
+  - 000B91:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  VoiceTypes: Null
+- MutagenObjectType: QuestReferenceAlias
+  ID: 3
+  Name: TeacherPackage
+  Flags:
+  - Optional
+  - CanApplyDataToNonAliasedRefs
+  PackageData:
+  - 000B90:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  VoiceTypes: Null

@@ -22,6 +22,14 @@ Components:
 Description:
   TargetLanguage: English
   Value: Adds +1 Entertainer when assigned.  Contributes +5% towards a Recreational Community.
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  ComparisonValue: 1
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 CreatedObject: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 WorkbenchKeyword: 246F85:Fallout4.esm
 Categories:

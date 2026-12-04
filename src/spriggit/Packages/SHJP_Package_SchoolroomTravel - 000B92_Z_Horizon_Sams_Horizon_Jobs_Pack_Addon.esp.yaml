@@ -1,0 +1,59 @@
+FormKey: 000B92:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Package_SchoolroomTravel
+Type: Package
+PreferredSpeed: Run
+InteruptFlags:
+- HellosToPlayer
+- ObserveCombatBehavior
+- ReactionToPlayerActions
+- FriendlyFireComments
+- AggroRadiusBehavior
+- WorldInteractions
+- 0x800
+- 0x1000
+- 0x2000
+- 0x4000
+- 0x8000
+ScheduleDayOfWeek: Any
+ScheduleHour: 8
+ScheduleMinute: 0
+ScheduleDurationInMinutes: 480
+Unknown3: 0x000000
+Conditions:
+- MutagenObjectType: ConditionFloat
+  ComparisonValue: 1
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: HasLinkedRef
+    ParameterOneRecord: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+PackageTemplate: 002CB0:Fallout4.esm
+DataInputVersion: 1
+Data:
+- Key: 1
+  Value:
+    MutagenObjectType: PackageDataLocation
+    Location:
+      Target:
+        MutagenObjectType: LocationKeyword
+        Link: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Radius: 150
+- Key: 3
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 5
+  Value:
+    MutagenObjectType: PackageDataBool
+    Data: True
+- Key: 7
+  Value:
+    MutagenObjectType: PackageDataBool
+XnamMarker: 0x08
+OnBegin:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnEnd:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnChange:
+  Topics:
+  - MutagenObjectType: TopicReference

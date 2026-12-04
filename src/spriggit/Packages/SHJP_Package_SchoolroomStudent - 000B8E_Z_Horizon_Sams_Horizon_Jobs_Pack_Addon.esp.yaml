@@ -1,0 +1,68 @@
+FormKey: 000B8E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Package_SchoolroomStudent
+Type: Package
+PreferredSpeed: Run
+InteruptFlags:
+- HellosToPlayer
+- ObserveCombatBehavior
+- GreetCorpseBehavior
+- ReactionToPlayerActions
+- FriendlyFireComments
+- AggroRadiusBehavior
+- WorldInteractions
+- 0x800
+- 0x1000
+- 0x2000
+- 0x4000
+- 0x8000
+ScheduleDayOfWeek: Any
+ScheduleHour: 8
+ScheduleMinute: 0
+ScheduleDurationInMinutes: 480
+Unknown3: 0x000000
+Conditions:
+- MutagenObjectType: ConditionFloat
+  ComparisonValue: 1
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: HasLinkedRef
+    ParameterOneRecord: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+PackageTemplate: 003896:Fallout4.esm
+DataInputVersion: 3
+Data:
+- Key: 0
+  Value:
+    MutagenObjectType: PackageDataTarget
+    Type: SingleRef
+    Target:
+      MutagenObjectType: PackageTargetLinkedReference
+      Keyword: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+- Key: 1
+  Value:
+    MutagenObjectType: PackageDataFloat
+- Key: 2
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 4
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 6
+  Value:
+    MutagenObjectType: PackageDataTarget
+    Target:
+      MutagenObjectType: PackageTargetObjectType
+      Type: Food
+- Key: 8
+  Value:
+    MutagenObjectType: PackageDataBool
+    Data: True
+XnamMarker: 0x03
+OnBegin:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnEnd:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnChange:
+  Topics:
+  - MutagenObjectType: TopicReference
