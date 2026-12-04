@@ -287,6 +287,7 @@ Function ReconcileWorkshop(WorkshopScript workshop)
 	EndWhile
 
 	If !station
+		; An unloaded station may be absent from discovery; preserve its tracked participants.
 		ReleaseWorkshopSeats(workshop, false)
 		ReleaseWorkshopTeacher(workshop, false)
 		Return

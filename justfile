@@ -36,6 +36,11 @@ deserialize:
 serialize:
     "{{spriggit}}" serialize -i "{{stage}}/{{plugin}}" -o src/spriggit -g Fallout4 -p Spriggit.Yaml -v {{spriggit_version}} -c -u
 
+# live plugin in the MO2 mod folder -> src/spriggit (YAML), then validate; run after editing it in FO4Edit or the CK
+capture: && validate
+    [ ! -f "../../overwrite/{{plugin}}" ] || { echo "a copy of {{plugin}} is in overwrite/; move the one you want into the mod folder first"; exit 1; }
+    "{{spriggit}}" serialize -i "{{mods}}/{{plugin}}" -o src/spriggit -g Fallout4 -p Spriggit.Yaml -v {{spriggit_version}} -c -u
+
 # check every EditorID in src/spriggit against the SHJP naming scheme (Spriggit names each record file "<EditorID> - <FormKey>")
 # reference/record checks: fo4ide check_for_errors + scan_broken_refs, or FO4Edit "Check for Errors", on the built plugin
 validate:
