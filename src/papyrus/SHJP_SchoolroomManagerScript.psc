@@ -70,7 +70,7 @@ EndEvent
 Event Actor.OnSit(Actor akSender, ObjectReference akFurniture)
 	Debug.Trace("SHJP school seating: child=" + akSender + " sat=" + akFurniture)
 	Int index = seatStudents.Find(akSender)
-	If index >= 0 && seatDesks[index] == akFurniture
+	If index >= 0 && seatDesks[index] && seatDesks[index] == akFurniture
 		Bool wasTravelling = seatPhases[index] == 1
 		If wasTravelling
 			SchoolroomTravelAlias.RemoveFromRef(akSender)
@@ -477,12 +477,8 @@ Function TickSchool()
 				student.EvaluatePackage()
 				Debug.Trace("SHJP school seating: sit child=" + student + " desk=" + desk + " distance=" + student.GetDistance(desk))
 			ElseIf seatDeadlines[i] > 0.0 && now >= seatDeadlines[i]
-				If seatPhases[i] == 2 && student.GetSitState() == 3
-					seatDeadlines[i] = 0.0
-				Else
-					Debug.Trace("SHJP school seating: timeout child=" + student + " desk=" + desk + " phase=" + seatPhases[i] + " package=" + student.GetCurrentPackage() + " distance=" + student.GetDistance(desk) + " occupiedOrReserved=" + desk.IsFurnitureInUse())
-					SetFallback(i, "travel or sit timeout")
-				EndIf
+				Debug.Trace("SHJP school seating: timeout child=" + student + " desk=" + desk + " phase=" + seatPhases[i] + " package=" + student.GetCurrentPackage() + " distance=" + student.GetDistance(desk) + " occupiedOrReserved=" + desk.IsFurnitureInUse())
+				SetFallback(i, "travel or sit timeout")
 			EndIf
 		ElseIf seatDeadlines[i] > 0.0
 			seatDeadlines[i] = now + 90.0
