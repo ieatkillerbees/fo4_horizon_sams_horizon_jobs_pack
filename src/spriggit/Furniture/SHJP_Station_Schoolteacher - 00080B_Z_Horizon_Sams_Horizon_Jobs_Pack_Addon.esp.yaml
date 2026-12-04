@@ -75,10 +75,13 @@ UsesSkill: 88
 MarkerModel: Markers\MarkerTableHeight.nif
 MarkerParameters:
 - Enabled: True
-  Offset: 0, -44.75, 0
-  RotationZ: -9.2
+  Offset: 0, -0.75, 0
+  RotationZ: 181.80006
   EntryTypes:
   - Front
+  - 0x20
+  - 0x40
+  - 0x80
   Unknown: 0xFFFFFF
 NavmeshGeometry:
   Parent:
