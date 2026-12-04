@@ -14,9 +14,8 @@ InteruptFlags:
 - WorldInteractions
 ScheduleDayOfWeek: Any
 ScheduleHour: 8
-ScheduleMinute: 0
-ScheduleDurationInMinutes: 480
 Unknown3: 0x000000
+ScheduleDurationInMinutes: 480
 Conditions:
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
@@ -24,6 +23,7 @@ Conditions:
     MutagenObjectType: FunctionConditionData
     Function: HasLinkedRef
     ParameterOneRecord: 000B8F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 100666255
 PackageTemplate: 002CB1:Fallout4.esm
 DataInputVersion: 7
 Data:
@@ -35,9 +35,6 @@ Data:
         MutagenObjectType: LocationKeyword
         Link: 000B8F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       Radius: 150
-- Key: 12
-  Value:
-    MutagenObjectType: PackageDataBool
 - Key: 5
   Value:
     MutagenObjectType: PackageDataBool
@@ -56,11 +53,14 @@ Data:
   Value:
     MutagenObjectType: PackageDataBool
     Data: True
-- Key: 14
+- Key: 10
   Value:
     MutagenObjectType: PackageDataBool
     Data: True
-- Key: 10
+- Key: 12
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 14
   Value:
     MutagenObjectType: PackageDataBool
     Data: True

@@ -15,7 +15,7 @@ Components:
   Count: 20
 Description:
   TargetLanguage: English
-  Value: "For you are dust, and to dust you shall return. Adds +1 Craftsman when assigned. Contributes +5% towards an Industrial Community (15% max).  (Limit: 1 per settlement)"
+  Value: 'For you are dust, and to dust you shall return. Adds +1 Craftsman when assigned. Contributes +5% towards an Industrial Community (15% max).  (Limit: 1 per settlement)'
 Conditions:
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan

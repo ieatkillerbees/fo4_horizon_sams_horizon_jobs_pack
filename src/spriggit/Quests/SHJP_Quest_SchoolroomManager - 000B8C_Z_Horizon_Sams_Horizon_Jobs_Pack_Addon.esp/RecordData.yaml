@@ -4,12 +4,6 @@ VirtualMachineAdapter:
   Scripts:
   - Name: SHJP_SchoolroomManagerScript
     Properties:
-    - MutagenObjectType: ScriptObjectProperty
-      Name: WorkshopParent
-      Object: 02058E:Fallout4.esm
-    - MutagenObjectType: ScriptObjectProperty
-      Name: SchoolteacherStationBase
-      Object: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     - MutagenObjectType: ScriptObjectListProperty
       Name: SchoolroomDeskBases
       Objects:
@@ -19,24 +13,30 @@ VirtualMachineAdapter:
       Name: SchoolroomDeskKeyword
       Object: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomFallbackAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SchoolroomStationKeyword
+      Object: 000B8F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
       Name: SchoolroomStudentAlias
       Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       Alias: 0
     - MutagenObjectType: ScriptObjectProperty
-      Name: SchoolroomStationKeyword
-      Object: 000B8F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Name: SchoolroomTeacherAlias
+      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+      Alias: 3
     - MutagenObjectType: ScriptObjectProperty
       Name: SchoolroomTravelAlias
       Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       Alias: 1
     - MutagenObjectType: ScriptObjectProperty
-      Name: SchoolroomFallbackAlias
-      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-      Alias: 2
+      Name: SchoolteacherStationBase
+      Object: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     - MutagenObjectType: ScriptObjectProperty
-      Name: SchoolroomTeacherAlias
-      Object: 000B8C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-      Alias: 3
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
   Versioning:
   - Break0
   ExtraBindDataVersion: 0

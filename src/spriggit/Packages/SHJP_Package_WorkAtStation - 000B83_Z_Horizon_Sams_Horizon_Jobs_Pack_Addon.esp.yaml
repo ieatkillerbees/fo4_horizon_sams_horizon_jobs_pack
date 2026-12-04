@@ -25,6 +25,7 @@ Conditions:
     MutagenObjectType: FunctionConditionData
     Function: HasLinkedRef
     ParameterOneRecord: 000B82:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 100666242
 PackageTemplate: 004DF6:Fallout4.esm
 Data:
 - Key: 0

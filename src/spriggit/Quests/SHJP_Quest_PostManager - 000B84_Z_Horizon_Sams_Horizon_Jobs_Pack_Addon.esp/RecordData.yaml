@@ -5,12 +5,6 @@ VirtualMachineAdapter:
   - Name: SHJP_PostManagerScript
     Properties:
     - MutagenObjectType: ScriptObjectProperty
-      Name: WorkshopParent
-      Object: 02058E:Fallout4.esm
-    - MutagenObjectType: ScriptObjectProperty
-      Name: WorkStationKeyword
-      Object: 000B82:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    - MutagenObjectType: ScriptObjectProperty
       Name: PostAlias
       Object: 000B84:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       Alias: 0
@@ -45,6 +39,12 @@ VirtualMachineAdapter:
         Object: 000B7E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
       - Name: ''
         Object: 000B7F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopParent
+      Object: 02058E:Fallout4.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WorkStationKeyword
+      Object: 000B82:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
   Versioning:
   - Break0
   ExtraBindDataVersion: 0
