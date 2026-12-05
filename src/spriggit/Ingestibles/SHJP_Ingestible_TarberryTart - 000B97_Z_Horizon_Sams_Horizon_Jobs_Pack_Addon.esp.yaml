@@ -1,0 +1,58 @@
+FormKey: 000B97:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+EditorID: SHJP_Ingestible_TarberryTart
+ObjectBounds:
+  First: -6, -5, 0
+  Second: 6, 5, 2
+Name:
+  TargetLanguage: English
+  Value: 'Tarberry Tart'
+Keywords:
+- 002C6E:Z_Architect.esm
+- 002C67:Z_Architect.esm
+- 003B77:Z_Architect.esm
+Model:
+  File: SHJP\Items\bread.nif
+Weight: 0.5
+Value: 40
+Flags:
+- NoAutoCalc
+- FoodItem
+ConsumeSound: 0B9B61:Fallout4.esm
+AddictionName:
+  TargetLanguage: English
+  Value: ''
+Effects:
+- BaseEffect: 004EA2:Z_Architect.esm
+  Data:
+    Magnitude: 1
+  Conditions:
+  - MutagenObjectType: ConditionFloat
+    ComparisonValue: 1
+    Data:
+      MutagenObjectType: FunctionConditionData
+      Function: GetGlobalValue
+      ParameterOneRecord: 000854:Fallout4.esm
+      ParameterOneNumber: 2132
+- BaseEffect: 211891:Fallout4.esm
+  Data:
+    Magnitude: 0
+    Duration: 1800
+- BaseEffect: 15072F:Fallout4.esm
+  Data:
+    Magnitude: 1
+    Duration: 1800
+- BaseEffect: 150732:Fallout4.esm
+  Data:
+    Magnitude: 10
+    Duration: 1800
+- BaseEffect: 024056:Fallout4.esm
+  Data:
+    Magnitude: 10
+  Conditions:
+  - MutagenObjectType: ConditionFloat
+    ComparisonValue: 1
+    Data:
+      MutagenObjectType: FunctionConditionData
+      Function: GetGlobalValue
+      ParameterOneRecord: 003918:Z_Architect.esm
+      ParameterOneNumber: 16791832
