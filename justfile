@@ -65,6 +65,7 @@ validate:
             Packages) re="SHJP_Package_${W}" ;;
             Quests) re="SHJP_Quest_${W}" ;;
             Globals) re="SHJP_Global_${W}" ;;
+            Ingestibles) re="SHJP_Ingestible_${W}" ;;
             *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
         esac
         n=$((n+1))
