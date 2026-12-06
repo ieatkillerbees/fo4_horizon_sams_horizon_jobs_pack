@@ -12,26 +12,26 @@ Name:
   Value: Fish Rack (Tall 2), Loaded (1)
 Filter: DLC03\SetDressing\FishRacks\
 Parts:
-- Static: 00190B:DLCCoast.esm
-  Placements:
-  - Scale: 1
-- Static: 0039ED:DLCCoast.esm
-  Placements:
-  - Position: 0, -57.6521, 0
-    Rotation: 0, -0.059999827, -3.141592
-    Scale: 1
-- Static: 002B73:DLCCoast.esm
-  Placements:
-  - Position: 7.819336, 20.282349, 168.21494
-    Rotation: -1.6850177, 1.0819302, -1.699756
-    Scale: 0.71
-- Static: 002B74:DLCCoast.esm
-  Placements:
-  - Position: 5.5616455, -7.9300537, 74.041565
-    Rotation: -1.5714871, 0.7853981, -1.5712848
-    Scale: 1
 - Static: 0CF443:Fallout4.esm
   Placements:
   - Position: 9.995605, 1.0714111, 156.9993
     Rotation: -1.5759223, 1.4753958, -1.5758989
     Scale: 0.78999996
+- Static: 002B73:DLCCoast.esm
+  Placements:
+  - Position: 7.819336, 20.282349, 168.21494
+    Rotation: -1.6850177, 1.0819302, -1.699756
+    Scale: 0.71
+- Static: 0039ED:DLCCoast.esm
+  Placements:
+  - Position: 0, -57.6521, 0
+    Rotation: 0, -0.059999827, -3.141592
+    Scale: 1
+- Static: 002B74:DLCCoast.esm
+  Placements:
+  - Position: 5.5616455, -7.9300537, 74.041565
+    Rotation: -1.5714871, 0.7853981, -1.5712848
+    Scale: 1
+- Static: 00190B:DLCCoast.esm
+  Placements:
+  - Scale: 1

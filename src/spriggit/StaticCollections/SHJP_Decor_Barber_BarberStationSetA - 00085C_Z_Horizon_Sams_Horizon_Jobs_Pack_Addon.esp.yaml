@@ -13,235 +13,235 @@ Name:
   Value: Barber Station Set (A)
 Filter: LoadScreenArt\
 Parts:
-- Static: 092A83:Fallout4.esm
+- Static: 0AEF5C:Fallout4.esm
   Placements:
-  - Position: -64.96924, 2.161377, -6.5431385
-    Rotation: 0, 0, 0.80000097
-    Scale: 1
-- Static: 0E01A7:Fallout4.esm
-  Placements:
-  - Position: 86.717285, -38.47119, 76.05535
-    Rotation: 0, 0, 3.1415937
-    Scale: 1
+  - Position: 2.086914, -0.5953369, -16.135872
+    Rotation: 0, 0, 3.1831887
+    Scale: 0.78999996
 - Static: 0B819E:Fallout4.esm
   Placements:
-  - Position: -54.24121, 42.91443, -15.835071
-    Rotation: 0, 0, 1.7561952
-    Scale: 0.93
   - Position: 60.9292, -56.856934, -15.835071
     Rotation: 0, 0, -1.52699
     Scale: 0.93
-- Static: 152075:Fallout4.esm
+  - Position: -54.24121, 42.91443, -15.835071
+    Rotation: 0, 0, 1.7561952
+    Scale: 0.93
+- Static: 184DC0:Fallout4.esm
   Placements:
-  - Position: -12.734375, 58.782837, 61.177425
-    Rotation: -3.1415927, 0, 3.1415923
-    Scale: 2.5
-- Static: 02B6E2:Fallout4.esm
-  Placements:
-  - Position: 26.85498, 42.58313, -14.842254
-    Rotation: 0, 0, 2.814602
-    Scale: 1
-- Static: 06D140:Fallout4.esm
-  Placements:
-  - Position: 62.215332, 21.25879, -15.646912
-    Rotation: 0.00014473208, -0.000111012094, 5.2720575
-    Scale: 0.7
-- Static: 19569F:Fallout4.esm
-  Placements:
-  - Position: -47.306152, -16.758667, -7.427285
-    Rotation: 0, 0, 2.1
-    Scale: 1
-- Static: 0AEF5A:Fallout4.esm
-  Placements:
-  - Position: -38.428955, -37.895508, -16.135872
-    Rotation: 0, 0, 1.3038515E-06
-    Scale: 0.57
-- Static: 1956A0:Fallout4.esm
-  Placements:
-  - Position: -49.81909, 1.4508057, 1.8326025
-    Rotation: 0, 0, 5.7831864
-    Scale: 1
-  - Position: -62.858154, -13.198364, -6.867732
-    Rotation: 0, 0, 0.30000097
-    Scale: 1
-  - Position: -67.16284, -20.234009, 2.06186
-    Rotation: 0, 0.1, 1.7000009
-    Scale: 1
-- Static: 060EA2:Fallout4.esm
-  Placements:
-  - Position: 75.680664, -14.307373, -11.467677
-    Rotation: 0.4, 0, 0.3168161
-    Scale: 1
-- Static: 0B30B9:Fallout4.esm
-  Placements:
-  - Position: -58.371826, -9.487915, -16.135872
-    Rotation: 0, 0, 4.683186
-    Scale: 0.78
-- Static: 10693E:Fallout4.esm
-  Placements:
-  - Position: 45.427734, 9.896484, -15.359446
-    Scale: 0.44
-- Static: 192D5D:Fallout4.esm
-  Placements:
-  - Position: 54.719727, -17.995728, 24.711006
-    Rotation: 0, 0, -1.2999988
-    Scale: 1
-- Static: 180A2A:Fallout4.esm
-  Placements:
-  - Position: -63.29541, -9.937012, 2.2142305
-    Rotation: 0, 0, -0.3999996
-    Scale: 1
-- Static: 0A4920:Fallout4.esm
-  Placements:
-  - Position: 30.998047, -9.295288, 23.638062
-    Rotation: 0, 0, 0.7853982
-    Scale: 1
-- Static: 1696A2:Fallout4.esm
-  Placements:
-  - Position: -67.85986, -19.45166, -6.543146
-    Rotation: 0, 0, -0.3999968
+  - Position: -59.16577, -22.246216, 2.9909487
+    Rotation: 0, 0.10000079, 1.9000003
     Scale: 1
 - Static: 092A8F:Fallout4.esm
   Placements:
   - Position: -49.90088, -1.4777832, 2.336051
     Rotation: 0, 0, 0.6
     Scale: 1
-- Static: 0286F5:Fallout4.esm
-  Placements:
-  - Position: -12.324707, -4.062134, 18.443867
-    Rotation: 0.13969077, -0.1747904, 5.560886
-    Scale: 1
-- Static: 0E376A:Fallout4.esm
-  Placements:
-  - Position: 54.203613, -34.427246, 18.701435
-    Rotation: 0.07633425, -0.11599947, 0.9971465
-    Scale: 0.95
-- Static: 08E371:Fallout4.esm
-  Placements:
-  - Position: 55.53711, -64.71704, 34.492283
-    Rotation: -0.021300763, 0.01629009, 0.5061455
-    Scale: 1
-- Static: 0347D5:Fallout4.esm
-  Placements:
-  - Position: 57.23535, -50.47998, 34.7553
-    Rotation: 0, 0, 6.0831885
-    Scale: 1
 - Static: 08E36E:Fallout4.esm
   Placements:
   - Position: 52.2041, -64.0863, 36.818455
     Rotation: -0.4222461, -0.1577711, 3.532155
     Scale: 1
-- Static: 059AD8:Fallout4.esm
+- Static: 031D8D:Fallout4.esm
   Placements:
-  - Position: -60.90503, -1.840332, 16.93483
-    Rotation: 0, 0, 5.883186
+  - Position: 38.089355, -27.839355, 25.218258
+    Rotation: 0, 5.289912E-07, 0
     Scale: 1
-- Static: 14BF76:Fallout4.esm
-  Placements:
-  - Position: -24.591064, 40.396484, 2.1871138
-    Rotation: 0.6120071, 0.29391205, 5.9375105
-    Scale: 1
-- Static: 035812:Fallout4.esm
-  Placements:
-  - Scale: 1
-- Static: 060ECD:Fallout4.esm
-  Placements:
-  - Position: -55.246582, -26.317871, 17.27599
-    Rotation: 0.00060642476, -0.0013990307, 1.2704061
+  - Position: -60.71167, 50.428955, 25.568764
+    Rotation: -1.173626, -0.93070626, -0.37320566
     Scale: 1
 - Static: 060ED8:Fallout4.esm
   Placements:
   - Position: 70.36621, -1.6300049, -15.321547
     Rotation: 0, 0, 0.40000048
     Scale: 1
-- Static: 04CD67:Fallout4.esm
+- Static: 059AFB:Fallout4.esm
   Placements:
-  - Position: 41.112793, -15.765015, -15.835071
-    Scale: 0.71
-- Static: 0211C4:Fallout4.esm
-  Placements:
-  - Position: 57.012207, -47.126953, 34.845394
-    Rotation: 0.0020375655, 0.00023678137, 1.7145478
+  - Position: 53.253906, 42.061768, -15.6566925
+    Rotation: 0.00092001725, -0.00093569787, 6.283185
     Scale: 1
-- Static: 19569E:Fallout4.esm
+- Static: 0AEF5A:Fallout4.esm
   Placements:
-  - Position: -57.841064, 3.6564941, -6.2756796
-    Scale: 1
-- Static: 184DC0:Fallout4.esm
-  Placements:
-  - Position: -59.16577, -22.246216, 2.9909487
-    Rotation: 0, 0.10000079, 1.9000003
-    Scale: 1
-- Static: 0AEF5C:Fallout4.esm
-  Placements:
-  - Position: 2.086914, -0.5953369, -16.135872
-    Rotation: 0, 0, 3.1831887
-    Scale: 0.78999996
-- Static: 09BECB:Fallout4.esm
-  Placements:
-  - Position: 62.390137, 25.187622, -15.630271
-    Rotation: 0, 0, 1.5292051
-    Scale: 1
-- Static: 059B3E:Fallout4.esm
-  Placements:
-  - Position: 73.32666, -9.147827, 16.319069
-    Rotation: -1.322739, 0.1598518, 3.517707
-    Scale: 0.89
-- Static: 059B44:Fallout4.esm
-  Placements:
-  - Position: -52.509033, -16.914185, 18.306019
-    Rotation: -0.55456614, -0.2893125, -2.0024304
-    Scale: 1.09
-  - Position: -71.05615, 0.10559082, 19.855598
-    Rotation: -3.0705462, 0.17424132, 1.917557
-    Scale: 1
-  - Position: -63.017334, -7.455078, 18.187656
-    Rotation: -3.1415153, 0.0014097737, 0.29115707
-    Scale: 0.83
-  - Position: -56.180176, 11.747681, 19.821655
-    Rotation: -0.12587465, 0.13325801, -2.9449964
-    Scale: 1.23
-  - Position: 34.74414, -26.910156, 27.524654
-    Rotation: 3.1357155, -0.0050858, 0.9095612
-    Scale: 1.1899999
+  - Position: -38.428955, -37.895508, -16.135872
+    Rotation: 0, 0, 1.3038515E-06
+    Scale: 0.57
 - Static: 082447:Fallout4.esm
   Placements:
   - Position: 57.58203, -56.885742, 13.406123
     Rotation: 0, 0, 1.9168159
     Scale: 1
-- Static: 031D8D:Fallout4.esm
+- Static: 0286F5:Fallout4.esm
   Placements:
-  - Position: -60.71167, 50.428955, 25.568764
-    Rotation: -1.173626, -0.93070626, -0.37320566
-    Scale: 1
-  - Position: 38.089355, -27.839355, 25.218258
-    Rotation: 0, 5.289912E-07, 0
+  - Position: -12.324707, -4.062134, 18.443867
+    Rotation: 0.13969077, -0.1747904, 5.560886
     Scale: 1
 - Static: 1696A7:Fallout4.esm
   Placements:
   - Position: -48.337646, -16.352783, -5.855007
     Rotation: 0, 0, 5.5831857
     Scale: 1
-- Static: 08C199:Fallout4.esm
+- Static: 0B819D:Fallout4.esm
   Placements:
-  - Position: 69.02197, -9.2561035, -16.251041
-    Rotation: 9.4467134E-05, -6.74797E-05, 5.7641764
-    Scale: 0.59
-- Static: 091928:Fallout4.esm
+  - Position: -8.250732, -5.5976562, -15.835071
+    Scale: 1
+- Static: 0211C4:Fallout4.esm
   Placements:
-  - Position: 41.614746, 59.36682, 69.791504
-    Scale: 0.84
+  - Position: 57.012207, -47.126953, 34.845394
+    Rotation: 0.0020375655, 0.00023678137, 1.7145478
+    Scale: 1
+- Static: 08E371:Fallout4.esm
+  Placements:
+  - Position: 55.53711, -64.71704, 34.492283
+    Rotation: -0.021300763, 0.01629009, 0.5061455
+    Scale: 1
+- Static: 04CD67:Fallout4.esm
+  Placements:
+  - Position: 41.112793, -15.765015, -15.835071
+    Scale: 0.71
+- Static: 0A4920:Fallout4.esm
+  Placements:
+  - Position: 30.998047, -9.295288, 23.638062
+    Rotation: 0, 0, 0.7853982
+    Scale: 1
+- Static: 059B3E:Fallout4.esm
+  Placements:
+  - Position: 73.32666, -9.147827, 16.319069
+    Rotation: -1.322739, 0.1598518, 3.517707
+    Scale: 0.89
+- Static: 152075:Fallout4.esm
+  Placements:
+  - Position: -12.734375, 58.782837, 61.177425
+    Rotation: -3.1415927, 0, 3.1415923
+    Scale: 2.5
+- Static: 059AD8:Fallout4.esm
+  Placements:
+  - Position: -60.90503, -1.840332, 16.93483
+    Rotation: 0, 0, 5.883186
+    Scale: 1
+- Static: 10693E:Fallout4.esm
+  Placements:
+  - Position: 45.427734, 9.896484, -15.359446
+    Scale: 0.44
 - Static: 060ECC:Fallout4.esm
   Placements:
   - Position: -51.154785, 38.91748, 16.45279
     Rotation: -3.0433977, -0.020037035, 2.6468227
     Scale: 1
-- Static: 0B819D:Fallout4.esm
+- Static: 060ECD:Fallout4.esm
   Placements:
-  - Position: -8.250732, -5.5976562, -15.835071
+  - Position: -55.246582, -26.317871, 17.27599
+    Rotation: 0.00060642476, -0.0013990307, 1.2704061
     Scale: 1
-- Static: 059AFB:Fallout4.esm
+- Static: 035812:Fallout4.esm
   Placements:
-  - Position: 53.253906, 42.061768, -15.6566925
-    Rotation: 0.00092001725, -0.00093569787, 6.283185
+  - Scale: 1
+- Static: 0E376A:Fallout4.esm
+  Placements:
+  - Position: 54.203613, -34.427246, 18.701435
+    Rotation: 0.07633425, -0.11599947, 0.9971465
+    Scale: 0.95
+- Static: 059B44:Fallout4.esm
+  Placements:
+  - Position: 34.74414, -26.910156, 27.524654
+    Rotation: 3.1357155, -0.0050858, 0.9095612
+    Scale: 1.1899999
+  - Position: -56.180176, 11.747681, 19.821655
+    Rotation: -0.12587465, 0.13325801, -2.9449964
+    Scale: 1.23
+  - Position: -63.017334, -7.455078, 18.187656
+    Rotation: -3.1415153, 0.0014097737, 0.29115707
+    Scale: 0.83
+  - Position: -71.05615, 0.10559082, 19.855598
+    Rotation: -3.0705462, 0.17424132, 1.917557
+    Scale: 1
+  - Position: -52.509033, -16.914185, 18.306019
+    Rotation: -0.55456614, -0.2893125, -2.0024304
+    Scale: 1.09
+- Static: 02B6E2:Fallout4.esm
+  Placements:
+  - Position: 26.85498, 42.58313, -14.842254
+    Rotation: 0, 0, 2.814602
+    Scale: 1
+- Static: 0B30B9:Fallout4.esm
+  Placements:
+  - Position: -58.371826, -9.487915, -16.135872
+    Rotation: 0, 0, 4.683186
+    Scale: 0.78
+- Static: 06D140:Fallout4.esm
+  Placements:
+  - Position: 62.215332, 21.25879, -15.646912
+    Rotation: 0.00014473208, -0.000111012094, 5.2720575
+    Scale: 0.7
+- Static: 060EA2:Fallout4.esm
+  Placements:
+  - Position: 75.680664, -14.307373, -11.467677
+    Rotation: 0.4, 0, 0.3168161
+    Scale: 1
+- Static: 14BF76:Fallout4.esm
+  Placements:
+  - Position: -24.591064, 40.396484, 2.1871138
+    Rotation: 0.6120071, 0.29391205, 5.9375105
+    Scale: 1
+- Static: 091928:Fallout4.esm
+  Placements:
+  - Position: 41.614746, 59.36682, 69.791504
+    Scale: 0.84
+- Static: 192D5D:Fallout4.esm
+  Placements:
+  - Position: 54.719727, -17.995728, 24.711006
+    Rotation: 0, 0, -1.2999988
+    Scale: 1
+- Static: 092A83:Fallout4.esm
+  Placements:
+  - Position: -64.96924, 2.161377, -6.5431385
+    Rotation: 0, 0, 0.80000097
+    Scale: 1
+- Static: 19569E:Fallout4.esm
+  Placements:
+  - Position: -57.841064, 3.6564941, -6.2756796
+    Scale: 1
+- Static: 19569F:Fallout4.esm
+  Placements:
+  - Position: -47.306152, -16.758667, -7.427285
+    Rotation: 0, 0, 2.1
+    Scale: 1
+- Static: 180A2A:Fallout4.esm
+  Placements:
+  - Position: -63.29541, -9.937012, 2.2142305
+    Rotation: 0, 0, -0.3999996
+    Scale: 1
+- Static: 0347D5:Fallout4.esm
+  Placements:
+  - Position: 57.23535, -50.47998, 34.7553
+    Rotation: 0, 0, 6.0831885
+    Scale: 1
+- Static: 09BECB:Fallout4.esm
+  Placements:
+  - Position: 62.390137, 25.187622, -15.630271
+    Rotation: 0, 0, 1.5292051
+    Scale: 1
+- Static: 08C199:Fallout4.esm
+  Placements:
+  - Position: 69.02197, -9.2561035, -16.251041
+    Rotation: 9.4467134E-05, -6.74797E-05, 5.7641764
+    Scale: 0.59
+- Static: 1956A0:Fallout4.esm
+  Placements:
+  - Position: -67.16284, -20.234009, 2.06186
+    Rotation: 0, 0.1, 1.7000009
+    Scale: 1
+  - Position: -62.858154, -13.198364, -6.867732
+    Rotation: 0, 0, 0.30000097
+    Scale: 1
+  - Position: -49.81909, 1.4508057, 1.8326025
+    Rotation: 0, 0, 5.7831864
+    Scale: 1
+- Static: 0E01A7:Fallout4.esm
+  Placements:
+  - Position: 86.717285, -38.47119, 76.05535
+    Rotation: 0, 0, 3.1415937
+    Scale: 1
+- Static: 1696A2:Fallout4.esm
+  Placements:
+  - Position: -67.85986, -19.45166, -6.543146
+    Rotation: 0, 0, -0.3999968
     Scale: 1

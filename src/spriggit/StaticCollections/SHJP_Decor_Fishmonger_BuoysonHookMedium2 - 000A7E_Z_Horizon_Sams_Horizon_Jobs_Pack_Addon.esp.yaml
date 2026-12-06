@@ -11,15 +11,15 @@ Name:
   TargetLanguage: English
   Value: Buoys on Hook (Medium 2)
 Parts:
-- Static: 001623:DLCCoast.esm
-  Placements:
-  - Position: 3.229004, 3.6496582, -35.977173
-    Rotation: 0.5242423, -0.8354045, 0.86750656
-    Scale: 0.79999995
 - Static: 001613:DLCCoast.esm
   Placements:
   - Position: 0.79541016, 2.291748, -38.66388
     Rotation: 0.57236814, -0.057143334, -1.7766882
+    Scale: 0.79999995
+- Static: 001623:DLCCoast.esm
+  Placements:
+  - Position: 3.229004, 3.6496582, -35.977173
+    Rotation: 0.5242423, -0.8354045, 0.86750656
     Scale: 0.79999995
 - Static: 001921:DLCCoast.esm
   Placements:

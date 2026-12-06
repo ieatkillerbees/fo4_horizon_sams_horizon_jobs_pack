@@ -16,33 +16,33 @@ Parts:
   Placements:
   - Rotation: 0, 0, -3.1415925
     Scale: 1
-- Static: 002B76:DLCCoast.esm
-  Placements:
-  - Position: -0.25634766, -15.882324, 168.74823
-    Rotation: -1.3306209, 0.019421564, -1.5629865
-    Scale: 1
-- Static: 0039ED:DLCCoast.esm
-  Placements:
-  - Position: 0, 10.834961, 4.9229736
-    Rotation: 0, 0, -3.111602
-    Scale: 0.96999997
-- Static: 002601:DLCCoast.esm
-  Placements:
-  - Position: 0.93408203, -62.842773, 81.21411
-    Rotation: -1.5721052, 1.1891953, -1.5720115
-    Scale: 1
-- Static: 002B75:DLCCoast.esm
-  Placements:
-  - Position: -0.19848633, -101.16211, 157.98065
-    Rotation: 1.7653813, 1.2565774, 1.7650455
-    Scale: 1
 - Static: 033DC8:DLCCoast.esm
   Placements:
   - Position: 0.93408203, 63.428223, 63.936646
     Rotation: 1.5717947, -1.0607886, 1.569925
+    Scale: 1
+- Static: 002601:DLCCoast.esm
+  Placements:
+  - Position: 0.93408203, -62.842773, 81.21411
+    Rotation: -1.5721052, 1.1891953, -1.5720115
     Scale: 1
 - Static: 0024F6:DLCCoast.esm
   Placements:
   - Position: 1.8481445, 87.48486, 85.17639
     Rotation: -1.5716571, 0.6407937, -1.571311
     Scale: 0.93
+- Static: 002B75:DLCCoast.esm
+  Placements:
+  - Position: -0.19848633, -101.16211, 157.98065
+    Rotation: 1.7653813, 1.2565774, 1.7650455
+    Scale: 1
+- Static: 0039ED:DLCCoast.esm
+  Placements:
+  - Position: 0, 10.834961, 4.9229736
+    Rotation: 0, 0, -3.111602
+    Scale: 0.96999997
+- Static: 002B76:DLCCoast.esm
+  Placements:
+  - Position: -0.25634766, -15.882324, 168.74823
+    Rotation: -1.3306209, 0.019421564, -1.5629865
+    Scale: 1

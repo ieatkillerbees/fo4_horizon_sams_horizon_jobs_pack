@@ -11,47 +11,47 @@ Name:
   TargetLanguage: English
   Value: Wall Buoys (Row 4)
 Parts:
+- Static: 001610:DLCCoast.esm
+  Placements:
+  - Position: 40.38855, -5.229492, -2.4639893
+    Rotation: 0.1477618, -0.037602894, -2.594561
+    Scale: 1
+  - Position: 40.21338, -6.001465, -1.9512329
+    Rotation: 0.56398344, 0.51049083, -0.08684429
+    Scale: 0.69
+  - Position: 0.09790039, -5.154297, -1.8803711
+    Rotation: 0.12783585, 0.022690786, -2.2111893
+    Scale: 0.95
 - Static: 035812:Fallout4.esm
   Placements:
   - Scale: 1
-- Static: 001921:DLCCoast.esm
-  Placements:
-  - Position: 80, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: 40, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: -48, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: -96, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
 - Static: 00160D:DLCCoast.esm
   Placements:
-  - Position: 80.51282, -5.0703125, -2.152893
-    Rotation: 0.0733893, 0.05321742, -0.81516105
-    Scale: 1
-  - Position: -47.85681, -5.6188965, -1.6177979
-    Rotation: -0.012703808, -0.030467607, 3.0836973
+  - Position: -96.33411, -5.1032715, -2.2922974
+    Rotation: 0.057639275, 0.012238196, 0.15410437
     Scale: 1
   - Position: -95.97217, -6.24292, -8.608032
     Rotation: 0.5940064, -0.2254596, -1.3059406
     Scale: 0.81
-  - Position: -96.33411, -5.1032715, -2.2922974
-    Rotation: 0.057639275, 0.012238196, 0.15410437
+  - Position: -47.85681, -5.6188965, -1.6177979
+    Rotation: -0.012703808, -0.030467607, 3.0836973
     Scale: 1
-- Static: 001610:DLCCoast.esm
+  - Position: 80.51282, -5.0703125, -2.152893
+    Rotation: 0.0733893, 0.05321742, -0.81516105
+    Scale: 1
+- Static: 001921:DLCCoast.esm
   Placements:
-  - Position: 0.09790039, -5.154297, -1.8803711
-    Rotation: 0.12783585, 0.022690786, -2.2111893
-    Scale: 0.95
-  - Position: 40.21338, -6.001465, -1.9512329
-    Rotation: 0.56398344, 0.51049083, -0.08684429
-    Scale: 0.69
-  - Position: 40.38855, -5.229492, -2.4639893
-    Rotation: 0.1477618, -0.037602894, -2.594561
-    Scale: 1
+  - Position: -96, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: -48, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: 40, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: 80, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
