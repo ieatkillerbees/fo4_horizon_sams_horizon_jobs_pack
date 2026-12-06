@@ -2,8 +2,9 @@ FormKey: 000B9A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 VersionControl: 13701
 EditorID: SHJP_Ingestible_SodaBread
 ObjectBounds:
-  First: -6, -5, 0
-  Second: 6, 5, 2
+  First: -7, -6, 0
+  Second: 8, 7, 7
+PreviewTransform: 004FEE:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 Name:
   TargetLanguage: English
   Value: '[FoodA] Soda Bread'
@@ -11,7 +12,7 @@ Keywords:
 - 002C6E:Z_Architect.esm
 - 003B77:Z_Architect.esm
 Model:
-  File: SHJP\Items\bread.nif
+  File: SHJP\Items\breadloaf.nif
   Data: 0x0400000000000000000000000000000000000000
 Description:
   TargetLanguage: English
