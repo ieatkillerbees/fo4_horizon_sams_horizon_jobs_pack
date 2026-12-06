@@ -1,14 +1,15 @@
 FormKey: 000868:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Decor_Barber_FoldedTowelsC
 ObjectBounds:
   First: -14, -17, -6
   Second: 13, 16, 6
 Model:
   File: SetDressing\PlayerHouseClutterClean\ClothPiles\TowelBathClean01b.nif
-  Data: 0x03000000030000000000000001000000489A58DD646473004B51C1FE91F65EBE646473004B51C1FE8F1F8B5E646473004B51C1FE
+  Data: 0x0400000003000000000000000100000000000000489A58DD646473004B51C1FE91F65EBE646473004B51C1FE8F1F8B5E646473004B51C1FE
 Name:
   TargetLanguage: English
   Value: Folded Towels (C)
 MaxAngle: 90
-DNAMDataTypeState:
-- Break0
+LeafAmplitude: 1
+LeafFrequency: 1

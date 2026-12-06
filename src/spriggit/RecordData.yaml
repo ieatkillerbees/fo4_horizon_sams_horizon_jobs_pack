@@ -6,11 +6,9 @@ GameRelease: Fallout4
 ModHeader:
   Flags:
   - Small
-  Author: ''
+  Author: DEFAULT
   MasterReferences:
   - Master: Fallout4.esm
-    FileSize: 0
-  - Master: Z_Architect.esm
     FileSize: 0
   - Master: DLCRobot.esm
     FileSize: 0
@@ -18,5 +16,10 @@ ModHeader:
     FileSize: 0
   - Master: DLCNukaWorld.esm
     FileSize: 0
+  - Master: Z_Architect.esm
+    FileSize: 0
+  - Master: Z_Architect_WorldManager.esp
+    FileSize: 0
   - Master: Z_Horizon.esp
     FileSize: 0
+  INTV: 0x01000000

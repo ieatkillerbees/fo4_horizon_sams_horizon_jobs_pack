@@ -1,4 +1,5 @@
 FormKey: 000B78:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Recipe_Furn_Fishmonger_VendorMat
 PickUpSound: 02B014:Fallout4.esm
 PutDownSound: 02B015:Fallout4.esm
@@ -27,7 +28,7 @@ Conditions:
     Reference: 000014:Fallout4.esm
     Function: HasPerk
     ParameterOneRecord: 123D60:Z_Horizon.esp
-    ParameterOneNumber: 85081440
+    ParameterOneNumber: 101858656
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
   Data:
@@ -36,7 +37,7 @@ Conditions:
     Reference: 000014:Fallout4.esm
     Function: HasPerk
     ParameterOneRecord: 123D6F:Z_Horizon.esp
-    ParameterOneNumber: 85081455
+    ParameterOneNumber: 101858671
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan
   ComparisonValue: 2
@@ -44,13 +45,13 @@ Conditions:
     MutagenObjectType: FunctionConditionData
     Function: GetWorkshopObjectCount
     ParameterOneRecord: 000B76:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 100666230
+    ParameterOneNumber: 117443446
 - MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: FunctionConditionData
     Function: GetGlobalValue
     ParameterOneRecord: 000B26:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 100666150
+    ParameterOneNumber: 117443366
 CreatedObject: 000B76:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 WorkbenchKeyword: 246F85:Fallout4.esm
 Categories:

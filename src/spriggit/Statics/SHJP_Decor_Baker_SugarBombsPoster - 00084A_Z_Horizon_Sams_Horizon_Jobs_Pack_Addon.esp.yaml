@@ -1,14 +1,15 @@
 FormKey: 00084A:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Decor_Baker_SugarBombsPoster
 ObjectBounds:
   First: -30, -45, 0
   Second: 30, 45, 0
 Model:
   File: SetDressing\Posters\PosterSugar.nif
-  Data: 0x03000000020000000000000001000000030E512A646473000BD800021DE784CA646473000BD80002
+  Data: 0x0400000002000000000000000100000000000000030E512A646473000BD800021DE784CA646473000BD80002
 Name:
   TargetLanguage: English
   Value: Sugar Bombs Poster
 MaxAngle: 90
-DNAMDataTypeState:
-- Break0
+LeafAmplitude: 1
+LeafFrequency: 1

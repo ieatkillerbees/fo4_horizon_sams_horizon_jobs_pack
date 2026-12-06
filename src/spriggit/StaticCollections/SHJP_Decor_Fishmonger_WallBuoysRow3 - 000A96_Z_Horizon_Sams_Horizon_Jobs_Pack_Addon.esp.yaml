@@ -1,50 +1,51 @@
 FormKey: 000A96:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Decor_Fishmonger_WallBuoysRow3
 ObjectBounds:
   First: -98, -28, -62
   Second: 85, 1, 2
 Model:
-  File: SCOL\DLCCoast.esm\CM0002CA22.NIF
+  File: SCOL\Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp\CM00000A96.NIF
   Data: 0x04000000030000000000000001000000010000008E773E1864647300CCC079C2571B387B64647300CCC079C249F2ED9B64647300CCC079C2C644D2E36267736DC99A5774
 Name:
   TargetLanguage: English
   Value: Wall Buoys (Row 3)
 Parts:
-- Static: 00160D:DLCCoast.esm
+- Static: 035812:Fallout4.esm
   Placements:
-  - Position: -47.85681, -5.6188965, -1.6177979
-    Rotation: -0.012705505, -0.030467607, 3.0836902
-    Scale: 1
-  - Position: -1.7086182, -9.9296875, -5.462219
-    Rotation: 0.072332926, -0.581681, 2.5059931
-    Scale: 0.88
-  - Position: 80.1449, -5.6186523, -1.6177979
-    Rotation: 0.10325915, -0.030823424, 0.15197487
-    Scale: 1
-  - Position: 0.33361816, -6.22876, -1.03302
-    Rotation: 0.6689969, -0.2254596, -1.3059412
-    Scale: 0.81
-- Static: 001921:DLCCoast.esm
-  Placements:
-  - Position: 80, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: 40, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: -48, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
-  - Position: -96, 0, 0
-    Rotation: 1.570796, -4.529953E-06, -3.1415925
-    Scale: 0.5
+  - Scale: 1
 - Static: 001610:DLCCoast.esm
   Placements:
   - Position: 0.20947266, -4.847412, -1.6177979
     Rotation: 0.13264993, 0.012238196, 0.15411548
     Scale: 1
-- Static: 035812:Fallout4.esm
+- Static: 001921:DLCCoast.esm
   Placements:
-  - Scale: 1
+  - Position: -96, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: -48, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: 40, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+  - Position: 80, 0, 0
+    Rotation: 1.570796, -4.529953E-06, -3.1415925
+    Scale: 0.5
+- Static: 00160D:DLCCoast.esm
+  Placements:
+  - Position: 0.33361816, -6.22876, -1.03302
+    Rotation: 0.6689969, -0.2254596, -1.3059412
+    Scale: 0.81
+  - Position: 80.1449, -5.6186523, -1.6177979
+    Rotation: 0.10325915, -0.030823424, 0.15197487
+    Scale: 1
+  - Position: -1.7086182, -9.9296875, -5.462219
+    Rotation: 0.072332926, -0.581681, 2.5059931
+    Scale: 0.88
+  - Position: -47.85681, -5.6188965, -1.6177979
+    Rotation: -0.012705505, -0.030467607, 3.0836902
+    Scale: 1

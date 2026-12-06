@@ -1,5 +1,6 @@
 FormKey: 00080C:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 MajorRecordFlagsRaw: 8192
+VersionControl: 13701
 EditorID: SHJP_Station_Barber
 Fallout4MajorRecordFlags:
 - 0x2000
@@ -19,7 +20,7 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: BM
       Object: 00081D:Z_Architect.esm
-    - MutagenObjectType: ScriptStructListProperty
+    - MutagenObjectType: ScriptProperty
       Name: BuildObject
     - MutagenObjectType: ScriptObjectProperty
       Name: CustomAutoOutfit
@@ -65,6 +66,7 @@ Name:
   Value: 'SHJP Job: Entertainer (Barber)'
 Model:
   File: SHJP\Stations\SHJP_Station_Barber.nif
+  Data: 0x0400000000000000000000000000000000000000
 Keywords:
 - 020592:Fallout4.esm
 - 06E9C7:Fallout4.esm

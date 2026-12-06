@@ -1,10 +1,11 @@
 FormKey: 000A86:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Decor_Fishmonger_WallBuoysBunchLarge
 ObjectBounds:
   First: -1, -25, -77
   Second: 34, 29, 2
 Model:
-  File: SCOL\DLCCoast.esm\CM00025CE6.NIF
+  File: SCOL\Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp\CM00000A86.NIF
   Data: 0x04000000030000000000000001000000010000008E773E1864647300CCC079C2571B387B64647300CCC079C249F2ED9B64647300CCC079C2C644D2E36267736DC99A5774
 Name:
   TargetLanguage: English
@@ -12,35 +13,35 @@ Name:
 Parts:
 - Static: 001614:DLCCoast.esm
   Placements:
-  - Position: 10.214722, 0.85302734, -39.64276
-    Rotation: 0.04950874, 0.0015035892, 2.572862
-    Scale: 0.79999995
   - Position: 13.704712, 4.5981445, -19.143738
     Rotation: -0.75776476, -0.22895114, 1.1179284
     Scale: 0.79999995
-- Static: 001613:DLCCoast.esm
+  - Position: 10.214722, 0.85302734, -39.64276
+    Rotation: 0.04950874, 0.0015035892, 2.572862
+    Scale: 0.79999995
+- Static: 001921:DLCCoast.esm
   Placements:
-  - Position: 5.468872, 0.6738281, -2.1168823
-    Rotation: 6.770745E-07, 0.10500229, 1.2900003
-    Scale: 1
-  - Position: 6.7235107, 0.59228516, -12.20282
-    Rotation: 0.76713145, 0.16950025, 2.9209032
-    Scale: 0.79999995
-  - Position: 9.784546, 9.221436, -24.44159
-    Rotation: 0.060041394, 0.33338317, 3.1275978
-    Scale: 0.79999995
-  - Position: 6.7180176, 1.3967285, -13.314758
-    Rotation: -0.38394538, 0.63347125, 0.7206768
-    Scale: 0.79999995
-  - Position: 8.786987, -4.187744, -16.702942
-    Rotation: 0.20720345, 0.23784053, 2.9950771
-    Scale: 1
+  - Rotation: -1.5707965, 1.4425926, -3.6927406E-07
+    Scale: 0.5
 - Static: 001623:DLCCoast.esm
   Placements:
   - Position: 12.405151, 4.631836, -18.718628
     Rotation: 0.8165076, 0.5923635, 2.6933596
     Scale: 1
-- Static: 001921:DLCCoast.esm
+- Static: 001613:DLCCoast.esm
   Placements:
-  - Rotation: -1.5707965, 1.4425926, -3.6927406E-07
-    Scale: 0.5
+  - Position: 8.786987, -4.187744, -16.702942
+    Rotation: 0.20720345, 0.23784053, 2.9950771
+    Scale: 1
+  - Position: 6.7180176, 1.3967285, -13.314758
+    Rotation: -0.38394538, 0.63347125, 0.7206768
+    Scale: 0.79999995
+  - Position: 9.784546, 9.221436, -24.44159
+    Rotation: 0.060041394, 0.33338317, 3.1275978
+    Scale: 0.79999995
+  - Position: 6.7235107, 0.59228516, -12.20282
+    Rotation: 0.76713145, 0.16950025, 2.9209032
+    Scale: 0.79999995
+  - Position: 5.468872, 0.6738281, -2.1168823
+    Rotation: 6.770745E-07, 0.10500229, 1.2900003
+    Scale: 1

@@ -1,17 +1,22 @@
 FormKey: 000B97:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Ingestible_TarberryTart
 ObjectBounds:
   First: -6, -5, 0
   Second: 6, 5, 2
 Name:
   TargetLanguage: English
-  Value: 'Tarberry Tart'
+  Value: '[FoodZ] Tarberry Tart'
 Keywords:
 - 002C6E:Z_Architect.esm
 - 002C67:Z_Architect.esm
 - 003B77:Z_Architect.esm
 Model:
   File: SHJP\Items\bread.nif
+  Data: 0x0400000000000000000000000000000000000000
+Description:
+  TargetLanguage: English
+  Value: ''
 Weight: 0.5
 Value: 40
 Flags:
@@ -35,7 +40,6 @@ Effects:
       ParameterOneNumber: 2132
 - BaseEffect: 211891:Fallout4.esm
   Data:
-    Magnitude: 0
     Duration: 1800
 - BaseEffect: 15072F:Fallout4.esm
   Data:
@@ -55,4 +59,4 @@ Effects:
       MutagenObjectType: FunctionConditionData
       Function: GetGlobalValue
       ParameterOneRecord: 003918:Z_Architect.esm
-      ParameterOneNumber: 16791832
+      ParameterOneNumber: 67123480

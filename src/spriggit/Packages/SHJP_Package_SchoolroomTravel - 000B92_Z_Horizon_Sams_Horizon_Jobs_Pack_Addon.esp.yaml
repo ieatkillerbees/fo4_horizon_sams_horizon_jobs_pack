@@ -1,4 +1,5 @@
 FormKey: 000B92:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13701
 EditorID: SHJP_Package_SchoolroomTravel
 Type: Package
 PreferredSpeed: Run
@@ -25,7 +26,7 @@ Conditions:
     MutagenObjectType: FunctionConditionData
     Function: HasLinkedRef
     ParameterOneRecord: 000B8D:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 100666253
+    ParameterOneNumber: 117443469
 PackageTemplate: 002CB0:Fallout4.esm
 DataInputVersion: 1
 Data:

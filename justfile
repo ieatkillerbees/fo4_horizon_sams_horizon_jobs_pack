@@ -16,6 +16,7 @@ papyrus_base_zip := game / "Data/Scripts/Source/Base/Base.zip"
 papyrus_base := "lib/papyrus/base"
 archive2 := game / "Tools/Archive2/Archive2.exe"
 ba2 := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Main.ba2"
+ba2_textures := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Textures.ba2"
 ba2_root := "build/Data"
 
 # list recipes
@@ -23,7 +24,7 @@ default:
     @just --list
 
 # build the plugin from src/spriggit and the scripts from src/papyrus, then validate
-build: deserialize compile meshes ba2 validate
+build: deserialize compile meshes materials textures ba2 validate
 
 # src/spriggit (YAML) -> build plugin; Spriggit writes into its own folder (it treats a "<plugin> - Main.ba2" beside
 # its output as part of the plugin and deletes it), then the plugin is copied into the staged mod folder
@@ -66,6 +67,7 @@ validate:
             Quests) re="SHJP_Quest_${W}" ;;
             Globals) re="SHJP_Global_${W}" ;;
             Ingestibles) re="SHJP_Ingestible_${W}" ;;
+            Transforms) re="SHJP_Transform_${W}" ;;
             *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
         esac
         n=$((n+1))
@@ -85,9 +87,21 @@ meshes:
     mkdir -p "{{ba2_root}}/Meshes"
     cp -r src/meshes/. "{{ba2_root}}/Meshes/"
 
-# pack build/ba2 (Meshes + compiled Scripts) into the staged Main BA2 with the CK's Archive2
+# copy src/materials (.bgsm) into the Data-shaped tree under build/Data
+materials:
+    mkdir -p "{{ba2_root}}/Materials"
+    cp -r src/materials/. "{{ba2_root}}/Materials/"
+
+# copy src/textures (.dds) into the Data-shaped tree under build/Data
+textures:
+    mkdir -p "{{ba2_root}}/Textures"
+    cp -r src/textures/. "{{ba2_root}}/Textures/"
+
+# pack build/Data (Meshes + Materials + compiled Scripts) into the staged Main BA2, and Textures into the staged
+# Textures BA2 (DDS format), with the CK's Archive2
 ba2:
-    "{{archive2}}" "$(cygpath -wa '{{ba2_root}}/Meshes'),$(cygpath -wa '{{ba2_root}}/Scripts')" -c="$(cygpath -wa "{{stage}}")\{{ba2}}" -f=General -q
+    "{{archive2}}" "$(cygpath -wa '{{ba2_root}}/Meshes'),$(cygpath -wa '{{ba2_root}}/Materials'),$(cygpath -wa '{{ba2_root}}/Scripts')" -c="$(cygpath -wa "{{stage}}")\{{ba2}}" -f=General -q
+    "{{archive2}}" "$(cygpath -wa '{{ba2_root}}/Textures')" -c="$(cygpath -wa "{{stage}}")\{{ba2_textures}}" -f=DDS -q
 
 # extract the vanilla script sources (compile imports) into lib/papyrus/base once
 papyrus-base:
@@ -97,7 +111,8 @@ papyrus-base:
 deploy: build
     cp "{{stage}}/{{plugin}}" "{{mods}}/"
     cp "{{stage}}/{{ba2}}" "{{mods}}/"
-    md5sum "{{stage}}/{{plugin}}" "{{mods}}/{{plugin}}" "{{stage}}/{{ba2}}" "{{mods}}/{{ba2}}"
+    cp "{{stage}}/{{ba2_textures}}" "{{mods}}/"
+    md5sum "{{stage}}/{{plugin}}" "{{mods}}/{{plugin}}" "{{stage}}/{{ba2}}" "{{mods}}/{{ba2}}" "{{stage}}/{{ba2_textures}}" "{{mods}}/{{ba2_textures}}"
 
 # build, then pack the staged mod folder into dist/
 package: build

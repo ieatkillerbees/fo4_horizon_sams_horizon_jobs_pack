@@ -1,5 +1,6 @@
 FormKey: 000B7E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 MajorRecordFlagsRaw: 8192
+VersionControl: 13701
 EditorID: SHJP_Furn_Grocer_VendorMat
 Fallout4MajorRecordFlags:
 - 0x2000
@@ -74,6 +75,7 @@ Name:
   Value: Grocery Stand
 Model:
   File: SHJP\Vendors\SHJP_VendorMat_Grocer.nif
+  Data: 0x0400000000000000000000000000000000000000
   MaterialSwap: 035AF2:Fallout4.esm
 Keywords:
 - 020592:Fallout4.esm

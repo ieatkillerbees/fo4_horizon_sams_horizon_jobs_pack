@@ -1,5 +1,6 @@
 FormKey: 000B56:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
 MajorRecordFlagsRaw: 8192
+VersionControl: 13701
 EditorID: SHJP_Furn_Baker_VendorMat_WSFW
 Fallout4MajorRecordFlags:
 - 0x2000
@@ -77,6 +78,7 @@ Name:
   Value: Baker
 Model:
   File: SHJP\Vendors\SHJP_VendorMat_Baker.nif
+  Data: 0x0400000000000000000000000000000000000000
   MaterialSwap: 035AF2:Fallout4.esm
 Keywords:
 - 020592:Fallout4.esm
