@@ -12,12 +12,12 @@ Name:
   Value: Wooden Grave Marker
 Filter: Grave
 Parts:
-- Static: 06230A:Fallout4.esm
-  Placements:
-  - Rotation: 2.947963, 1.5093524, -0.04534851
-    Scale: 0.63
 - Static: 062301:Fallout4.esm
   Placements:
   - Position: -1.421875, -6.625, 53.035156
     Rotation: 2.947963, 1.5093524, 1.454652
     Scale: 0.59
+- Static: 06230A:Fallout4.esm
+  Placements:
+  - Rotation: 2.947963, 1.5093524, -0.04534851
+    Scale: 0.63

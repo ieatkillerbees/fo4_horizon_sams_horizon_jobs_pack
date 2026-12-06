@@ -21,12 +21,12 @@ Parts:
   - Position: 0.3708496, 0.41455078, -13.828003
     Rotation: -0.1890869, -0.04149132, -2.1941807
     Scale: 1
-- Static: 001921:DLCCoast.esm
-  Placements:
-  - Rotation: -5.215407E-07, 2.3841932E-07, -3.1415882
-    Scale: 1
 - Static: 00160D:DLCCoast.esm
   Placements:
   - Position: 0.23986816, 0.05419922, -13.698303
     Rotation: 0.44965097, -0.25355524, -0.023955341
+    Scale: 1
+- Static: 001921:DLCCoast.esm
+  Placements:
+  - Rotation: -5.215407E-07, 2.3841932E-07, -3.1415882
     Scale: 1

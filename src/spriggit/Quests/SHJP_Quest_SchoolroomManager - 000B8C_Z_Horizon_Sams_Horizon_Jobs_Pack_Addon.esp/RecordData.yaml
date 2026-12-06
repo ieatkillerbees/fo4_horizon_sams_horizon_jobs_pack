@@ -48,7 +48,7 @@ Data:
   - StartGameEnabled
   - StartsEnabled
   Priority: 45
-  Unused: 180
+  Unused: 20
 UnusedConditions: []
 Aliases:
 - MutagenObjectType: QuestReferenceAlias

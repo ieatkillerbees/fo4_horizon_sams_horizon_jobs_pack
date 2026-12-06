@@ -12,21 +12,21 @@ Name:
   Value: Fish Rack (Tall 4), Loaded (1)
 Filter: DLC03\SetDressing\FishRacks\
 Parts:
+- Static: 002B71:DLCCoast.esm
+  Placements:
+  - Scale: 1
 - Static: 0039EC:DLCCoast.esm
   Placements:
   - Position: 0, -80.22827, 0
     Scale: 1
-- Static: 002B71:DLCCoast.esm
-  Placements:
-  - Scale: 1
 - Static: 002B74:DLCCoast.esm
   Placements:
-  - Position: -3.8093262, 45.02295, 76.16385
-    Rotation: -1.5719936, 0.786734, -1.5716437
-    Scale: 1
   - Position: -0.2006836, 78.95569, 160.5358
     Rotation: -1.6756623, -1.5701058, -1.4659302
     Scale: 0.85999995
+  - Position: -3.8093262, 45.02295, 76.16385
+    Rotation: -1.5719936, 0.786734, -1.5716437
+    Scale: 1
 - Static: 002B75:DLCCoast.esm
   Placements:
   - Position: -2.6555176, 64.52246, 76.16385

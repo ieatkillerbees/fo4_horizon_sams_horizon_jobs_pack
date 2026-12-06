@@ -42,6 +42,6 @@ Data:
   Flags:
   - StartGameEnabled
   - StartsEnabled
-  Unused: 180
+  Unused: 20
 UnusedConditions: []
 Aliases: []

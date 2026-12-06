@@ -12,16 +12,42 @@ Name:
   Value: Fish Rack (Tall 3), Loaded (4)
 Filter: DLC03\SetDressing\FishRacks\
 Parts:
-- Static: 0024E4:DLCCoast.esm
+- Static: 033DC7:DLCCoast.esm
   Placements:
-  - Position: -0.12817383, -64.92041, 76.9939
-    Rotation: 1.5724474, 1.2708006, 1.5723737
-    Scale: 1.3199999
+  - Position: -0.9338379, -46.947754, 68.15405
+    Rotation: 1.5714049, 0.6408018, 1.57116
+    Scale: 1
+- Static: 033DC9:DLCCoast.esm
+  Placements:
+  - Position: 2.6721191, -104.68408, 62.954468
+    Rotation: 1.5717009, 1.0007963, 1.571558
+    Scale: 1
+  - Position: -0.9338379, -25.543457, 63.37439
+    Rotation: 1.5712847, 0.040801432, 1.5708162
+    Scale: 1
 - Static: 002B73:DLCCoast.esm
   Placements:
   - Position: 0.33422852, -84.322266, 80.793274
     Rotation: -1.5716717, -0.97920555, -1.5700699
     Scale: 1
+- Static: 002601:DLCCoast.esm
+  Placements:
+  - Position: 0.33422852, -23.51123, 170.0896
+    Rotation: 1.9513631, 1.409155, 1.9558363
+    Scale: 1
+  - Position: -0.9338379, 62.842773, 81.21411
+    Rotation: 1.5721062, -1.1891949, 1.5695803
+    Scale: 1
+- Static: 0024E4:DLCCoast.esm
+  Placements:
+  - Position: -0.12817383, -64.92041, 76.9939
+    Rotation: 1.5724474, 1.2708006, 1.5723737
+    Scale: 1.3199999
+- Static: 002B74:DLCCoast.esm
+  Placements:
+  - Position: 2.4284668, -42.757324, 167.10974
+    Rotation: 1.5713412, 0.46079716, 1.5710386
+    Scale: 1.3199999
 - Static: 002B72:DLCCoast.esm
   Placements:
   - Scale: 1
@@ -29,34 +55,8 @@ Parts:
   Placements:
   - Position: 0, 119.71631, 0
     Scale: 1
-- Static: 033DC9:DLCCoast.esm
-  Placements:
-  - Position: -0.9338379, -25.543457, 63.37439
-    Rotation: 1.5712847, 0.040801432, 1.5708162
-    Scale: 1
-  - Position: 2.6721191, -104.68408, 62.954468
-    Rotation: 1.5717009, 1.0007963, 1.571558
-    Scale: 1
-- Static: 033DC7:DLCCoast.esm
-  Placements:
-  - Position: -0.9338379, -46.947754, 68.15405
-    Rotation: 1.5714049, 0.6408018, 1.57116
-    Scale: 1
-- Static: 002B74:DLCCoast.esm
-  Placements:
-  - Position: 2.4284668, -42.757324, 167.10974
-    Rotation: 1.5713412, 0.46079716, 1.5710386
-    Scale: 1.3199999
 - Static: 0024F6:DLCCoast.esm
   Placements:
   - Position: -1.8481445, 83.026855, 85.17639
     Rotation: -3.1401896, -1.5701058, -0.0014031059
     Scale: 0.71999997
-- Static: 002601:DLCCoast.esm
-  Placements:
-  - Position: -0.9338379, 62.842773, 81.21411
-    Rotation: 1.5721062, -1.1891949, 1.5695803
-    Scale: 1
-  - Position: 0.33422852, -23.51123, 170.0896
-    Rotation: 1.9513631, 1.409155, 1.9558363
-    Scale: 1
