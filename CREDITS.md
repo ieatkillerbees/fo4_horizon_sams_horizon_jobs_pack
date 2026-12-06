@@ -1,0 +1,1 @@
+This work is based on "Medieval_Bread_Loaf_FBX" (https://sketchfab.com/3d-models/medieval-bread-loaf-fbx-6c974828b9f4427bb4460287041c7f5f) by GetDeadEntertainment (https://sketchfab.com/GetDeadEntertainment) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
