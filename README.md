@@ -19,7 +19,7 @@ Horizon 1.9.4d. Four of the jobs are food vendors that buy and sell only their o
 - Journalist, entertains your settlers with hardhitting gossip!
 - Undertaker, adds sanitation through... obvious means.
 
-## Vendors (without WSFW these are all regular food & drink vendors :()
+## Vendors (without WSFW these are all regular food & drink vendors :())
 
 - Baker: baked goods and other fancy foods at higher tiers.
 - Butcher: raw meat and fish, scraps and salt. Higher tiers offer higher-level meats.
@@ -28,6 +28,19 @@ Horizon 1.9.4d. Four of the jobs are food vendors that buy and sell only their o
 
 Fish carry the same raw-meat keyword as meat, so the Butcher and Fishmonger buy the same
 goods but they differ in what they sell.
+
+### How the vendors work
+
+Each vendor has one buildable mat. Without Workshop Framework it is a standard Horizon bar
+vendor. With Workshop Framework it sells its own stock: the basic stock is available as soon as a
+settler is assigned, more unlocks at workshop trade level 3, and the rest at level 6. Unlocks
+stack, so a fully unlocked vendor sells everything. The trade level is Horizon's own, raised by
+its trade upgrades, and a new unlock can take up to a day to appear.
+
+### Known limitations
+
+- With Workshop Framework, vendors also carry some of Horizon's general vendor stock (food,
+  drink, chems, clothes, junk) alongside the pack's items.
 
 ## Workshop menu
 
@@ -61,7 +74,7 @@ plugin. It is a light `.esp`: place it after `Z_Horizon.esp`.
 
 The Schoolteacher job is unique among the Entertainer jobs because it manages **child settlers** in addition to the assigned teacher. Here is the current implementation state.
 
-### Teacher Behavior (Working)
+### Teacher Behavior
 
 The teacher uses the **vanilla assigned-work flow**, exactly like every other Horizon job station:
 

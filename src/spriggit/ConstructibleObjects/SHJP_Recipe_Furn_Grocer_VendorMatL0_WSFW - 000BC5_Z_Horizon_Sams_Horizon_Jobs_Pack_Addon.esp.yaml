@@ -33,30 +33,6 @@ Conditions:
     ParameterOneRecord: 000BC1:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     ParameterOneNumber: 117443521
 - MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 000BC2:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 117443522
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 000BC3:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 117443523
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 000B7E:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 117443454
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: FunctionConditionData
-    Function: GetWorkshopObjectCount
-    ParameterOneRecord: 000B7F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
-    ParameterOneNumber: 117443455
-- MutagenObjectType: ConditionFloat
   ComparisonValue: 1
   Data:
     MutagenObjectType: FunctionConditionData
