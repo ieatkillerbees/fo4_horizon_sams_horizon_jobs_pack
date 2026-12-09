@@ -18,7 +18,7 @@ Components:
   Count: 10
 Description:
   TargetLanguage: English
-  Value: 'Produces moderate income based on the total population.  Adds +40 Bonus Happiness.  (Limit: 2 per settlement) (Requires Leadership 20, Trading 20.)'
+  Value: 'Produces moderate income based on the total population.  Adds +40 Bonus Happiness.  (Limit: 1 per settlement) (Requires Leadership 20, Trading 20.)'
 Conditions:
 - MutagenObjectType: ConditionFloat
   ComparisonValue: 1
@@ -39,13 +39,41 @@ Conditions:
     ParameterOneRecord: 123D6F:Z_Horizon.esp
     ParameterOneNumber: 101858671
 - MutagenObjectType: ConditionFloat
-  CompareOperator: LessThan
-  ComparisonValue: 2
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 000BB8:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 117443512
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 000BB9:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 117443513
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 000BBA:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 117443514
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 000BBB:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 117443515
+- MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: FunctionConditionData
     Function: GetWorkshopObjectCount
     ParameterOneRecord: 000B76:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     ParameterOneNumber: 117443446
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: FunctionConditionData
+    Function: GetWorkshopObjectCount
+    ParameterOneRecord: 000B77:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    ParameterOneNumber: 117443447
 - MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: FunctionConditionData

@@ -2,7 +2,7 @@ ScriptName SHJP_VendorManagerScript extends Quest
 { Sam's Horizon Jobs Pack Vendor Management
   QUST SHJP_VendorManager
 
-  Detects if Workshop Framework is available. If so, register the vendors via RegisterCustomVendor. 
+  Detects if Workshop Framework is available. If so, register the vendors via RegisterCustomVendor.
   Without WSFW, they're regular degular.
 
   SPDX-FileCopyrightText: 2026 Samantha Quinones <ieatkillerbees@gmail.com>
@@ -46,6 +46,10 @@ Function Refresh()
 	If bWSFW
 		SHJP_WSFWInstalled.SetValue(1.0)
 		RegisterVendors()
+		WorkshopParentScript kParent = GetWorkshopParentTyped()
+		If kParent
+			RegisterForCustomEvent(kParent, "WorkshopActorAssignedToWork")
+		EndIf
 	Else
 		SHJP_WSFWInstalled.SetValue(0.0)
 	EndIf
@@ -75,17 +79,88 @@ Function RegisterVendors()
 	While i < ids.Length
 		; WSFW: RegisterCustomVendor(String aCustomVendorID, FormList aVendorContainerList,
 		;                            Keyword aVendorKeyword, Faction aCustomVendorFaction)
-		; Leave the faction blank so WSFW supplies WorkshopVendorFactionMisc, which has
-		; the framework's workshop-vendor dialogue handling.
 		Var[] kArgs = new Var[4]
 		kArgs[0] = ids[i]
 		kArgs[1] = VendorChestLists[i]
 		kArgs[2] = VendorFoodKeyword
-		Faction kVendorFaction = None
-		kArgs[3] = kVendorFaction
-		Debug.Trace(Self + " SHJP vendors: registering index=" + i + " id=" + ids[i] + " chestList=" + VendorChestLists[i] + " keyword=" + VendorFoodKeyword + " faction=WSFW default")
+		kArgs[3] = VendorFactions[i]
+		Debug.Trace(Self + " SHJP vendors: registering index=" + i + " id=" + ids[i] + " chestList=" + VendorChestLists[i] + " keyword=" + VendorFoodKeyword + " faction=" + VendorFactions[i])
 		kWSFWParent.CallFunction("RegisterCustomVendor", kArgs)
 		Debug.Trace(Self + " SHJP vendors: registration call returned for id=" + ids[i])
 		i += 1
 	EndWhile
+EndFunction
+
+; The WSFW custom-vendor branch only ever links VendorContainerKeywords[0..2].
+; Vanilla-branch assignments (e.g. Z auto-assign to a Horizon mat) can leave
+; special containers linked at [3..4] (VendorContainerKeyword04/05), which then
+; show up as generic stock in the trade menu. Clear them for actors on SHJP mats.
+WorkshopParentScript Function GetWorkshopParentTyped()
+	Quest kParentQuest = Game.GetFormFromFile(iWorkshopParentID, "Fallout4.esm") as Quest
+	If kParentQuest
+		Return (kParentQuest as WorkshopParentScript)
+	EndIf
+	Return None
+EndFunction
+
+Event WorkshopParentScript.WorkshopActorAssignedToWork(WorkshopParentScript akSender, Var[] akArgs)
+	If akArgs && akArgs.Length > 2
+		WorkshopObjectScript kObject = akArgs[0] as WorkshopObjectScript
+		Actor kActor = akArgs[2] as Actor
+		If kObject && kActor
+			Int iJob = VendorJobIndex(kObject)
+			If iJob >= 0
+				ClearSpecialVendorLinks(kActor)
+				Faction kWorkshopDialogueFaction = Game.GetFormFromFile(0x0C8608, "Fallout4.esm") as Faction
+				If kWorkshopDialogueFaction && !kActor.IsInFaction(kWorkshopDialogueFaction)
+					kActor.AddToFaction(kWorkshopDialogueFaction)
+					Debug.Trace(Self + " SHJP vendors: added WorkshopDialogueFaction to " + kActor)
+				EndIf
+			EndIf
+		EndIf
+	EndIf
+EndEvent
+
+Function ClearSpecialVendorLinks(Actor kActor)
+	Keyword kKw04 = Game.GetFormFromFile(0x001102FD, "Fallout4.esm") as Keyword
+	Keyword kKw05 = Game.GetFormFromFile(0x001BBC94, "Fallout4.esm") as Keyword
+	If kKw04
+		kActor.SetLinkedRef(None, kKw04)
+	EndIf
+	If kKw05
+		kActor.SetLinkedRef(None, kKw05)
+	EndIf
+	Debug.Trace(Self + " SHJP vendors: cleared stale special vendor links for " + kActor)
+EndFunction
+
+Int Function VendorJobIndex(ObjectReference kObj)
+	ScriptObject kObjScript = kObj.CastAs("WorkshopObjectScript")
+	If !kObjScript
+		Return -1
+	EndIf
+	String sVendorID = kObjScript.CallFunction("GetVendorID", new Var[0]) as String
+	String[] ids = GetVendorIDs()
+	Int v = 0
+	While v < ids.Length
+		If sVendorID == ids[v]
+			Return v
+		EndIf
+		v += 1
+	EndWhile
+	Return -1
+EndFunction
+
+ObjectReference Function FindSHJPVendorMat(WorkshopScript kWorkshop, Actor kActor)
+	ObjectReference[] kOwned = kWorkshop.GetWorkshopOwnedObjects(kActor)
+	If !kOwned
+		Return None
+	EndIf
+	Int o = 0
+	While o < kOwned.Length
+		If kOwned[o] && VendorJobIndex(kOwned[o]) >= 0
+			Return kOwned[o]
+		EndIf
+		o += 1
+	EndWhile
+	Return None
 EndFunction

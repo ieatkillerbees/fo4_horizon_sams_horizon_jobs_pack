@@ -71,7 +71,7 @@ The teacher uses the **vanilla assigned-work flow**, exactly like every other Ho
 4. **Script linking**: `SHJP_SchoolroomManagerScript.EnsureTeacher()` also sets `WorkshopLinkWork` on the teacher so the vanilla work packages target the station.
 5. **No quest alias package**: The `TeacherPackage` alias in `SHJP_Quest_SchoolroomManager` has empty `PackageData: []`, so nothing overrides the vanilla flow.
 
-Result: the teacher walks to the station at work hours (07:00–20:00 via `SHJP_Package_WorkAtStation`), sits in the chair, and works until off-hours. This matches the Preacher, Barber, Journalist, and Undertaker stations.
+Result: the teacher walks to the station at work hours through the vanilla work package stack, sits in the chair, and works until off-hours. This matches the Preacher, Barber, Journalist, and Undertaker stations.
 
 ### Child Settlers (Sandbox, Optional Sitting)
 
@@ -104,7 +104,6 @@ Child settlers are managed by `SHJP_SchoolroomManagerScript` through a reconcili
 | FURN | `SHJP_Furn_Schoolteacher_SchoolChildDesk` | `000820` | Alternate child desk |
 | QUST | `SHJP_Quest_SchoolroomManager` | `000B8C` | Manager quest (aliases, script props) |
 | SCPT | `SHJP_SchoolroomManagerScript` | — | Reconciliation, teacher ensure, child phases |
-| PACK | `SHJP_Package_WorkAtStation` | `000B83` | Shared work package (07:00–20:00) |
 | PACK | `SHJP_Package_SchoolroomStudent` | `000B8E` | Student sandbox |
 | PACK | `SHJP_Package_SchoolroomFallback` | `000B91` | Fallback sandbox |
 | PACK | `SHJP_Package_SchoolroomTravel` | `000B92` | Travel to desk |
