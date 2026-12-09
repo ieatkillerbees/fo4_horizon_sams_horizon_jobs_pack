@@ -18,6 +18,29 @@ Keyword Property VendorFoodKeyword Auto Const Mandatory
 ; consts
 String Property sWSFWPlugin = "WorkshopFramework.esm" AutoReadOnly
 Int Property iWorkshopParentID = 0x0002058E AutoReadOnly ; WorkshopParent [QUST:0002058E] in Fallout4.esm
+Int Property iZWorkshopManagerID = 0x0000268C AutoReadOnly ; Z_WorkshopManager [QUST] in Z_Architect.esm
+
+; Workshop trade level (Z_WorkshopManager.GetWorkshopLevelTrade) needed to unlock the L1 / L2 stock
+; on a vendor whose mat is below that level.
+Int Property iTradeLevelForL1 = 3 Auto Const
+Int Property iTradeLevelForL2 = 6 Auto Const
+
+Struct GateVendor
+	Actor VendorActor
+	WorkshopScript Workshop
+	Int VendorIndex
+	Int MatLevel ; the mat's own VendorLevel; chests at or below it are linked by WSFW
+EndStruct
+
+Struct GateChests
+	WorkshopScript Workshop
+	Int VendorIndex
+	ObjectReference ChestL1
+	ObjectReference ChestL2
+EndStruct
+
+GateVendor[] kGateVendors
+GateChests[] kGateChests
 
 ; Must match sCustomVendorID set in each custom station's WorkshopObjectScript VMAD.
 String[] Function GetVendorIDs()
@@ -49,6 +72,7 @@ Function Refresh()
 		WorkshopParentScript kParent = GetWorkshopParentTyped()
 		If kParent
 			RegisterForCustomEvent(kParent, "WorkshopActorAssignedToWork")
+			RegisterForCustomEvent(kParent, "WorkshopDailyUpdate")
 		EndIf
 	Else
 		SHJP_WSFWInstalled.SetValue(0.0)
@@ -94,10 +118,6 @@ Function RegisterVendors()
 	EndWhile
 EndFunction
 
-; The WSFW custom-vendor branch only ever links VendorContainerKeywords[0..2].
-; Vanilla-branch assignments (e.g. Z auto-assign to a Horizon mat) can leave
-; special containers linked at [3..4] (VendorContainerKeyword04/05), which then
-; show up as generic stock in the trade menu. Clear them for actors on SHJP mats.
 WorkshopParentScript Function GetWorkshopParentTyped()
 	Quest kParentQuest = Game.GetFormFromFile(iWorkshopParentID, "Fallout4.esm") as Quest
 	If kParentQuest
@@ -107,58 +127,139 @@ WorkshopParentScript Function GetWorkshopParentTyped()
 EndFunction
 
 Event WorkshopParentScript.WorkshopActorAssignedToWork(WorkshopParentScript akSender, Var[] akArgs)
-	If akArgs && akArgs.Length > 2
-		WorkshopObjectScript kObject = akArgs[0] as WorkshopObjectScript
-		Actor kActor = akArgs[2] as Actor
-		If kObject && kActor
-			Int iJob = VendorJobIndex(kObject)
-			If iJob >= 0
-				ClearSpecialVendorLinks(kActor)
-			EndIf
-		EndIf
+	Debug.Trace(Self + " SHJP gate: assigned event args=" + akArgs)
+	If !akArgs || akArgs.Length < 3
+		Return
 	EndIf
+	WorkshopObjectScript kObj = akArgs[0] as WorkshopObjectScript
+	WorkshopScript kWS = akArgs[1] as WorkshopScript
+	Actor kActor = akArgs[2] as Actor
+	If !kObj || !kWS || !kActor
+		Return
+	EndIf
+	If kGateVendors == None
+		kGateVendors = new GateVendor[0]
+	EndIf
+	Int iVendor = GetMatVendorIndex(kObj)
+	Int iTracked = kGateVendors.FindStruct("VendorActor", kActor)
+	If iVendor < 0
+		; settler moved to a non-SHJP job: drop our extra chests
+		If iTracked >= 0
+			Untrack(akSender, iTracked)
+		EndIf
+		Return
+	EndIf
+	ClearSpecialVendorLinks(akSender, kActor)
+	GateVendor kG
+	If iTracked >= 0
+		kG = kGateVendors[iTracked]
+	Else
+		kG = new GateVendor
+		kGateVendors.Add(kG)
+		iTracked = kGateVendors.Length - 1
+	EndIf
+	kG.VendorActor = kActor
+	kG.Workshop = kWS
+	kG.VendorIndex = iVendor
+	kG.MatLevel = kObj.VendorLevel
+	kGateVendors[iTracked] = kG
+	ApplyGate(akSender, kG)
 EndEvent
 
-Function ClearSpecialVendorLinks(Actor kActor)
-	Keyword kKw04 = Game.GetFormFromFile(0x001102FD, "Fallout4.esm") as Keyword
-	Keyword kKw05 = Game.GetFormFromFile(0x001BBC94, "Fallout4.esm") as Keyword
-	If kKw04
-		kActor.SetLinkedRef(None, kKw04)
+Event WorkshopParentScript.WorkshopDailyUpdate(WorkshopParentScript akSender, Var[] akArgs)
+	If !kGateVendors
+		Return
 	EndIf
-	If kKw05
-		kActor.SetLinkedRef(None, kKw05)
+	Keyword kKw0 = akSender.VendorContainerKeywords.GetAt(0) as Keyword
+	Int i = kGateVendors.Length - 1
+	While i >= 0
+		Actor kA = kGateVendors[i].VendorActor
+		If !kA || kA.GetLinkedRef(kKw0) == None
+			; WSFW cleared chest 0 on unassign
+			Untrack(akSender, i)
+		Else
+			ApplyGate(akSender, kGateVendors[i])
+		EndIf
+		i -= 1
+	EndWhile
+EndEvent
+
+; Level 0 is always linked by WSFW. Levels 1 and 2 are linked here only above the mat's own
+; VendorLevel, and only once the workshop trade level allows it.
+Function ApplyGate(WorkshopParentScript kParent, GateVendor kG)
+	GateChests kC = GetChests(kParent, kG.Workshop, kG.VendorIndex)
+	Int iTrade = GetTradeLevel()
+	If kG.MatLevel < 1
+		SetExtraChest(kParent, kG.VendorActor, 1, kC.ChestL1, iTrade >= iTradeLevelForL1)
 	EndIf
+	If kG.MatLevel < 2
+		SetExtraChest(kParent, kG.VendorActor, 2, kC.ChestL2, iTrade >= iTradeLevelForL2)
+	EndIf
+EndFunction
+
+Function SetExtraChest(WorkshopParentScript kParent, Actor kActor, Int aiLevel, ObjectReference kChest, Bool abLink)
+	Keyword kKw = kParent.VendorContainerKeywords.GetAt(aiLevel) as Keyword
+	If abLink
+		kActor.SetLinkedRef(kChest, kKw)
+	Else
+		kActor.SetLinkedRef(None, kKw)
+	EndIf
+EndFunction
+
+GateChests Function GetChests(WorkshopParentScript kParent, WorkshopScript kWS, Int aiVendor)
+	If kGateChests == None
+		kGateChests = new GateChests[0]
+	EndIf
+	Int i = 0
+	While i < kGateChests.Length
+		If kGateChests[i].Workshop == kWS && kGateChests[i].VendorIndex == aiVendor
+			Return kGateChests[i]
+		EndIf
+		i += 1
+	EndWhile
+	GateChests kNew = new GateChests
+	kNew.Workshop = kWS
+	kNew.VendorIndex = aiVendor
+	kNew.ChestL1 = kParent.WorkshopHoldingCellMarker.PlaceAtMe(VendorChestLists[aiVendor].GetAt(1), 1, false, false, true)
+	kNew.ChestL2 = kParent.WorkshopHoldingCellMarker.PlaceAtMe(VendorChestLists[aiVendor].GetAt(2), 1, false, false, true)
+	kGateChests.Add(kNew)
+	Return kNew
+EndFunction
+
+Function Untrack(WorkshopParentScript kParent, Int aiIndex)
+	Actor kA = kGateVendors[aiIndex].VendorActor
+	If kA
+		SetExtraChest(kParent, kA, 1, None, false)
+		SetExtraChest(kParent, kA, 2, None, false)
+	EndIf
+	kGateVendors.Remove(aiIndex)
+EndFunction
+
+; The WSFW custom-vendor branch only ever links VendorContainerKeywords[0..VendorLevel].
+; Vanilla-branch assignments (e.g. Z auto-assign to a Horizon mat) can leave special
+; containers linked at VendorTopLevel+1 / +2, which show up as generic stock in the trade menu.
+Function ClearSpecialVendorLinks(WorkshopParentScript kParent, Actor kActor)
+	kActor.SetLinkedRef(None, kParent.VendorContainerKeywords.GetAt(kParent.VendorTopLevel + 1) as Keyword)
+	kActor.SetLinkedRef(None, kParent.VendorContainerKeywords.GetAt(kParent.VendorTopLevel + 2) as Keyword)
 	Debug.Trace(Self + " SHJP vendors: cleared stale special vendor links for " + kActor)
 EndFunction
 
-Int Function VendorJobIndex(ObjectReference kObj)
-	ScriptObject kObjScript = kObj.CastAs("WorkshopObjectScript")
-	If !kObjScript
+; Index into GetVendorIDs() for an SHJP WSFW vendor mat, or -1 for any other object.
+Int Function GetMatVendorIndex(ObjectReference kObj)
+	ScriptObject kScr = kObj.CastAs("WorkshopObjectScript")
+	If !kScr
 		Return -1
 	EndIf
-	String sVendorID = kObjScript.CallFunction("GetVendorID", new Var[0]) as String
+	String sID = kScr.GetPropertyValue("sCustomVendorID") as String
 	String[] ids = GetVendorIDs()
-	Int v = 0
-	While v < ids.Length
-		If sVendorID == ids[v]
-			Return v
-		EndIf
-		v += 1
-	EndWhile
-	Return -1
+	Return ids.Find(sID)
 EndFunction
 
-ObjectReference Function FindSHJPVendorMat(WorkshopScript kWorkshop, Actor kActor)
-	ObjectReference[] kOwned = kWorkshop.GetWorkshopOwnedObjects(kActor)
-	If !kOwned
-		Return None
+; Z_WorkshopManager.GetWorkshopLevelTrade: global counter raised by the Horizon trade upgrades.
+Int Function GetTradeLevel()
+	Quest kZ = Game.GetFormFromFile(iZWorkshopManagerID, "Z_Architect.esm") as Quest
+	If !kZ
+		Return 0
 	EndIf
-	Int o = 0
-	While o < kOwned.Length
-		If kOwned[o] && VendorJobIndex(kOwned[o]) >= 0
-			Return kOwned[o]
-		EndIf
-		o += 1
-	EndWhile
-	Return None
+	Return kZ.CallFunction("GetWorkshopLevelTrade", new Var[0]) as Int
 EndFunction
