@@ -1,0 +1,56 @@
+FormKey: 000B98:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+VersionControl: 13702
+EditorID: SHJP_Ingestible_MutfruitCrumble
+ObjectBounds:
+  First: -7, -7, -2
+  Second: 7, 7, 1
+PreviewTransform: 000B9F:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+Name:
+  TargetLanguage: English
+  Value: '[FoodZ] Mutfruit Crumble'
+Keywords:
+- 002C6E:Z_Architect.esm
+- 002C67:Z_Architect.esm
+- 003B77:Z_Architect.esm
+- 000832:ImmersiveAnimationFramework.esp
+Model:
+  File: SHJP\Items\pie.nif
+  Data: 0x0400000000000000000000000000000000000000
+Description:
+  TargetLanguage: English
+  Value: ''
+Weight: 0.5
+Value: 20
+Flags:
+- NoAutoCalc
+- FoodItem
+ConsumeSound: 0B9B61:Fallout4.esm
+AddictionName:
+  TargetLanguage: English
+  Value: ''
+Effects:
+- BaseEffect: 004EA2:Z_Architect.esm
+  Data:
+    Magnitude: 1
+  Conditions:
+  - MutagenObjectType: ConditionFloat
+    ComparisonValue: 1
+    Data:
+      MutagenObjectType: FunctionConditionData
+      Function: GetGlobalValue
+      ParameterOneRecord: 000854:Fallout4.esm
+      ParameterOneNumber: 2132
+- BaseEffect: 211891:Fallout4.esm
+  Data:
+    Duration: 1800
+- BaseEffect: 024056:Fallout4.esm
+  Data:
+    Magnitude: 10
+  Conditions:
+  - MutagenObjectType: ConditionFloat
+    ComparisonValue: 1
+    Data:
+      MutagenObjectType: FunctionConditionData
+      Function: GetGlobalValue
+      ParameterOneRecord: 003918:Z_Architect.esm
+      ParameterOneNumber: 67123480

@@ -1,0 +1,19 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Fallout4
+  Version: 0.40
+ModKey: Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - IAF Patch.esp
+GameRelease: Fallout4
+ModHeader:
+  Flags:
+  - Small
+  Author: DEFAULT
+  MasterReferences:
+  - Master: Fallout4.esm
+    FileSize: 0
+  - Master: Z_Architect.esm
+    FileSize: 0
+  - Master: ImmersiveAnimationFramework.esp
+    FileSize: 0
+  - Master: Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+    FileSize: 0
+  INTV: 0x01000000
