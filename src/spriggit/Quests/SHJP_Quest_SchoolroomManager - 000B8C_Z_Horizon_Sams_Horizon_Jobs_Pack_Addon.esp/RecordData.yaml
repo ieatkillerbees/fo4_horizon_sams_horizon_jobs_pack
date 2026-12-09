@@ -36,6 +36,9 @@ VirtualMachineAdapter:
       Name: SchoolteacherStationBase
       Object: 00080B:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
     - MutagenObjectType: ScriptObjectProperty
+      Name: WorkshopLinkWorkKeyword
+      Object: 020D60:Fallout4.esm
+    - MutagenObjectType: ScriptObjectProperty
       Name: WorkshopParent
       Object: 02058E:Fallout4.esm
   Versioning:
@@ -83,6 +86,5 @@ Aliases:
   Flags:
   - Optional
   - CanApplyDataToNonAliasedRefs
-  PackageData:
-  - 000B90:Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp
+  PackageData: []
   VoiceTypes: Null

@@ -9,6 +9,7 @@ Scriptname SHJP_SchoolroomManagerScript extends Quest
 
 ; props
 WorkshopParentScript Property WorkshopParent Auto Const Mandatory
+Keyword Property WorkshopLinkWorkKeyword Auto Const Mandatory
 Form Property SchoolteacherStationBase Auto Const Mandatory
 Form[] Property SchoolroomDeskBases Auto Const Mandatory
 Keyword Property SchoolroomDeskKeyword Auto Const Mandatory
@@ -70,7 +71,11 @@ EndEvent
 Event Actor.OnSit(Actor akSender, ObjectReference akFurniture)
 	Debug.Trace("SHJP school seating: child=" + akSender + " sat=" + akFurniture)
 	Int index = seatStudents.Find(akSender)
-	If index >= 0 && seatDesks[index] && seatDesks[index] == akFurniture
+	If index < 0
+		Debug.Trace("SHJP school teacher sat: teacher=" + akSender + " furniture=" + akFurniture)
+		Return
+	EndIf
+	If seatDesks[index] && seatDesks[index] == akFurniture
 		Bool wasTravelling = seatPhases[index] == 1
 		If wasTravelling
 			SchoolroomTravelAlias.RemoveFromRef(akSender)
@@ -87,7 +92,11 @@ EndEvent
 Event Actor.OnGetUp(Actor akSender, ObjectReference akFurniture)
 	Debug.Trace("SHJP school seating: child=" + akSender + " gotUp=" + akFurniture)
 	Int index = seatStudents.Find(akSender)
-	If index >= 0 && seatDesks[index] == akFurniture && seatPhases[index] == 2
+	If index < 0
+		Debug.Trace("SHJP school teacher gotUp: teacher=" + akSender + " furniture=" + akFurniture)
+		Return
+	EndIf
+	If seatDesks[index] == akFurniture && seatPhases[index] == 2
 		seatDeadlines[index] = Utility.GetCurrentRealTime() + 30.0
 	EndIf
 EndEvent
@@ -309,7 +318,17 @@ EndFunction
 
 Function ReconcileSeats(WorkshopScript workshop, ObjectReference station)
 	ObjectReference[] actors = WorkshopParent.GetWorkshopActors(workshop)
-	ObjectReference[] desks = station.FindAllReferencesOfType(SchoolroomDeskBases[0], DiscoveryRadius)
+	ObjectReference[] desks = new ObjectReference[0]
+	Int deskBaseIndex = 0
+	While deskBaseIndex < SchoolroomDeskBases.Length
+		ObjectReference[] foundDesks = station.FindAllReferencesOfType(SchoolroomDeskBases[deskBaseIndex], DiscoveryRadius)
+		Int foundIndex = 0
+		While foundIndex < foundDesks.Length
+			desks.Add(foundDesks[foundIndex])
+			foundIndex += 1
+		EndWhile
+		deskBaseIndex += 1
+	EndWhile
 	Int i = seatStudents.Length - 1
 	While i >= 0
 		If seatWorkshops[i] == workshop
@@ -413,7 +432,10 @@ Function EnsureTeacher(WorkshopScript workshop, ObjectReference station, Actor t
 		teacherStations.Add(station)
 		teacherWorkshops.Add(workshop)
 		teacher.SetLinkedRef(station, SchoolroomStationKeyword)
+		teacher.SetLinkedRef(station, WorkshopLinkWorkKeyword)
 		SchoolroomTeacherAlias.ApplyToRef(teacher)
+		RegisterForRemoteEvent(teacher, "OnSit")
+		RegisterForRemoteEvent(teacher, "OnGetUp")
 		teacher.EvaluatePackage()
 		Debug.Trace("SHJP school: teacher=" + teacher + " station=" + station + " workshop=" + workshop)
 	EndIf
@@ -423,6 +445,8 @@ Function ReleaseTeacher(Int index)
 	Actor teacher = teachers[index]
 	ObjectReference station = teacherStations[index]
 	If teacher
+		UnregisterForRemoteEvent(teacher, "OnSit")
+		UnregisterForRemoteEvent(teacher, "OnGetUp")
 		SchoolroomTeacherAlias.RemoveFromRef(teacher)
 		If teacher.GetLinkedRef(SchoolroomStationKeyword) == station
 			teacher.SetLinkedRef(None, SchoolroomStationKeyword)
@@ -477,9 +501,20 @@ Function TickSchool()
 				seatDeadlines[i] = now + 30.0
 				student.EvaluatePackage()
 				Debug.Trace("SHJP school seating: sit child=" + student + " desk=" + desk + " distance=" + student.GetDistance(desk))
+				LogSeatState()
 			ElseIf seatDeadlines[i] > 0.0 && now >= seatDeadlines[i]
-				Debug.Trace("SHJP school seating: timeout child=" + student + " desk=" + desk + " phase=" + seatPhases[i] + " package=" + student.GetCurrentPackage() + " distance=" + student.GetDistance(desk) + " occupiedOrReserved=" + desk.IsFurnitureInUse())
-				SetFallback(i, "travel or sit timeout")
+				Int sitState = student.GetSitState()
+				LogSeatState()
+				If seatPhases[i] == 2 && sitState == 3
+					seatDeadlines[i] = 0.0
+					Debug.Trace("SHJP school seating: sit confirmed child=" + student + " desk=" + desk + " sitState=" + sitState)
+				ElseIf seatPhases[i] == 2 && sitState == 2
+					seatDeadlines[i] = now + 60.0
+					Debug.Trace("SHJP school seating: sit pending child=" + student + " desk=" + desk + " sitState=" + sitState + " deadline extended")
+				Else
+					Debug.Trace("SHJP school seating: timeout child=" + student + " desk=" + desk + " phase=" + seatPhases[i] + " package=" + student.GetCurrentPackage() + " sitState=" + sitState + " distance=" + student.GetDistance(desk) + " occupiedOrReserved=" + desk.IsFurnitureInUse())
+					SetFallback(i, "travel or sit timeout")
+				EndIf
 			EndIf
 		ElseIf seatDeadlines[i] > 0.0
 			seatDeadlines[i] = now + 90.0

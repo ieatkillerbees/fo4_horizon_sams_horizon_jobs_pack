@@ -10,6 +10,7 @@ VirtualMachineAdapter:
     Properties:
     - MutagenObjectType: ScriptObjectProperty
       Name: AssignedActorLinkKeyword
+      Object: 020D60:Fallout4.esm
     - MutagenObjectType: ScriptObjectProperty
       Name: BM
       Object: 00081D:Z_Architect.esm
@@ -64,7 +65,6 @@ Keywords:
 - 1CD02B:Fallout4.esm
 - 00299A:Z_Architect.esm
 - 030BB2:Fallout4.esm
-- 139F9E:Fallout4.esm
 Properties:
 - ActorValue: 12722C:Fallout4.esm
   Value: 3
@@ -74,13 +74,16 @@ PNAM: 0x00000000
 Flags:
 - HasModel
 UsesSkill: 88
-MarkerModel: Markers\MarkerTableHeight.nif
 MarkerParameters:
 - Enabled: True
-  Offset: 0, -0.75, 0
-  RotationZ: 181.80006
+  Offset: 0, 2, 0
+  RotationZ: 180.00006
   EntryTypes:
   - Front
+  - Behind
+  - Right
+  - Left
+  - Other
   - 0x20
   - 0x40
   - 0x80

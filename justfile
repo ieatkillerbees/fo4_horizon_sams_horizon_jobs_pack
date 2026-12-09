@@ -18,6 +18,11 @@ archive2 := game / "Tools/Archive2/Archive2.exe"
 ba2 := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Main.ba2"
 ba2_textures := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Textures.ba2"
 ba2_root := "build/Data"
+# optional IAF patch: a second plugin built from src/spriggit-iaf into its own staged and MO2 mod folders
+iaf_plugin := "Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - IAF Patch.esp"
+iaf_stage := "build/Sam's Horizon Jobs Pack - IAF Patch"
+iaf_mods := "../../mods/Sams Horizon Jobs Pack - IAF Patch"
+iaf_archive := "dist/Sam's Horizon Jobs Pack - IAF Patch.7z"
 
 # list recipes
 default:
@@ -32,6 +37,9 @@ deserialize:
     mkdir -p build/plugin "{{stage}}"
     "{{spriggit}}" deserialize -i src/spriggit -o "build/plugin/{{plugin}}" -p Spriggit.Yaml -v {{spriggit_version}}
     cp "build/plugin/{{plugin}}" "{{stage}}/"
+    mkdir -p build/plugin-iaf "{{iaf_stage}}"
+    "{{spriggit}}" deserialize -i src/spriggit-iaf -o "build/plugin-iaf/{{iaf_plugin}}" -p Spriggit.Yaml -v {{spriggit_version}}
+    cp "build/plugin-iaf/{{iaf_plugin}}" "{{iaf_stage}}/"
 
 # build plugin -> src/spriggit (YAML); run after editing the built plugin in fo4ide
 serialize:
@@ -50,7 +58,7 @@ validate:
     J='(Baker|Barber|Butcher|ChurchOfAtomPreacher|Fishmonger|Grocer|Journalist|Preacher|Schoolteacher|Undertaker)'
     W='[A-Z][A-Za-z0-9]*'
     bad=0; n=0
-    for path in src/spriggit/*/*; do
+    for path in src/spriggit/*/* src/spriggit-iaf/*/*; do
         dir=$(basename "$(dirname "$path")"); name=$(basename "$path"); edid=${name%% - *}
         case "$dir" in
             Furniture) re="SHJP_Station_${J}(_WSFW)?|SHJP_Furn_${J}_${W}(_WSFW)?" ;;
@@ -68,6 +76,7 @@ validate:
             Globals) re="SHJP_Global_${W}" ;;
             Ingestibles) re="SHJP_Ingestible_${W}" ;;
             Transforms) re="SHJP_Transform_${W}" ;;
+            Dialogue) re="SHJP_Dialogue_Vendor(${J}|Topic)" ;;
             *) echo "no naming rule for record folder: $dir ($name)"; bad=$((bad+1)); continue ;;
         esac
         n=$((n+1))
@@ -113,8 +122,13 @@ deploy: build
     cp "{{stage}}/{{ba2}}" "{{mods}}/"
     cp "{{stage}}/{{ba2_textures}}" "{{mods}}/"
     md5sum "{{stage}}/{{plugin}}" "{{mods}}/{{plugin}}" "{{stage}}/{{ba2}}" "{{mods}}/{{ba2}}" "{{stage}}/{{ba2_textures}}" "{{mods}}/{{ba2_textures}}"
+    mkdir -p "{{iaf_mods}}"
+    cp "{{iaf_stage}}/{{iaf_plugin}}" "{{iaf_mods}}/"
+    md5sum "{{iaf_stage}}/{{iaf_plugin}}" "{{iaf_mods}}/{{iaf_plugin}}"
 
 # build, then pack the staged mod folder into dist/
 package: build
     rm -f "{{archive}}"
     cd build && "{{sevenzip}}" a -t7z "../{{archive}}" "Sam's Horizon Jobs Pack"
+    rm -f "{{iaf_archive}}"
+    cd build && "{{sevenzip}}" a -t7z "../{{iaf_archive}}" "Sam's Horizon Jobs Pack - IAF Patch"

@@ -39,9 +39,11 @@ Data:
 - Key: 5
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 6
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 7
   Value:
     MutagenObjectType: PackageDataBool
@@ -61,6 +63,7 @@ Data:
 - Key: 12
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 14
   Value:
     MutagenObjectType: PackageDataBool
@@ -68,6 +71,7 @@ Data:
 - Key: 16
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 18
   Value:
     MutagenObjectType: PackageDataFloat
@@ -79,6 +83,7 @@ Data:
 - Key: 22
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 24
   Value:
     MutagenObjectType: PackageDataTarget

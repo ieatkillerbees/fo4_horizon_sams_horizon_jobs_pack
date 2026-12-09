@@ -57,6 +57,70 @@ Install and enable `Z_Horizon_Sams_Horizon_Jobs_Pack_Addon.esp` with
 `Z_Horizon_Sams_Horizon_Jobs_Pack_Addon - Main.ba2` (meshes and scripts), which loads with the
 plugin. It is a light `.esp`: place it after `Z_Horizon.esp`.
 
+## Schoolroom System (Schoolteacher Job)
+
+The Schoolteacher job is unique among the Entertainer jobs because it manages **child settlers** in addition to the assigned teacher. Here is the current implementation state.
+
+### Teacher Behavior (Working)
+
+The teacher uses the **vanilla assigned-work flow**, exactly like every other Horizon job station:
+
+1. **Assignment**: `WorkshopObjectScript.AssignActor()` gives the teacher ownership of the station and its furniture marker, then calls `EvaluatePackage()`.
+2. **Station marker**: A chair-sit marker (`AnimFurnChairSitAnims`, offset `0, 2, 0`, rotation `180°`, all entry types) positions the teacher at the desk chair.
+3. **Keywords**: The station has `WorkshopLinkWork` as its `AssignedActorLinkKeyword` and carries only the chair-sit keyword (`030BB2`), not the standing-at-table keyword (`139F9E`).
+4. **Script linking**: `SHJP_SchoolroomManagerScript.EnsureTeacher()` also sets `WorkshopLinkWork` on the teacher so the vanilla work packages target the station.
+5. **No quest alias package**: The `TeacherPackage` alias in `SHJP_Quest_SchoolroomManager` has empty `PackageData: []`, so nothing overrides the vanilla flow.
+
+Result: the teacher walks to the station at work hours (07:00–20:00 via `SHJP_Package_WorkAtStation`), sits in the chair, and works until off-hours. This matches the Preacher, Barber, Journalist, and Undertaker stations.
+
+### Child Settlers (Sandbox, Optional Sitting)
+
+Child settlers are managed by `SHJP_SchoolroomManagerScript` through a reconciliation loop that runs during school hours (08:00–16:00):
+
+1. **Discovery**: On init / load / workshop changes, the script finds the station, its child desks (via `SchoolroomDeskBases` + `SchoolroomDeskKeyword`), and available child actors in the workshop.
+2. **Packages** (all Sandbox template `002CB1`, `Allow Sitting = True`):
+   - **Student** (`SHJP_Package_SchoolroomStudent`): Sandbox radius 70 around the desk keyword. Assigned via `StudentPackage` alias.
+   - **Fallback** (`SHJP_Package_SchoolroomFallback`): Sandbox radius 150 around the station keyword. Assigned via `StudentFallback` alias when a desk is unavailable.
+   - **Travel** (`SHJP_Package_SchoolroomTravel`): Travel package used briefly to move a child to their assigned desk.
+3. **Phases**:
+   - Phase 1 (Travel): Child receives `Travel` alias, moves to desk.
+   - Phase 2 (Seated): Child receives `Student` alias, sandbox idles at desk. Sitting is **opportunistic**: if a valid chair/desk furniture is nearby and the engine chooses the sit animation, the child sits. `OnSit`/`OnGetUp` events track state and extend a 30-second confirmation deadline.
+   - Timeout (30 s): If the child hasn't sat or is too far, they move to Fallback.
+4. **Desk ownership**: The script tracks per-child desk assignments and releases them on unload / off-hours / timeout.
+5. **Logging**: `Papyrus.0.log` shows `SHJP school seating:` and `SHJP school teacher sat:` lines for debugging.
+
+### Current Limitations
+
+- **No guaranteed child sitting**: Children will sit *if* the engine selects a sit animation during sandbox, but there is no Sit package targeting a specific furniture ref (vanilla child-sit packages target explicit refs, not keywords). This is a known engine limitation with keyword-linked furniture.
+- **No schedule-based transitions**: Children are in sandbox all day during school hours; there is no recess / lesson / lunch structure.
+- **Teacher has no custom animations**: The teacher uses the vanilla work package stack; no unique "teaching" animations are hooked.
+
+### Records Involved
+
+| Type | EditorID | FormKey | Purpose |
+|------|----------|---------|---------|
+| FURN | `SHJP_Station_Schoolteacher` | `00080B` | Teacher station (chair marker, `WorkshopLinkWork` link keyword) |
+| FURN | `SHJP_Furn_Schoolteacher_SchoolDesk` | `00081E` | Child desk (keyword `000B8D`) |
+| FURN | `SHJP_Furn_Schoolteacher_SchoolChildDesk` | `000820` | Alternate child desk |
+| QUST | `SHJP_Quest_SchoolroomManager` | `000B8C` | Manager quest (aliases, script props) |
+| SCPT | `SHJP_SchoolroomManagerScript` | — | Reconciliation, teacher ensure, child phases |
+| PACK | `SHJP_Package_WorkAtStation` | `000B83` | Shared work package (07:00–20:00) |
+| PACK | `SHJP_Package_SchoolroomStudent` | `000B8E` | Student sandbox |
+| PACK | `SHJP_Package_SchoolroomFallback` | `000B91` | Fallback sandbox |
+| PACK | `SHJP_Package_SchoolroomTravel` | `000B92` | Travel to desk |
+
+### Debugging
+
+Check `C:\Users\<user>\Documents\My Games\Fallout4\Logs\Script\Papyrus.0.log` for:
+
+```
+SHJP school discovery: initialized
+SHJP school: teacher=<ref> station=<station> workshop=<ws>
+SHJP school seating: travel child=<ref> desk=<desk>
+SHJP school seating: sit child=<ref> desk=<desk> sitState=3
+SHJP school teacher sat: teacher=<ref> furniture=<station>
+```
+
 ## Credits
 
 - **Horizon / Architect:** Zawinul
