@@ -12,7 +12,6 @@ ScriptName SHJP_VendorManagerScript extends Quest
 ; props
 GlobalVariable Property SHJP_WSFWInstalled Auto Const Mandatory
 FormList[] Property VendorChestLists Auto Const Mandatory
-Faction[] Property VendorFactions Auto Const Mandatory
 Keyword Property VendorFoodKeyword Auto Const Mandatory
 
 ; consts
@@ -93,9 +92,9 @@ Function RegisterVendors()
 	Debug.Trace(Self + " SHJP vendors: WorkshopParentScript resolved = " + kWSFWParent)
 
 	String[] ids = GetVendorIDs()
-	Debug.Trace(Self + " SHJP vendors: IDs=" + ids.Length + ", chest lists=" + VendorChestLists.Length + ", factions=" + VendorFactions.Length)
-	If VendorChestLists.Length != ids.Length || VendorFactions.Length != ids.Length
-		Debug.Trace(Self + " SHJP vendors: property arrays do not match vendor ID count, skipping", 2)
+	Debug.Trace(Self + " SHJP vendors: IDs=" + ids.Length + ", chest lists=" + VendorChestLists.Length)
+	If VendorChestLists.Length != ids.Length
+		Debug.Trace(Self + " SHJP vendors: chest lists do not match vendor ID count, skipping", 2)
 		Return
 	EndIf
 
