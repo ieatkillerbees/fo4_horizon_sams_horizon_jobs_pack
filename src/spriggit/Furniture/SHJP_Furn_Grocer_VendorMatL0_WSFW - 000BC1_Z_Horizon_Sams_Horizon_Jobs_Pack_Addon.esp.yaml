@@ -75,7 +75,7 @@ ObjectBounds:
 PreviewTransform: 0F9027:Fallout4.esm
 Name:
   TargetLanguage: English
-  Value: Grocery Stand (L0)
+  Value: Grocery Stand
 Model:
   File: SHJP\Vendors\SHJP_VendorMat_Grocer.nif
   Data: 0x0400000000000000000000000000000000000000

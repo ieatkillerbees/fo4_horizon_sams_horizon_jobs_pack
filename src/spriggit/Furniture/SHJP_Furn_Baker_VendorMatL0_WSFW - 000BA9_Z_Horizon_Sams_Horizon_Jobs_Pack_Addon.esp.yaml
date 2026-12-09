@@ -75,7 +75,7 @@ ObjectBounds:
 PreviewTransform: 0F9027:Fallout4.esm
 Name:
   TargetLanguage: English
-  Value: Baker (L0)
+  Value: Baker
 Model:
   File: SHJP\Vendors\SHJP_VendorMat_Baker.nif
   Data: 0x0400000000000000000000000000000000000000
