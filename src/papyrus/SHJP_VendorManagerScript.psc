@@ -83,8 +83,11 @@ Function RegisterVendors()
 		kArgs[0] = ids[i]
 		kArgs[1] = VendorChestLists[i]
 		kArgs[2] = VendorFoodKeyword
-		kArgs[3] = VendorFactions[i]
-		Debug.Trace(Self + " SHJP vendors: registering index=" + i + " id=" + ids[i] + " chestList=" + VendorChestLists[i] + " keyword=" + VendorFoodKeyword + " faction=" + VendorFactions[i])
+		; Leave the faction blank so WSFW supplies WorkshopVendorFactionMisc. Tested in game:
+		; per-vendor SHJP factions remove vendor dialogue.
+		Faction kVendorFaction = None
+		kArgs[3] = kVendorFaction
+		Debug.Trace(Self + " SHJP vendors: registering index=" + i + " id=" + ids[i] + " chestList=" + VendorChestLists[i] + " keyword=" + VendorFoodKeyword + " faction=WSFW default")
 		kWSFWParent.CallFunction("RegisterCustomVendor", kArgs)
 		Debug.Trace(Self + " SHJP vendors: registration call returned for id=" + ids[i])
 		i += 1
@@ -111,11 +114,6 @@ Event WorkshopParentScript.WorkshopActorAssignedToWork(WorkshopParentScript akSe
 			Int iJob = VendorJobIndex(kObject)
 			If iJob >= 0
 				ClearSpecialVendorLinks(kActor)
-				Faction kWorkshopDialogueFaction = Game.GetFormFromFile(0x0C8608, "Fallout4.esm") as Faction
-				If kWorkshopDialogueFaction && !kActor.IsInFaction(kWorkshopDialogueFaction)
-					kActor.AddToFaction(kWorkshopDialogueFaction)
-					Debug.Trace(Self + " SHJP vendors: added WorkshopDialogueFaction to " + kActor)
-				EndIf
 			EndIf
 		EndIf
 	EndIf
